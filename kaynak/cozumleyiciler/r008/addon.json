@@ -2,7 +2,7 @@
   "id": "r008",
   "name": "R008",
   "type": "resolver",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "minAppVersion": "2.0.1",
   "minCoreVersion": "2.1.10",
   "description": "Active player and HLS media adapter",
@@ -16,7 +16,7 @@
   ],
   "cdnRegistry": "../cdn-izinleri.json",
   "origins": [
-    "https://www.dizigom.news",
+    "https://dizigom2.biz",
     "@cdn/pilavyer-primary",
     "@cdn/pilavyer-play2",
     "@cdn/pilavyer-media"

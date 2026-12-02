@@ -2,7 +2,7 @@
   "id": "p008",
   "name": "P008",
   "type": "site",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minAppVersion": "2.0.1",
   "minCoreVersion": "2.1.8",
   "description": "Catalog, search, seasons and anime lists",
@@ -10,7 +10,7 @@
     {
       "publisher": "PUBLISHER_FINGERPRINT",
       "id": "r008",
-      "minVersion": "1.0.0",
+      "minVersion": "1.0.4",
       "maxVersion": "2.0.0"
     }
   ],
@@ -22,12 +22,12 @@
     "LICENSE.txt"
   ],
   "origins": [
-    "https://www.dizigom.news"
+    "https://dizigom2.biz"
   ],
   "site": {
     "id": "p008",
     "prefix": "p008:",
     "name": "P008",
-    "base": "https://www.dizigom.news"
+    "base": "https://dizigom2.biz"
   }
 }

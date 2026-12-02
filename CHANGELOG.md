@@ -1,3 +1,8 @@
+## P008 1.0.1 / R008 1.0.4 · 2 Aralık 2026
+
+- Yeni alan adı katalog ve oynatma çözümleyicisine eklendi. Eski kayıt bağlantıları içerik kimliği korunarak yeni adrese yönlendirilir.
+- Canlı katalog, arama, dizi ayrıntısı ve bölüm oynatıcı alanı denetlendi. HLS çözümleme kontrollü test verisiyle sınandı.
+
 ## P018 / R018 1.0.0 · 26 Kasım 2026
 
 - Film ve dizi kataloğu, arama, sezon ve bölüm listeleri eklendi.

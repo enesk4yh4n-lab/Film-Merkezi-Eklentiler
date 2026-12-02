@@ -4,7 +4,7 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 
 ## Son güncelleme
 
-**26 Kasım 2026** · P018 / R018 1.0.0 eklendi. Film kaynağı Tizen 3’te doğrulandı. Dizi oynatması açık. [Ayrıntılı sürüm notları](CHANGELOG.md).
+**2 Aralık 2026** · P008 1.0.1 ve R008 1.0.4 yeni alan adına taşındı. [Ayrıntılı sürüm notları](CHANGELOG.md).
 
 
 | Site | Sürüm | Çözümleyici | Sürüm |
@@ -15,7 +15,7 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 | P005 | 1.0.1 | R005 | 1.0.1 |
 | P006 | 1.0.0 | R006 | 1.0.4 |
 | P007 | 1.0.2 | R007 | 1.0.6 |
-| P008 | 1.0.0 | R008 | 1.0.3 |
+| P008 | 1.0.1 | R008 | 1.0.4 |
 | P009 | 1.0.0 | R009 | 1.0.1 |
 | P011 | 1.0.1 | R011 | 1.0.2 |
 | P012 | 1.0.1 | R012 | 1.0.2 |
