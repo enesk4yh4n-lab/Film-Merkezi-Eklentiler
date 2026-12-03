@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "site",
+  "dependencies": [
+    {
+      "publisher": "247fdf077b7d36c0d2ab3a909024308abda39adf9f5b34f1b66b5fe55cdf6ac4",
+      "id": "r021",
+      "minVersion": "1.0.0",
+      "maxVersion": "2.0.0"
+    }
+  ],
+  "minCoreVersion": "2.1.15",
+  "id": "p021",
+  "name": "P021",
+  "version": "1.0.0",
+  "minAppVersion": "2.0.1",
+  "site": {
+    "id": "p021",
+    "name": "P021",
+    "prefix": "p021:",
+    "base": "https://dizipalizm.one"
+  },
+  "modules": [
+    "site.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "site.js",
+      "size": 9430,
+      "sha256": "ea379170dbaa3b69080203a69a54c233697a4ef1235abf7752a5dc619940fd8b"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 46,
+      "sha256": "82149221464c1357591f251fb334a2b165595312e17782c5268f29140cfb354a"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 345,
+      "sha256": "616476158b5cbe72e630bf3658e5795ce71ccf5d641e8756a711dbf951af453a"
+    }
+  ]
+}

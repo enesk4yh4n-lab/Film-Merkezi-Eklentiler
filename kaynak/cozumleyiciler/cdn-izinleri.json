@@ -4,7 +4,8 @@
     "https://s{n}.imgz.me",
     "https://s41.imgcdn4936.shop",
     "https://s2.images9202.shop",
-    "https://s2.cdnimage4487.shop"
+    "https://s2.cdnimage4487.shop",
+    "https://s27.cdnstatic5675.shop"
   ],
   "ciner": ["https://vmcdn.ciner.com.tr"],
   "close-balance": ["https://balancehls{n}.playmix.uno"],
@@ -45,7 +46,8 @@
   ],
   "now-ercdn": [
     "https://tdywsbbzdx.erbvr.com",
-    "https://tdywsbbzdx.fdc.ercdn.net"
+    "https://tdywsbbzdx.fdc.ercdn.net",
+    "https://tdywsbbzdx.fra.ercdn.net"
   ],
   "ok-media": [
     "https://vd{n}.okcdn.ru",
@@ -126,5 +128,6 @@
   ],
   "yandex-download": ["https://downloader.disk.yandex.com.tr"],
   "yandex-download-ru": ["https://downloader.disk.yandex.ru"],
-  "yandex-storage": ["https://mds.storage.yandex.net"]
+  "yandex-storage": ["https://mds.storage.yandex.net"],
+  "drakkar-media": ["https://cdn2.blueflix.top"]
 }

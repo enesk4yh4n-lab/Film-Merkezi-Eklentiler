@@ -70,7 +70,7 @@
       var out={contentId:id(type,p.pathname),providerId:'p018',type:type,pageUrl:page,title:U.clean(schema.name),rawTitle:U.clean(schema.name),
         originalTitle:U.clean(schema.alternateName),poster:poster(schema.image,page)||card.poster||'',description:U.clean(schema.description),
         year:year?Number(year[1]):card.year||null,genres:Array.isArray(schema.genre)?schema.genre:schema.genre?[schema.genre]:[],
-        episodes:[],seasons:[],sources:[],subtitles:[]};
+        cast:(Array.isArray(schema.actor)?schema.actor:[]).map(function (actor) { return U.clean(actor && actor.name); }).filter(function (name) { return !!name; }),episodes:[],seasons:[],sources:[],subtitles:[]};
       if(type!=='series')return {out:out,seasons:[],seriesId:''};
       var available=[],found={};
       Array.prototype.forEach.call(d.querySelectorAll('.season-selector [data-season]'),function(n){
@@ -155,6 +155,7 @@
     return Promise.resolve({genres:[],years:[],lang:[],imdb:[],quickFilters:quick});
   };
 
+  Provider.prototype.seriesLanguage = function () { return Promise.resolve({language: ''}); };
   function Resolver(log,now){this.delegate=context.createResolver('r018',log,now);}
   Resolver.prototype.cancel=function(){this.delegate.cancel();};
   Resolver.prototype.resolve=function(content,deadline,notify,hints){return this.delegate.resolve(content,deadline,notify,hints);};

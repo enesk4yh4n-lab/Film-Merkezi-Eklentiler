@@ -36,6 +36,23 @@
       });
     }
   });
+  function compatiblePoster(card) {
+    if (!card || !card.poster) return;
+    var url = new root.URL(card.poster);
+    if (url.origin === base && /^\/wp-content\/uploads\//.test(url.pathname) && /\.avif$/i.test(url.pathname)) {
+      url.pathname = url.pathname.replace(/\.avif$/i, '.jpg');
+      card.poster = url.href;
+    }
+  }
+  ['home', 'list', 'detail'].forEach(function (name) {
+    var read = parser[name];
+    parser[name] = function () {
+      var result = read.apply(parser, arguments);
+      compatiblePoster(result); compatiblePoster(result.hero);
+      ['cards', 'movies', 'series', 'episodes'].forEach(function (key) { (result[key] || []).forEach(compatiblePoster); });
+      return result;
+    };
+  });
   var Catalog = kit.createProvider(parser);
   function Provider(cache) { Catalog.call(this, cache, context.createClient()); }
   Provider.prototype = Object.create(Catalog.prototype);

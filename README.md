@@ -4,7 +4,7 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 
 ## Son güncelleme
 
-**2 Aralık 2026** · P008 1.0.1 ve R008 1.0.4 yeni alan adına taşındı. [Ayrıntılı sürüm notları](CHANGELOG.md).
+**3 Aralık 2026** · P016–P019 afiş/detay düzeltmeleri; yeni P020/R020 ve P021/R021 paketleri. [Sürüm notları](CHANGELOG.md).
 
 
 | Site | Sürüm | Çözümleyici | Sürüm |
@@ -19,9 +19,15 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 | P009 | 1.0.0 | R009 | 1.0.1 |
 | P011 | 1.0.1 | R011 | 1.0.2 |
 | P012 | 1.0.1 | R012 | 1.0.2 |
-| P013 | 1.0.1 | R013 | 1.0.3 |
+| P013 | 1.0.2 | R013 | 1.0.3 |
 | P014 | 1.0.0 | R014 | 1.0.2 |
-| P018 | 1.0.0 | R018 | 1.0.0 |
+| P015 | 1.0.0 | R015 | 1.0.0 |
+| P016 | 1.0.1 | R016 | 1.0.0 |
+| P017 | 1.0.1 | R017 | 1.0.0 |
+| P018 | 1.0.1 | R018 | 1.0.0 |
+| P019 | 1.0.1 | R019 | 1.0.0 |
+| P020 | 1.0.0 | R020 | 1.0.0 |
+| P021 | 1.0.0 | R021 | 1.0.0 |
 
 Etkin paketlerin toplam ağ izin bütçesi mevcut WGT kapasitesiyle sınırlıdır; bütün paketleri aynı anda kurmak mümkün olmayabilir. İstediğiniz siteleri seçerek kurun.
 

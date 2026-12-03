@@ -1,3 +1,13 @@
+## Eklenti güncellemeleri · 3 Aralık 2026
+
+- **P016 1.0.1:** Eski Tizen cihazlarında görünmeyen afişler için uyumlu görsel biçimi kullanılır.
+- **P017, P018, P019 1.0.1:** Boş içerik ekranı ve görünmeyen İzle düğmesi düzeltildi.
+- **P020 / R020 1.0.0:** Film ve dizi kataloğu, arama, sezon/bölüm listeleri ve altı kaynak ailesi eklendi.
+- **P021 / R021 1.0.0:** Film, dizi ve anime kataloğu, arama, bölüm listeleri ve Drakkar HLS desteği eklendi.
+- P017–P021 tek site gezinmesindeki eksik dil sorgusu sözleşmesi tamamlandı. Bilinmeyen dil tahmin edilmez.
+
+İlgili Tizen 3 emülatör kontrolleri tamamlandı. Yeni fiziksel TV/ses/senkron kabulü yapılmadı. WGT ve çekirdek değişmedi; yalnız eklenti deposundan güncelleyin.
+
 ## P008 1.0.1 / R008 1.0.4 · 2 Aralık 2026
 
 - Yeni alan adı katalog ve oynatma çözümleyicisine eklendi. Eski kayıt bağlantıları içerik kimliği korunarak yeni adrese yönlendirilir.

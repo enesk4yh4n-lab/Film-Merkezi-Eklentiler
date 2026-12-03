@@ -1,0 +1,33 @@
+{
+  "id": "p020",
+  "name": "P020",
+  "type": "site",
+  "minAppVersion": "2.0.1",
+  "minCoreVersion": "2.1.10",
+  "description": "Catalog, search and episode lists",
+  "dependencies": [
+    {
+      "publisher": "PUBLISHER_FINGERPRINT",
+      "id": "r020",
+      "minVersion": "1.0.0",
+      "maxVersion": "2.0.0"
+    }
+  ],
+  "modules": [
+    "site.js"
+  ],
+  "files": [
+    "site.js",
+    "LICENSE.txt"
+  ],
+  "origins": [
+    "https://www.canlidizi14.org"
+  ],
+  "site": {
+    "id": "p020",
+    "name": "P020",
+    "prefix": "p020:",
+    "base": "https://www.canlidizi14.org"
+  },
+  "version": "1.0.0"
+}

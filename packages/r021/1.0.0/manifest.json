@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "resolver",
+  "dependencies": [],
+  "minCoreVersion": "2.1.15",
+  "id": "r021",
+  "name": "R021",
+  "version": "1.0.0",
+  "minAppVersion": "2.0.1",
+  "modules": [
+    "resolver.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "resolver.js",
+      "size": 9410,
+      "sha256": "6074af1ba64fda2e6702d9c024afbc48d82ba13280a69472355e81e62a5641a4"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 98,
+      "sha256": "18f41abdabeab1c31201e59da87e017e7490f2d7ac80a27abba9f36ad04c44ea"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 345,
+      "sha256": "82ad35df49ec2f7adef7625b3903bf403fe148063b21afc3b44dad5ae1b82553"
+    }
+  ]
+}

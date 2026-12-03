@@ -2,7 +2,7 @@
   "id": "p016",
   "name": "P016",
   "type": "site",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minAppVersion": "2.0.1",
   "minCoreVersion": "2.1.8",
   "description": "Movie catalog, search, filters and details",

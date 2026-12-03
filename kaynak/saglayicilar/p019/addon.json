@@ -3,7 +3,7 @@
   "id": "p019",
   "name": "P019",
   "type": "site",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minAppVersion": "2.0.3",
   "minCoreVersion": "2.1.10",
   "description": "Film and series catalog, search and episodes",

@@ -1,0 +1,33 @@
+{
+  "id": "p021",
+  "name": "P021",
+  "type": "site",
+  "minAppVersion": "2.0.1",
+  "minCoreVersion": "2.1.15",
+  "description": "Catalog, search and episode lists",
+  "dependencies": [
+    {
+      "publisher": "PUBLISHER_FINGERPRINT",
+      "id": "r021",
+      "minVersion": "1.0.0",
+      "maxVersion": "2.0.0"
+    }
+  ],
+  "modules": [
+    "site.js"
+  ],
+  "files": [
+    "site.js",
+    "LICENSE.txt"
+  ],
+  "origins": [
+    "https://dizipalizm.one"
+  ],
+  "site": {
+    "id": "p021",
+    "name": "P021",
+    "prefix": "p021:",
+    "base": "https://dizipalizm.one"
+  },
+  "version": "1.0.0"
+}

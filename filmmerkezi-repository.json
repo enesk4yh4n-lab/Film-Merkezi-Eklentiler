@@ -3,7 +3,7 @@
   "id": "film-merkezi-eklentiler",
   "name": "Film Merkezi Eklentiler",
   "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5asyOWYkiWXZNeUMmYocbH2+VxPU+BkA/Yk22PhuRpWMo/h1nw/LfWL7ZrPcxo8loJ2VPwbeo05KAtE1H1LUieNRHgMMBMwJaeuV2JvyS8+JNMqrGDhkywDMNNZT4H32uOpQlfZmkNf+tE5EKfFKBNuj5dwlPN0E5/y1B0230WlcIb6JsE40ZmZqzfSuGtprwrNSc0Mx4MQhD56NBmQZUyfrUCYuh27x0ozzUjNLx3JJKpXeS2xWuZv69gFjO+R/Pkl1su0B/cgF2vPqMPKqMWTDUU0SHkUk320Xdv7YbMbAyKkuOYPAi7wZzCVZggU6NBr9nMwhcjWZeUWyFyy/2wIDAQAB",
-  "revision": 165,
+  "revision": 173,
   "plugins": [
     {
       "id": "r002",
@@ -248,17 +248,6 @@
       "minCoreVersion": "2.1.8"
     },
     {
-      "id": "p019",
-      "type": "site",
-      "name": "P019",
-      "version": "1.0.0",
-      "description": "Film and series catalog, search and episodes",
-      "manifest": "packages/p019/1.0.0/manifest.json",
-      "manifestSha256": "b463333006a69013f562e4c574960182447b64ebc0b2df9e0faf9d8685fc8c52",
-      "minAppVersion": "2.0.3",
-      "minCoreVersion": "2.1.10"
-    },
-    {
       "id": "r019",
       "type": "resolver",
       "name": "R019",
@@ -303,17 +292,6 @@
       "minCoreVersion": "2.1.10"
     },
     {
-      "id": "p016",
-      "type": "site",
-      "name": "P016",
-      "version": "1.0.0",
-      "description": "Movie catalog, search, filters and details",
-      "manifest": "packages/p016/1.0.0/manifest.json",
-      "manifestSha256": "9ef983b09f4818b89f5491fa4b6e0aaf9bd769165214d0f9e58ed08b0587f4bc",
-      "minAppVersion": "2.0.1",
-      "minCoreVersion": "2.1.8"
-    },
-    {
       "id": "r017",
       "type": "resolver",
       "name": "R017",
@@ -325,17 +303,6 @@
       "minCoreVersion": "2.1.15"
     },
     {
-      "id": "p017",
-      "type": "site",
-      "name": "P017",
-      "version": "1.0.0",
-      "description": "Official film and series catalog with seasons and episodes",
-      "manifest": "packages/p017/1.0.0/manifest.json",
-      "manifestSha256": "a02dcd5d9d9718f8c44688741d586fdec89661e1e0b47f57c5d840a7286997cb",
-      "minAppVersion": "2.0.1",
-      "minCoreVersion": "2.1.15"
-    },
-    {
       "id": "r018",
       "type": "resolver",
       "name": "R018",
@@ -343,17 +310,6 @@
       "description": "Film HLS proxy and series PlayerJS adapter",
       "manifest": "packages/r018/1.0.0/manifest.json",
       "manifestSha256": "32044cb177638c5563c224927c82cbb229931370f78e5709a016bf44c0c60753",
-      "minAppVersion": "2.0.1",
-      "minCoreVersion": "2.1.10"
-    },
-    {
-      "id": "p018",
-      "type": "site",
-      "name": "P018",
-      "version": "1.0.0",
-      "description": "Film and series catalog with source-backed seasons",
-      "manifest": "packages/p018/1.0.0/manifest.json",
-      "manifestSha256": "7b8e7190a46215abf028800c3043b49fcfd5bda709adb90837edfb2ae8840345",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.10"
     },
@@ -378,6 +334,94 @@
       "manifestSha256": "f199d6260f282792077f9ac2b4e33fed9cd14aeabb35afb1da932aa4d2d09862",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
+    },
+    {
+      "id": "p016",
+      "type": "site",
+      "name": "P016",
+      "version": "1.0.1",
+      "description": "Movie catalog, search, filters and details",
+      "manifest": "packages/p016/1.0.1/manifest.json",
+      "manifestSha256": "3236cb6dd2294f3ba325db760110e3989f09bddbfa5cc02013f8ca85e7ae90dc",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.8"
+    },
+    {
+      "id": "p017",
+      "type": "site",
+      "name": "P017",
+      "version": "1.0.1",
+      "description": "Official film and series catalog with seasons and episodes",
+      "manifest": "packages/p017/1.0.1/manifest.json",
+      "manifestSha256": "4b589bdc72d58d510b761ffa69f3c279ceb4f6766651dfedecd9d3db781135c4",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.15"
+    },
+    {
+      "id": "p018",
+      "type": "site",
+      "name": "P018",
+      "version": "1.0.1",
+      "description": "Film and series catalog with source-backed seasons",
+      "manifest": "packages/p018/1.0.1/manifest.json",
+      "manifestSha256": "645f53908c1ef72db3292866525c434f983c11c3f31deb68b8065f8973381525",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.10"
+    },
+    {
+      "id": "p019",
+      "type": "site",
+      "name": "P019",
+      "version": "1.0.1",
+      "description": "Film and series catalog, search and episodes",
+      "manifest": "packages/p019/1.0.1/manifest.json",
+      "manifestSha256": "5d7bd9473411b167421e9ce4443f10fe38307330d640317c63056fd1eb5d975b",
+      "minAppVersion": "2.0.3",
+      "minCoreVersion": "2.1.10"
+    },
+    {
+      "id": "r020",
+      "type": "resolver",
+      "name": "R020",
+      "version": "1.0.0",
+      "description": "Playback source resolver",
+      "manifest": "packages/r020/1.0.0/manifest.json",
+      "manifestSha256": "990bf43f1d2420f3e170593e7a08f3cb18f44ca9c4460d525dfa20998a16abf3",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.15"
+    },
+    {
+      "id": "p020",
+      "type": "site",
+      "name": "P020",
+      "version": "1.0.0",
+      "description": "Catalog, search and episode lists",
+      "manifest": "packages/p020/1.0.0/manifest.json",
+      "manifestSha256": "05265a9d8c7848113137f00f3f9c408fdc790741d5c058f8e90af4c481d85170",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.10"
+    },
+    {
+      "id": "r021",
+      "type": "resolver",
+      "name": "R021",
+      "version": "1.0.0",
+      "description": "Playback source resolver",
+      "manifest": "packages/r021/1.0.0/manifest.json",
+      "manifestSha256": "dd982f70dddc5fbb15356070e0f8dcc626039f153d637e7fc7e256d0a3763f7d",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.15"
+    },
+    {
+      "id": "p021",
+      "type": "site",
+      "name": "P021",
+      "version": "1.0.0",
+      "description": "Catalog, search and episode lists",
+      "manifest": "packages/p021/1.0.0/manifest.json",
+      "manifestSha256": "2afe6688642a6899333c35b116ae88f9e3ccb631b22dd15ca8942d951840d2ba",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.15"
     }
   ],
   "alternatives": [
@@ -699,6 +743,50 @@
       "manifestSha256": "de0b2c0c582e37c4997bf600182ff14c4c9bc5cb72b9b58c35ed71d302787049",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
+    },
+    {
+      "id": "p016",
+      "type": "site",
+      "name": "P016",
+      "version": "1.0.0",
+      "description": "Movie catalog, search, filters and details",
+      "manifest": "packages/p016/1.0.0/manifest.json",
+      "manifestSha256": "9ef983b09f4818b89f5491fa4b6e0aaf9bd769165214d0f9e58ed08b0587f4bc",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.8"
+    },
+    {
+      "id": "p017",
+      "type": "site",
+      "name": "P017",
+      "version": "1.0.0",
+      "description": "Official film and series catalog with seasons and episodes",
+      "manifest": "packages/p017/1.0.0/manifest.json",
+      "manifestSha256": "a02dcd5d9d9718f8c44688741d586fdec89661e1e0b47f57c5d840a7286997cb",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.15"
+    },
+    {
+      "id": "p018",
+      "type": "site",
+      "name": "P018",
+      "version": "1.0.0",
+      "description": "Film and series catalog with source-backed seasons",
+      "manifest": "packages/p018/1.0.0/manifest.json",
+      "manifestSha256": "7b8e7190a46215abf028800c3043b49fcfd5bda709adb90837edfb2ae8840345",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.10"
+    },
+    {
+      "id": "p019",
+      "type": "site",
+      "name": "P019",
+      "version": "1.0.0",
+      "description": "Film and series catalog, search and episodes",
+      "manifest": "packages/p019/1.0.0/manifest.json",
+      "manifestSha256": "b463333006a69013f562e4c574960182447b64ebc0b2df9e0faf9d8685fc8c52",
+      "minAppVersion": "2.0.3",
+      "minCoreVersion": "2.1.10"
     }
   ]
 }

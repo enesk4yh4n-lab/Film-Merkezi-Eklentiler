@@ -74,7 +74,7 @@
       return {contentId:key,type:type,providerId:'p017',pageUrl:page,title:title,rawTitle:title,poster:poster,
         year:year?Number(year[1]):card.year||null, description:U.clean(schema.description),
         genres:Array.isArray(schema.genre)?schema.genre:schema.genre?[schema.genre]:[],
-        episodes:episodes,seasons:seasons,sources:[],subtitles:[]};
+        cast:(Array.isArray(schema.actor)?schema.actor:[]).map(function (actor) { return U.clean(actor && actor.name); }).filter(function (name) { return !!name; }),episodes:episodes,seasons:seasons,sources:[],subtitles:[]};
     });
   }
 
@@ -119,6 +119,7 @@
   };
   Provider.prototype.options = function () { return Promise.resolve({genres:[],years:[],lang:[],imdb:[]}); };
 
+  Provider.prototype.seriesLanguage = function () { return Promise.resolve({language: ''}); };
   function Resolver(log,now) { this.delegate=context.createResolver('r017',log,now); }
   Resolver.prototype.cancel=function () {this.delegate.cancel();};
   Resolver.prototype.resolve=function (content,deadline,notify,hints) {return this.delegate.resolve(content,deadline,notify,hints);};

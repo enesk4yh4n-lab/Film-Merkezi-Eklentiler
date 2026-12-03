@@ -68,7 +68,7 @@
       var title = U.clean(schema.name) || text(main,'h1').replace(/ izle$/i,'');
       if (!title) throw Error('P019: Missing content title.');
       var out = card(selected,title,image(typeof schema.image === 'string' ? schema.image : '',selected) || input.poster || '',schema.datePublished || schema.dateCreated || input.year,schema.aggregateRating && schema.aggregateRating.ratingValue);
-      out.episodes=[];out.seasons=[];out.sources=[];out.subtitles=[];
+      out.cast=(Array.isArray(schema.actor)?schema.actor:[]).map(function (actor) { return U.clean(actor && actor.name); }).filter(function (name) { return !!name; });out.episodes=[];out.seasons=[];out.sources=[];out.subtitles=[];
       out.description=U.clean(schema.description);
       out.genres=Array.isArray(schema.genre)?schema.genre:typeof schema.genre==='string'?[schema.genre]:[];
       if (schema.adult === true) out.contentSafety={adult:true};
@@ -134,6 +134,7 @@
     genres.forEach(function(g){quick.push({id:'genre:'+g[1],label:g[2],types:['movie'],query:{type:'movie',url:base+'/tur/'+g[0]+'/'}});});
     return Promise.resolve({genres:[],years:[],lang:[],imdb:[],quickFilters:quick});
   };
+  Provider.prototype.seriesLanguage = function () { return Promise.resolve({language: ''}); };
   function Resolver(log,now){this.delegate=context.createResolver('r019',log,now);}
   Resolver.prototype.cancel=function(){this.delegate.cancel();};
   Resolver.prototype.resolve=function(content,deadline,notify,hints){return this.delegate.resolve(content,deadline,notify,hints);};
