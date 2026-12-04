@@ -129,5 +129,20 @@
   "yandex-download": ["https://downloader.disk.yandex.com.tr"],
   "yandex-download-ru": ["https://downloader.disk.yandex.ru"],
   "yandex-storage": ["https://mds.storage.yandex.net"],
-  "drakkar-media": ["https://cdn2.blueflix.top"]
+  "drakkar-media": ["https://cdn2.blueflix.top"],
+  "videoplays-storage": [
+    "https://storage3.storagedomain.cfd",
+    "https://storage3.storagedomain1.cfd",
+    "https://storage3.storagedomain2.cfd",
+    "https://storage3.storagedomain3.cfd",
+    "https://storage3.storagedomain4.cfd",
+    "https://storagedomain.cfd",
+    "https://storagedomain1.cfd",
+    "https://storagedomain2.cfd",
+    "https://storagedomain3.cfd",
+    "https://storagedomain4.cfd"
+  ],
+  "streamcore-storage": [
+    "https://storage1.stream-storage.com"
+  ]
 }

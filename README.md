@@ -4,8 +4,7 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 
 ## Son güncelleme
 
-**3 Aralık 2026** · P016–P019 afiş/detay düzeltmeleri; yeni P020/R020 ve P021/R021 paketleri. [Sürüm notları](CHANGELOG.md).
-
+**4 Aralık 2026** · Yeni **P022 / R022 1.0.0**: film, dizi ve animasyon katalogları, arama, sezon/bölüm listeleri ve iki kaynak ailesi. [Sürüm notları](CHANGELOG.md).
 
 | Site | Sürüm | Çözümleyici | Sürüm |
 |---|---|---|---|
@@ -28,6 +27,7 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 | P019 | 1.0.1 | R019 | 1.0.0 |
 | P020 | 1.0.0 | R020 | 1.0.0 |
 | P021 | 1.0.0 | R021 | 1.0.0 |
+| P022 | 1.0.0 | R022 | 1.0.0 |
 
 Etkin paketlerin toplam ağ izin bütçesi mevcut WGT kapasitesiyle sınırlıdır; bütün paketleri aynı anda kurmak mümkün olmayabilir. İstediğiniz siteleri seçerek kurun.
 

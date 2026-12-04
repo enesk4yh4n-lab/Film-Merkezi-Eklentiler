@@ -1,3 +1,11 @@
+## P022 / R022 1.0.0 · 4 Aralık 2026
+
+- **P022:** Film, dizi ve animasyon katalogları; arama, sayfalama, tür filtreleri ve sıralı sezon/bölüm listeleri eklendi. Küçük afişler ve mevcut yetişkin içerik filtresine metadata aktarımı desteklenir.
+- **R022:** İki kaynak ailesi, alternatif kaynak denemesi, ses ve altyazı bağlantıları eklendi. Ağ izinleri imzalı paket politikasından alınır; site betikleri çalıştırılmaz.
+- Tizen 3 emülatöründe film ve bölüm oynatma, duraklatma/devam ve iki yönlü sarma sınandı. Fiziksel TV sesi/senkronu bu turda doğrulanmadı.
+
+Minimum WGT **2.0.3**, çekirdek **2.1.15**. Diğer paketler, WGT, çekirdek ve SDK değişmedi. Güncelleme Merkezi üzerinden P022 seçildiğinde R022 bağımlılığı birlikte kurulur.
+
 ## Eklenti güncellemeleri · 3 Aralık 2026
 
 - **P016 1.0.1:** Eski Tizen cihazlarında görünmeyen afişler için uyumlu görsel biçimi kullanılır.

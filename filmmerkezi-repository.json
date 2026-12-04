@@ -3,7 +3,7 @@
   "id": "film-merkezi-eklentiler",
   "name": "Film Merkezi Eklentiler",
   "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5asyOWYkiWXZNeUMmYocbH2+VxPU+BkA/Yk22PhuRpWMo/h1nw/LfWL7ZrPcxo8loJ2VPwbeo05KAtE1H1LUieNRHgMMBMwJaeuV2JvyS8+JNMqrGDhkywDMNNZT4H32uOpQlfZmkNf+tE5EKfFKBNuj5dwlPN0E5/y1B0230WlcIb6JsE40ZmZqzfSuGtprwrNSc0Mx4MQhD56NBmQZUyfrUCYuh27x0ozzUjNLx3JJKpXeS2xWuZv69gFjO+R/Pkl1su0B/cgF2vPqMPKqMWTDUU0SHkUk320Xdv7YbMbAyKkuOYPAi7wZzCVZggU6NBr9nMwhcjWZeUWyFyy/2wIDAQAB",
-  "revision": 173,
+  "revision": 175,
   "plugins": [
     {
       "id": "r002",
@@ -421,6 +421,28 @@
       "manifest": "packages/p021/1.0.0/manifest.json",
       "manifestSha256": "2afe6688642a6899333c35b116ae88f9e3ccb631b22dd15ca8942d951840d2ba",
       "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.15"
+    },
+    {
+      "id": "r022",
+      "type": "resolver",
+      "name": "R022",
+      "version": "1.0.0",
+      "description": "Public video source resolver",
+      "manifest": "packages/r022/1.0.0/manifest.json",
+      "manifestSha256": "524ec7e0a8268943d99f7fef3358864ddb5f5964552085203d96d1b559df2189",
+      "minAppVersion": "2.0.3",
+      "minCoreVersion": "2.1.15"
+    },
+    {
+      "id": "p022",
+      "type": "site",
+      "name": "P022",
+      "version": "1.0.0",
+      "description": "Catalog, search, seasons and episodes",
+      "manifest": "packages/p022/1.0.0/manifest.json",
+      "manifestSha256": "69b10dc46b556002ffc097d415b6839a7ad3bf1c8ba22341c5d52d07b78a26d4",
+      "minAppVersion": "2.0.3",
       "minCoreVersion": "2.1.15"
     }
   ],
