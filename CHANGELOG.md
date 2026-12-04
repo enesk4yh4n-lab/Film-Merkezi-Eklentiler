@@ -1,3 +1,9 @@
+## P013, P014, P019 ve P021 · 4 Aralık 2026
+
+- **P013 1.0.3 ve P014 1.0.1** · Aramada başlık ve tür kontrol edilirken gereksiz detay istekleri azaltıldı. Dizi detayını açtığınızda sezonlar ve bölümler yine yüklenir.
+- **P019 1.0.2** · İçerik adı sayfanın ana başlığından alınır. Tanıtım metninin film adına karışması düzeltildi.
+- **P021 1.0.1** · Filmin özgün adı kendi detayından okunur. Benzer içerik önerilerindeki adların yanlış filme yazılması önlenir.
+
 ## P022 / R022 1.0.0 · 4 Aralık 2026
 
 - **P022:** Film, dizi ve animasyon katalogları; arama, sayfalama, tür filtreleri ve sıralı sezon/bölüm listeleri eklendi. Küçük afişler ve mevcut yetişkin içerik filtresine metadata aktarımı desteklenir.

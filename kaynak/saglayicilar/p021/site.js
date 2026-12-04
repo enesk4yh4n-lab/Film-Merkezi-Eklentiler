@@ -35,8 +35,9 @@
       var type = m[3] ? 'episode' : m[1] === 'film' ? 'movie' : 'series', schemaType = type === 'episode' ? 'TVEpisode' : type === 'movie' ? 'Movie' : 'TVSeries';
       var schema = env.schema.filter(function (s) { return s['@type'] === schemaType && safe(s.url, page).replace(/\/$/, '') === page.replace(/\/$/, ''); })[0] || {};
       var heading = text(d, 'h1.series-title,h1.movie-title,h1'); if (!heading) throw Error('P021: İçerik bilgileri okunamadı.');
-      var out = root.PlayerCore.copy(card), y = /\b(?:19|20)\d{2}\b/.exec(schema.datePublished || schema.startDate || text(d, '.series-year,.movie-year'));
+      var out = root.PlayerCore.copy(card), y = /\b(?:19|20)\d{2}\b/.exec(schema.startDate || schema.releaseDate || text(d, '.watch-title-top .series-year,.watch-title-top .movie-year') || schema.datePublished);
       out.title = U.clean(schema.name) || heading; out.rawTitle = out.title; out.type = type;
+      out.originalTitle = U.clean(schema.alternateName) || text(d, '.watch-title-top .original-title') || out.originalTitle || '';
       out.description = text(d, '.series-description,.movie-description,.episode-description') || U.clean(schema.description);
       out.genres = Array.isArray(schema.genre) ? schema.genre.map(function (g) { return U.clean(g); }) : [];
       out.cast = Array.isArray(schema.actor) ? schema.actor.map(function (a) { return U.clean(a && a.name); }).filter(Boolean) : [];
@@ -51,7 +52,8 @@
           episode: {seriesId: out.contentId, seriesTitle: out.title, season: Number(e[3]), number: Number(e[4])}, sources: [], subtitles: []});
       });
       out.episodes.sort(function (a, b) { return a.episode.season - b.episode.season || a.episode.number - b.episode.number; });
-      out.episodes.forEach(function (e) { if (out.seasons.indexOf(e.episode.season) < 0) out.seasons.push(e.episode.season); }); return out;
+      out.episodes.forEach(function (e) { if (out.seasons.indexOf(e.episode.season) < 0) out.seasons.push(e.episode.season); });
+      return root.ContentIdentity ? root.ContentIdentity.attachDetail(out, root.ContentIdentity.fromPage(body, page)) : out;
     });
   }
   function Provider() { this.client = context.createClient(); this.generation = 0; this.pending = 0; }

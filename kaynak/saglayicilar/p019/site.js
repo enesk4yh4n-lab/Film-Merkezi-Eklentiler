@@ -65,9 +65,10 @@
       if (!main || !canonical || page(canonical.content,selected) !== selected) throw Error('P019: Content page mismatch.');
       var wanted = type === 'series' ? 'TVSeries' : type === 'episode' ? 'TVEpisode' : 'Movie';
       var schema = env.schema.filter(function (entry) { return entry && entry['@type'] === wanted; })[0] || {};
-      var title = U.clean(schema.name) || text(main,'h1').replace(/ izle$/i,'');
+      var heading = text(main,'h1'), title = heading.replace(/ izle$/i,'') || U.clean(schema.name);
       if (!title) throw Error('P019: Missing content title.');
       var out = card(selected,title,image(typeof schema.image === 'string' ? schema.image : '',selected) || input.poster || '',schema.datePublished || schema.dateCreated || input.year,schema.aggregateRating && schema.aggregateRating.ratingValue);
+      out.rawTitle=heading || title;
       out.cast=(Array.isArray(schema.actor)?schema.actor:[]).map(function (actor) { return U.clean(actor && actor.name); }).filter(function (name) { return !!name; });out.episodes=[];out.seasons=[];out.sources=[];out.subtitles=[];
       out.description=U.clean(schema.description);
       out.genres=Array.isArray(schema.genre)?schema.genre:typeof schema.genre==='string'?[schema.genre]:[];
@@ -127,7 +128,7 @@
         return result;
       });
     }
-    return self.request(selected,null,function(b){return details(b,selected,input);},force,'p019-detail');
+    return self.request(selected,null,function(b){return details(b,selected,input);},force,'p019-detail-metadata-v2');
   };
   Provider.prototype.options=function(){
     var quick=[{id:'new',label:'Yeni Eklenenler',types:['movie'],query:{type:'movie'}}];
