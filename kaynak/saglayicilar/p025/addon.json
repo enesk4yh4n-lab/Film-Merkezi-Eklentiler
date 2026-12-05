@@ -1,0 +1,34 @@
+{
+  "id": "p025",
+  "name": "P025",
+  "type": "site",
+  "minAppVersion": "2.0.3",
+  "minCoreVersion": "2.1.15",
+  "description": "Public club film and series catalog",
+  "dependencies": [
+    {
+      "publisher": "PUBLISHER_FINGERPRINT",
+      "id": "r025",
+      "minVersion": "1.0.0",
+      "maxVersion": "2.0.0"
+    }
+  ],
+  "modules": [
+    "site.js"
+  ],
+  "files": [
+    "site.js",
+    "LICENSE.txt"
+  ],
+  "origins": [
+    "https://sinetopya.com",
+    "https://image.tmdb.org"
+  ],
+  "site": {
+    "id": "p025",
+    "prefix": "p025:",
+    "name": "P025",
+    "base": "https://sinetopya.com"
+  },
+  "version": "1.0.0"
+}

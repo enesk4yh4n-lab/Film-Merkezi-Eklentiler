@@ -1,0 +1,25 @@
+{
+  "id": "r023",
+  "name": "R023",
+  "type": "resolver",
+  "minAppVersion": "2.0.3",
+  "minCoreVersion": "2.1.15",
+  "description": "UXPlayer HLS source resolver",
+  "dependencies": [],
+  "modules": [
+    "typed-segments.js",
+    "resolver.js"
+  ],
+  "files": [
+    "typed-segments.js",
+    "resolver.js",
+    "LICENSE.txt"
+  ],
+  "origins": [
+    "https://dizi89.life",
+    "https://dcdlc9f2bddfff97.xyz",
+    "@cdn/uxplayer-media"
+  ],
+  "cdnRegistry": "../cdn-izinleri.json",
+  "version": "1.0.0"
+}

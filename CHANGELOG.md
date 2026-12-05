@@ -1,3 +1,12 @@
+## P023–P025 / R023–R025 1.0.0 · 5 Aralık 2026
+
+- **P023 / R023:** Film, dizi ve animasyon katalogları, arama ve sezon/bölüm listeleri eklendi. Yönlendirmeli video bağlantıları ve eski TV’lerde farklı yanıt türüyle gelen medya parçaları için uyumlu oynatma sağlandı.
+- **P024 / R024:** Dizi kataloğu ve gerçek bölüm arşivi eklendi. Kaynak hazırlığında erişim hatasına yol açan medya listesi isteği düzeltildi; fragman ve uyarı klipleri tam bölüm olarak alınmaz.
+- **P025 / R025:** Film/dizi kataloğu, arama, tür/dil filtreleri ve bölüm listeleri eklendi. Eski Tizen’de katalog sorgusu uyumu sağlandı; küçük afişler ve içeriğe bağlı IMDb bilgileri okunur.
+- Üç çiftin örnek videolarında Tizen 3 emülatöründe oynatma, duraklatma/devam ve iki yönlü sarma sınandı. Yeni fiziksel TV sesi/senkronu kabulü yapılmadı.
+
+Minimum WGT **2.0.3**, çekirdek **2.1.15**. Güncelleme Merkezi’nde site seçilince kendi çözümleyicisi birlikte kurulur. Diğer paketler, WGT, çekirdek ve SDK değişmedi.
+
 ## P013, P014, P019 ve P021 · 4 Aralık 2026
 
 - **P013 1.0.3 ve P014 1.0.1** · Aramada başlık ve tür kontrol edilirken gereksiz detay istekleri azaltıldı. Dizi detayını açtığınızda sezonlar ve bölümler yine yüklenir.

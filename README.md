@@ -4,7 +4,7 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 
 ## Son güncelleme
 
-**4 Aralık 2026** · P013, P014, P019 ve P021 için arama ve eser bilgisi düzeltmeleri yayımlandı. [Sürüm notları](CHANGELOG.md).
+**5 Aralık 2026** · Yeni **P023/R023, P024/R024 ve P025/R025 1.0.0**: yeni kataloglar, arama, sezon/bölüm listeleri ve uyumlu video oynatma. [Sürüm notları](CHANGELOG.md).
 
 | Site | Sürüm | Çözümleyici | Sürüm |
 |---|---|---|---|
@@ -28,6 +28,9 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 | P020 | 1.0.0 | R020 | 1.0.0 |
 | P021 | 1.0.1 | R021 | 1.0.0 |
 | P022 | 1.0.0 | R022 | 1.0.0 |
+| P023 | 1.0.0 | R023 | 1.0.0 |
+| P024 | 1.0.0 | R024 | 1.0.0 |
+| P025 | 1.0.0 | R025 | 1.0.0 |
 
 Etkin paketlerin toplam ağ izin bütçesi mevcut WGT kapasitesiyle sınırlıdır; bütün paketleri aynı anda kurmak mümkün olmayabilir. İstediğiniz siteleri seçerek kurun.
 

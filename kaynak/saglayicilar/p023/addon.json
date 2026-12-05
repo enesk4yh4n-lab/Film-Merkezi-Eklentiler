@@ -1,0 +1,33 @@
+{
+  "id": "p023",
+  "name": "P023",
+  "type": "site",
+  "minAppVersion": "2.0.3",
+  "minCoreVersion": "2.1.15",
+  "description": "Catalog, search, seasons and episodes",
+  "dependencies": [
+    {
+      "publisher": "PUBLISHER_FINGERPRINT",
+      "id": "r023",
+      "minVersion": "1.0.0",
+      "maxVersion": "2.0.0"
+    }
+  ],
+  "modules": [
+    "site.js"
+  ],
+  "files": [
+    "site.js",
+    "LICENSE.txt"
+  ],
+  "origins": [
+    "https://dizi89.life"
+  ],
+  "site": {
+    "id": "p023",
+    "name": "P023",
+    "prefix": "p023:",
+    "base": "https://dizi89.life"
+  },
+  "version": "1.0.0"
+}
