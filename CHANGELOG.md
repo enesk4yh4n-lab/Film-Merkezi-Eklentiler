@@ -1,3 +1,11 @@
+## Tizen 4 uyumu ve kaynak düzeltmeleri · 5 Aralık 2026
+
+- **P014 1.0.2 / R014 1.0.3:** Tizen 4’te katalogların gelmemesi ve oynatma isteğinin zaman aşımına uğraması giderildi. Tizen 3’ün mevcut ağ yolu korundu.
+- **R018 1.0.2:** Tizen 4’te bölüm oynatıcısının erişim reddi düzeltildi; film kaynağı ve Tizen 3 taşıma tercihi korundu.
+- **R019 1.0.1:** Değişen medya sunucusu ve oynatıcıdan farklı dosya kimliği nedeniyle açılmayan iki kaynak seçeneği düzeltildi.
+
+Tizen 3 ve 4 emülatörlerinde ilgili beş kaynak ayrı ayrı 10 saniye görüntülü oynatıldı. Her iki sürümde katalog, liste, arama ve detay kontrolleri geçti. Yeni fiziksel TV sesi/senkronu kabulü yapılmadı. WGT, çekirdek, SDK ve diğer paketler değişmedi.
+
 ## Eklenti düzeltmeleri · 5 Aralık 2026
 
 - **P009 1.0.1 / R009 1.0.2:** Katalog ve kaynak isteklerinde erişim reddine yol açan istemci başlıkları düzeltildi.

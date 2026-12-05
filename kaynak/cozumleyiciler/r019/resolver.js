@@ -4,7 +4,7 @@
   var base='https://www.hdfilmcehennemi2.biz', vipOrigin='https://vidload.top';
   var movie=/^\/(?:[a-z0-9]+-)*[a-z0-9]+-izle(?:-[a-z0-9]+)*\/?$/;
   var episode=/^\/dizi\/[a-z0-9-]+\/sezon-[1-9]\d*\/bolum-[1-9]\d*\/?$/;
-  var vipHost=/(?:^|\.)(?:haccodavayup\.shop|pictureupfans\.site)$/i;
+  var vipHost=/(?:^|\.)(?:haccodavayup\.shop|pictureupfans\.site|zingurepicture\.shop)$/i;
   var molyHost=/^vidmoly\.(?:net|biz|me)$/;
   var molyMedia=/(?:^|\.)(?:upvm\.online|vmpx\.online|vmnow\.online)$/i;
   function fail(stage,message){var e=Error('R019: '+message);e.stage=stage;return e;}
@@ -53,9 +53,10 @@
         format:ext[1].toLowerCase(),referer:frame,packageKey:context.key};
     }).filter(Boolean);
   }
+  // The checked embed owns its active player config. Moly may use a distinct CDN asset ID.
   function checkedMedia(file,frame,link,allowed) {
     var url=I.publicUrl(file,frame), p=url&&new root.URL(url);
-    if(!p||p.port||p.hash||!allowed.test(p.hostname)||!new RegExp('/'+link+'(?:/|_)','i').test(p.pathname)||!/\.m3u8$/i.test(p.pathname))
+    if(!p||p.port||p.hash||!allowed.test(p.hostname)||!(new RegExp('/'+link+'(?:/|_)','i').test(p.pathname)||allowed===molyMedia&&/^\/hls2\/\d{2}\/\d{5}\/[a-z0-9]{8,32}_[a-z,]+\.urlset\/master\.m3u8$/i.test(p.pathname))||!/\.m3u8$/i.test(p.pathname))
       throw fail('policy','Media host or identity mismatch.');
     return url;
   }

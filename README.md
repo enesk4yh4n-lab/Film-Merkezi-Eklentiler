@@ -4,7 +4,7 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 
 ## Son güncelleme
 
-**5 Aralık 2026** · **P009/R009, R012, R018 ve R020**: erişim başlıkları, ek bölüm kaynakları ve farklı medya sunucularında oynatma düzeltildi. WGT/çekirdek değişmedi. [Sürüm notları](CHANGELOG.md).
+**5 Aralık 2026** · **P014/R014, R018 ve R019**: Tizen 4 katalog/oynatma uyumu ve değişen medya bağlantıları düzeltildi; Tizen 3 gerileme kontrolleri geçti. WGT/çekirdek değişmedi. [Sürüm notları](CHANGELOG.md).
 
 | Site | Sürüm | Çözümleyici | Sürüm |
 |---|---|---|---|
@@ -19,12 +19,12 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 | P011 | 1.0.1 | R011 | 1.0.2 |
 | P012 | 1.0.1 | R012 | 1.0.3 |
 | P013 | 1.0.3 | R013 | 1.0.3 |
-| P014 | 1.0.1 | R014 | 1.0.2 |
+| P014 | 1.0.2 | R014 | 1.0.3 |
 | P015 | 1.0.0 | R015 | 1.0.0 |
 | P016 | 1.0.1 | R016 | 1.0.0 |
 | P017 | 1.0.1 | R017 | 1.0.0 |
-| P018 | 1.0.1 | R018 | 1.0.1 |
-| P019 | 1.0.2 | R019 | 1.0.0 |
+| P018 | 1.0.1 | R018 | 1.0.2 |
+| P019 | 1.0.2 | R019 | 1.0.1 |
 | P020 | 1.0.0 | R020 | 1.0.1 |
 | P021 | 1.0.1 | R021 | 1.0.0 |
 | P022 | 1.0.0 | R022 | 1.0.0 |

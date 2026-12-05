@@ -3,7 +3,7 @@
   "id": "r019",
   "name": "R019",
   "type": "resolver",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minAppVersion": "2.0.3",
   "minCoreVersion": "2.1.10",
   "description": "VIP and Moly media adapters",
@@ -25,6 +25,7 @@
     "https://srt.vidmoly.me",
     "https://*.upvm.online",
     "https://*.vmpx.online",
-    "https://*.vmnow.online"
+    "https://*.vmnow.online",
+    "https://*.zingurepicture.shop"
   ]
 }

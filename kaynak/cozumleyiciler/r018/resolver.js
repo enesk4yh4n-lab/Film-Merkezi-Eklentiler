@@ -1,6 +1,7 @@
 (function (root) {
   'use strict';
   var context=root.FilmPlugins.context(), I=root.InertPlayerData, U=root.CatalogUtils, param=root.CatalogSiteKit.param;
+  var usePlatformApi=!/\bTizen 4\.0(?:[; )]|$)/i.test(root.navigator&&root.navigator.userAgent||'');
   var base='https://liderfilmizle.vip', player='https://play.liderfilm.cc', embedded='https://x.ag2m5.cfd';
   var episodeMedia=/^https:\/\/[a-z0-9-]+\.uk-traffic-076\.com$/;
   var film=/^\/[a-z0-9-]+$/, episode=/^\/dizi\/[a-z0-9-]+\/sezon-[1-9]\d*\/bolum-[1-9]\d*$/;
@@ -54,7 +55,7 @@
     return {url:u,type:'hls',referer:frame,subtitles:subs};
   }
 
-  function Resolver(){this.client=context.createClient();this.media=context.createClient({media:true});this.api=context.createClient({platformText:true});this.generation=0;}
+  function Resolver(){this.client=context.createClient();this.media=context.createClient({media:true});this.api=context.createClient({platformText:usePlatformApi});this.generation=0;}
   Resolver.prototype.cancel=function(){this.generation++;this.client.cancel();this.media.cancel();this.api.cancel();};
   Resolver.prototype.resolve=function(content,deadline,notify){
     this.cancel();
@@ -86,7 +87,7 @@
           var address=getUrl(I.literal(playerBody,call.index+call[0].length).value,url,embedded,/^\/dl$/);
           if(!address||param(address,'op')!=='get_stream'||!/^\d{1,12}$/.test(param(address,'view_id'))||!param(address,'hash'))
             throw fail('identity','Bölüm oynatma isteğinin biçimi geçersiz.');
-          return get(self.api,address,url,{'Sec-Fetch-Site':'same-origin','Sec-Fetch-Mode':'cors','Sec-Fetch-Dest':'empty'}).then(function(text){
+          return get(self.api,address,url,{'Origin':embedded,'Sec-Fetch-Site':'same-origin','Sec-Fetch-Mode':'cors','Sec-Fetch-Dest':'empty'}).then(function(text){
             var data=parsedJson(text);
             if(!data||typeof data!=='object'||Array.isArray(data))
               throw fail('decode','Oynatma sunucusunun yanıtı geçersiz.');
