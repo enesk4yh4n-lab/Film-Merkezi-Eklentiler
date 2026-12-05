@@ -207,7 +207,16 @@
         return self.client.post(api, 'hash=' + identity[1] + '&r=' + encodeURIComponent(sourcePage) + '&s=', { 'Content-Type': 'application/x-www-form-urlencoded', 'X-Requested-With': 'XMLHttpRequest', Referer: address }, { deadline: deadline, timeoutMs: Math.min(7000, Math.max(1, deadline - Date.now())), byteLimit: 2097152 }).then(function (response) {
           if (generation !== self.generation) { var e = fail('cancel', 'İptal edildi.'); e.cancelled = true; throw e; }
           var data; try { data = JSON.parse(response.body); } catch (ignore) { throw fail('decode', 'Oynatma yanıtı okunamadı.'); }
-          if (data && data.videoSrc) { var embed = I.publicUrl(data.videoSrc, address); if (embed) return external(embed, row); }
+          if (data && data.videoSrc) {
+            var embed = I.publicUrl(data.videoSrc, address), wrapper = embed && new root.URL(embed);
+            if (wrapper && wrapper.origin === base && wrapper.pathname === '/img/telif.php') {
+              var wrapped = /(?:^|&)id=([^&]*)/.exec(wrapper.search.slice(1)), target = '';
+              if (wrapped) { try { target = decodeURIComponent(wrapped[1]); } catch (ignore) {} }
+              var match = /^https:\/\/www\.youtube\.com\/watch\?v=([A-Za-z0-9_-]{11})(?:&|$)/.exec(target);
+              if (match) return youtube(match[1], row);
+            }
+            if (embed) return external(embed, row);
+          }
           var candidates = data && data.hls === true ? [{ file: data.securedLink || data.videoSource }] : data && Array.isArray(data.videoSources) ? data.videoSources : [];
           return candidates.slice(0, 8).reduce(function (chain, candidate) { return chain.then(function () {
             var media = I.publicUrl(candidate.file, address), m = media && new root.URL(media);

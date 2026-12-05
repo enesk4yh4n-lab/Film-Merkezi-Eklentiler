@@ -2,7 +2,7 @@
   'use strict';
   var context=root.FilmPlugins.context(), I=root.InertPlayerData, U=root.CatalogUtils, param=root.CatalogSiteKit.param;
   var base='https://liderfilmizle.vip', player='https://play.liderfilm.cc', embedded='https://x.ag2m5.cfd';
-  var episodeMedia='https://qp21.uk-traffic-076.com';
+  var episodeMedia=/^https:\/\/[a-z0-9-]+\.uk-traffic-076\.com$/;
   var film=/^\/[a-z0-9-]+$/, episode=/^\/dizi\/[a-z0-9-]+\/sezon-[1-9]\d*\/bolum-[1-9]\d*$/;
   var vod=/^\/vod\/([a-z0-9_-]{5,64})$/i, embed=/^\/embed-([a-z0-9]{8,32})\.html$/i;
   function fail(stage,message){var e=Error('R018: '+message);e.stage=stage;return e;}
@@ -54,8 +54,8 @@
     return {url:u,type:'hls',referer:frame,subtitles:subs};
   }
 
-  function Resolver(){this.client=context.createClient();this.media=context.createClient({media:true});this.generation=0;}
-  Resolver.prototype.cancel=function(){this.generation++;this.client.cancel();this.media.cancel();};
+  function Resolver(){this.client=context.createClient();this.media=context.createClient({media:true});this.api=context.createClient({platformText:true});this.generation=0;}
+  Resolver.prototype.cancel=function(){this.generation++;this.client.cancel();this.media.cancel();this.api.cancel();};
   Resolver.prototype.resolve=function(content,deadline,notify){
     this.cancel();
     var self=this,generation=this.generation,page=I.publicUrl(content.pageUrl),p=page&&new root.URL(page),out=[],rows=[],last;
@@ -66,17 +66,18 @@
       if(generation!==self.generation){var e=fail('cancel','İptal edildi.');e.cancelled=true;throw e;}
       if(Date.now()>=deadline)throw fail('timeout','Kaynak zaman aşımı.');
     }
-    function get(client,u,ref){
+    function get(client,u,ref,headers){
       check();
-      return client.get(u,ref,{}, {deadline:deadline,timeoutMs:Math.min(7500,Math.max(1,deadline-Date.now())),byteLimit:2097152})
+      headers = headers || {}; headers['User-Agent'] = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36';
+      return client.get(u,ref,headers, {deadline:deadline,timeoutMs:Math.min(7500,Math.max(1,deadline-Date.now())),byteLimit:2097152})
         .then(function(r){check();return r.body;});
     }
     function follow(entry){
       return get(self.client,entry.url,page).then(function(body){
         var m=embed.exec(new root.URL(entry.url).pathname);
         if(!m)return packedVod(body,entry.url);
-        var n=I.doc(body).querySelector('iframe[data-frame-src]');
-        var url=n&&getUrl(n.getAttribute('data-frame-src'),entry.url,embedded,embed);
+        var n=I.doc(body).querySelector('iframe#embed-frame[src], iframe[data-frame-src]');
+        var url=n&&getUrl(n.getAttribute('data-frame-src') || n.getAttribute('src'),entry.url,embedded,embed);
         if(!url||embed.exec(new root.URL(url).pathname)[1]!==m[1])throw fail('identity','Bölüm oynatıcı kimliği eşleşmedi.');
         return get(self.client,url,entry.url).then(function(playerBody){
           if(!/\bnew\s+Playerjs\(\s*\{/.test(playerBody))throw fail('decode','Bölümün etkin oynatıcısı bulunamadı.');
@@ -85,14 +86,15 @@
           var address=getUrl(I.literal(playerBody,call.index+call[0].length).value,url,embedded,/^\/dl$/);
           if(!address||param(address,'op')!=='get_stream'||!/^\d{1,12}$/.test(param(address,'view_id'))||!param(address,'hash'))
             throw fail('identity','Bölüm oynatma isteğinin biçimi geçersiz.');
-          return get(self.client,address,url).then(function(text){
+          return get(self.api,address,url,{'Sec-Fetch-Site':'same-origin','Sec-Fetch-Mode':'cors','Sec-Fetch-Dest':'empty'}).then(function(text){
             var data=parsedJson(text);
             if(!data||typeof data!=='object'||Array.isArray(data))
               throw fail('decode','Oynatma sunucusunun yanıtı geçersiz.');
             if(data.error==='unauthorized')throw fail('access','Kaynak sunucusu oynatma isteğini reddetti.');
             if(data.error||!data.url)throw fail('unavailable','Kaynak sunucusu medya adresi vermedi.');
             if(typeof data.url!=='string')throw fail('decode','Yayın adresinin biçimi geçersiz.');
-            var external=getUrl(data.url,url,episodeMedia,/^\/hls2\/.+\.m3u8$/i);
+            var candidate=I.publicUrl(data.url,url),origin=candidate&&new root.URL(candidate).origin;
+            var external=origin&&episodeMedia.test(origin)?getUrl(candidate,url,origin,/^\/hls2\/.+\.m3u8$/i):'';
             var media=external||getUrl(data.url,url,embedded,/\.m3u8$/i);
             if(!media)throw fail('unsupported','Bölümün medya kökeni veya biçimi doğrulanamadı.');
             return {url:media,type:'hls',referer:external?embedded+'/':url,subtitles:[]};

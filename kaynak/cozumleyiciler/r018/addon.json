@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minAppVersion": "2.0.1",
   "minCoreVersion": "2.1.10",
   "id": "r018",
@@ -17,7 +17,7 @@
     "https://liderfilmizle.vip",
     "https://play.liderfilm.cc",
     "https://x.ag2m5.cfd",
-    "https://qp21.uk-traffic-076.com",
+    "https://*.uk-traffic-076.com",
     "https://img.cdn77s.com"
   ]
 }

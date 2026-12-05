@@ -117,7 +117,7 @@
     function get(url, ref, stage, parse) {
       check();
       self.log('HDFilmDelisi: ' + stage);
-      return network.get(url, ref, { 'User-Agent': 'Mozilla/5.0' }).then(
+      return network.get(url, ref, { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36' }).then(
         function (r) {
           check();
           try {
@@ -155,7 +155,7 @@
               label: 'Vixolity',
               url: media,
               referer: embed,
-              userAgent: 'Mozilla/5.0',
+              userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36',
               destination: 'downloads',
               type: 'hls',
               status: 'ready',

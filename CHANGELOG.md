@@ -1,3 +1,12 @@
+## Eklenti düzeltmeleri · 5 Aralık 2026
+
+- **P009 1.0.1 / R009 1.0.2:** Katalog ve kaynak isteklerinde erişim reddine yol açan istemci başlıkları düzeltildi.
+- **R012 1.0.3:** Bölüm sayfalarındaki doğrudan video kaynaklarının algılanması ve oynatılması düzeltildi.
+- **R018 1.0.1:** Bölüm oynatıcısının API istekleri ve değişen medya sunucularına erişim düzeltildi; film çözümleme yolu korundu.
+- **R020 1.0.1:** Bölüm sayfalarının yönlendirdiği doğrudan video bağlantıları desteklendi.
+
+Tizen 3 emülatöründe değişen kaynaklar kısa oynatma testlerini geçti. Genel tekrar turunda 23 eklentide 48 kaynak denemesi yapıldı; AVPlay sonuçları süre/durum ölçümüdür, fiziksel TV sesi/senkronu kabulü değildir. WGT, çekirdek, SDK ve diğer paketler değişmedi.
+
 ## P023–P025 / R023–R025 1.0.0 · 5 Aralık 2026
 
 - **P023 / R023:** Film, dizi ve animasyon katalogları, arama ve sezon/bölüm listeleri eklendi. Yönlendirmeli video bağlantıları ve eski TV’lerde farklı yanıt türüyle gelen medya parçaları için uyumlu oynatma sağlandı.

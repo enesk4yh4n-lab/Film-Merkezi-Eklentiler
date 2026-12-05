@@ -4,7 +4,7 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 
 ## Son güncelleme
 
-**5 Aralık 2026** · Yeni **P023/R023, P024/R024 ve P025/R025 1.0.0**: yeni kataloglar, arama, sezon/bölüm listeleri ve uyumlu video oynatma. [Sürüm notları](CHANGELOG.md).
+**5 Aralık 2026** · **P009/R009, R012, R018 ve R020**: erişim başlıkları, ek bölüm kaynakları ve farklı medya sunucularında oynatma düzeltildi. WGT/çekirdek değişmedi. [Sürüm notları](CHANGELOG.md).
 
 | Site | Sürüm | Çözümleyici | Sürüm |
 |---|---|---|---|
@@ -15,17 +15,17 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 | P006 | 1.0.0 | R006 | 1.0.4 |
 | P007 | 1.0.2 | R007 | 1.0.6 |
 | P008 | 1.0.1 | R008 | 1.0.4 |
-| P009 | 1.0.0 | R009 | 1.0.1 |
+| P009 | 1.0.1 | R009 | 1.0.2 |
 | P011 | 1.0.1 | R011 | 1.0.2 |
-| P012 | 1.0.1 | R012 | 1.0.2 |
+| P012 | 1.0.1 | R012 | 1.0.3 |
 | P013 | 1.0.3 | R013 | 1.0.3 |
 | P014 | 1.0.1 | R014 | 1.0.2 |
 | P015 | 1.0.0 | R015 | 1.0.0 |
 | P016 | 1.0.1 | R016 | 1.0.0 |
 | P017 | 1.0.1 | R017 | 1.0.0 |
-| P018 | 1.0.1 | R018 | 1.0.0 |
+| P018 | 1.0.1 | R018 | 1.0.1 |
 | P019 | 1.0.2 | R019 | 1.0.0 |
-| P020 | 1.0.0 | R020 | 1.0.0 |
+| P020 | 1.0.0 | R020 | 1.0.1 |
 | P021 | 1.0.1 | R021 | 1.0.0 |
 | P022 | 1.0.0 | R022 | 1.0.0 |
 | P023 | 1.0.0 | R023 | 1.0.0 |

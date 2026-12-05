@@ -104,7 +104,7 @@
 /* saglayicilar/p011/provider.js */
 (function(root){
  'use strict';var P=root.HdfilmDelisiParser,BASE=P.base;
- function Provider(cache,network){root.CatalogClient.call(this,cache,network||root.ChainNetwork.createClient({destination:'downloads'}),{base:BASE,headers:{Accept:'text/html,application/json','User-Agent':'Mozilla/5.0'}});}
+ function Provider(cache,network){root.CatalogClient.call(this,cache,network||root.ChainNetwork.createClient({destination:'downloads'}),{base:BASE,headers:{Accept:'text/html,application/json','User-Agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36'}});}
  Provider.prototype=Object.create(root.CatalogClient.prototype);Provider.prototype.constructor=Provider;
  Provider.prototype.fetch=function(url,parse,force,scope){if(!P.safe(url))return Promise.reject(new Error('HDFilmDelisi dışı katalog bağlantısı reddedildi.'));return this.request(url,null,parse,force,'hdfilmdelisi0160-'+scope);};
  Provider.prototype.home=function(force){var self=this;return this.fetch(BASE+'/',function(body){self.genres=P.options(body);return P.home(body);},force,'home');};
