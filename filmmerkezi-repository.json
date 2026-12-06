@@ -3,30 +3,8 @@
   "id": "film-merkezi-eklentiler",
   "name": "Film Merkezi Eklentiler",
   "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5asyOWYkiWXZNeUMmYocbH2+VxPU+BkA/Yk22PhuRpWMo/h1nw/LfWL7ZrPcxo8loJ2VPwbeo05KAtE1H1LUieNRHgMMBMwJaeuV2JvyS8+JNMqrGDhkywDMNNZT4H32uOpQlfZmkNf+tE5EKfFKBNuj5dwlPN0E5/y1B0230WlcIb6JsE40ZmZqzfSuGtprwrNSc0Mx4MQhD56NBmQZUyfrUCYuh27x0ozzUjNLx3JJKpXeS2xWuZv69gFjO+R/Pkl1su0B/cgF2vPqMPKqMWTDUU0SHkUk320Xdv7YbMbAyKkuOYPAi7wZzCVZggU6NBr9nMwhcjWZeUWyFyy/2wIDAQAB",
-  "revision": 195,
+  "revision": 212,
   "plugins": [
-    {
-      "id": "r002",
-      "type": "resolver",
-      "name": "R002",
-      "version": "1.0.7",
-      "description": "Public watch-asset resolver for P002",
-      "manifest": "packages/r002/1.0.7/manifest.json",
-      "manifestSha256": "b0904f56386b1687b340f24da52a0a432e2b7f0f6e267560a8c2923a98cfd966",
-      "minAppVersion": "2.0.1",
-      "minCoreVersion": "2.1.15"
-    },
-    {
-      "id": "r005",
-      "type": "resolver",
-      "name": "R005",
-      "version": "1.0.1",
-      "description": "Public full-episode HLS resolver for P005",
-      "manifest": "packages/r005/1.0.1/manifest.json",
-      "manifestSha256": "a00bb43abd9d0bd2834c1f7addb07a2a6adfee1c3f74eb558dffbcbb86a82c6a",
-      "minAppVersion": "2.0.1",
-      "minCoreVersion": "2.0.0"
-    },
     {
       "id": "p006",
       "type": "site",
@@ -48,17 +26,6 @@
       "manifestSha256": "c421686ef2170bf95e460d1b49bc3656d024352d9d0cdfd7beef5c6b909c9d84",
       "minAppVersion": "2.0.0",
       "minCoreVersion": "2.1.4"
-    },
-    {
-      "id": "p003",
-      "type": "site",
-      "name": "P003",
-      "version": "1.0.1",
-      "description": "Series and full episode catalog adapter",
-      "manifest": "packages/p003/1.0.1/manifest.json",
-      "manifestSha256": "b9014e5f2905e7250e06fba36c2d6a9be3d24ece094eddaf88d8966c2df84444",
-      "minAppVersion": "2.0.0",
-      "minCoreVersion": "2.0.2"
     },
     {
       "id": "p005",
@@ -116,17 +83,6 @@
       "minCoreVersion": "2.1.10"
     },
     {
-      "id": "r004",
-      "type": "resolver",
-      "name": "R004",
-      "version": "1.0.2",
-      "description": "Hotstream media resolver for P004",
-      "manifest": "packages/r004/1.0.2/manifest.json",
-      "manifestSha256": "f42a52bba5d66e2b509072812520ee37a706df3e5d7fff51b5b9cb40273531e2",
-      "minAppVersion": "2.0.1",
-      "minCoreVersion": "2.1.15"
-    },
-    {
       "id": "r007",
       "type": "resolver",
       "name": "R007",
@@ -160,17 +116,6 @@
       "minCoreVersion": "2.1.10"
     },
     {
-      "id": "r006",
-      "type": "resolver",
-      "name": "R006",
-      "version": "1.0.4",
-      "description": "Multiple media sources and language alternatives for P006",
-      "manifest": "packages/r006/1.0.4/manifest.json",
-      "manifestSha256": "5dcd116202ccb01fc37186e0cbb81ced0b95260b4695d8bd302f2a42856f835f",
-      "minAppVersion": "2.0.1",
-      "minCoreVersion": "2.1.15"
-    },
-    {
       "id": "p015",
       "type": "site",
       "name": "P015",
@@ -191,17 +136,6 @@
       "manifestSha256": "435743709ec81eb169279de37fba7df0fcfab1e78acf17bfac95744d346ce6d8",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.15"
-    },
-    {
-      "id": "r008",
-      "type": "resolver",
-      "name": "R008",
-      "version": "1.0.4",
-      "description": "Active player and HLS media adapter",
-      "manifest": "packages/r008/1.0.4/manifest.json",
-      "manifestSha256": "0b1c23da3719195046ab5a1632448d53689b05d544a9127563d8d30559aa96f0",
-      "minAppVersion": "2.0.1",
-      "minCoreVersion": "2.1.10"
     },
     {
       "id": "p008",
@@ -257,28 +191,6 @@
       "manifestSha256": "05265a9d8c7848113137f00f3f9c408fdc790741d5c058f8e90af4c481d85170",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.10"
-    },
-    {
-      "id": "r021",
-      "type": "resolver",
-      "name": "R021",
-      "version": "1.0.0",
-      "description": "Playback source resolver",
-      "manifest": "packages/r021/1.0.0/manifest.json",
-      "manifestSha256": "dd982f70dddc5fbb15356070e0f8dcc626039f153d637e7fc7e256d0a3763f7d",
-      "minAppVersion": "2.0.1",
-      "minCoreVersion": "2.1.15"
-    },
-    {
-      "id": "p022",
-      "type": "site",
-      "name": "P022",
-      "version": "1.0.0",
-      "description": "Catalog, search, seasons and episodes",
-      "manifest": "packages/p022/1.0.0/manifest.json",
-      "manifestSha256": "69b10dc46b556002ffc097d415b6839a7ad3bf1c8ba22341c5d52d07b78a26d4",
-      "minAppVersion": "2.0.3",
-      "minCoreVersion": "2.1.15"
     },
     {
       "id": "p013",
@@ -369,50 +281,6 @@
       "minCoreVersion": "2.1.15"
     },
     {
-      "id": "r009",
-      "type": "resolver",
-      "name": "R009",
-      "version": "1.0.2",
-      "description": "Active player data and HLS media adapter",
-      "manifest": "packages/r009/1.0.2/manifest.json",
-      "manifestSha256": "3440403e9f079266357ab570cc9956f2b1abc4b5899a07d782c461ff05915483",
-      "minAppVersion": "2.0.1",
-      "minCoreVersion": "2.1.15"
-    },
-    {
-      "id": "p009",
-      "type": "site",
-      "name": "P009",
-      "version": "1.0.1",
-      "description": "Film and series catalog with genuine seasons",
-      "manifest": "packages/p009/1.0.1/manifest.json",
-      "manifestSha256": "ec526dd9a3959574ee5b70579d9d00255ca8d9a1a542c4ceb3e5ed97c498853f",
-      "minAppVersion": "2.0.1",
-      "minCoreVersion": "2.1.8"
-    },
-    {
-      "id": "r012",
-      "type": "resolver",
-      "name": "R012",
-      "version": "1.0.3",
-      "description": "Active JW HLS and session-scoped fragmented MP4 adapter",
-      "manifest": "packages/r012/1.0.3/manifest.json",
-      "manifestSha256": "16549293bd38069b376e6c71b8a610b9f8929f20b38e28171c83e5728a3910cb",
-      "minAppVersion": "2.0.2",
-      "minCoreVersion": "2.1.10"
-    },
-    {
-      "id": "r019",
-      "type": "resolver",
-      "name": "R019",
-      "version": "1.0.1",
-      "description": "VIP and Moly media adapters",
-      "manifest": "packages/r019/1.0.1/manifest.json",
-      "manifestSha256": "59d87453aa35287f943beffe4791bdbf471052a9b0eee03031a294e92e075038",
-      "minAppVersion": "2.0.3",
-      "minCoreVersion": "2.1.10"
-    },
-    {
       "id": "p014",
       "type": "site",
       "name": "P014",
@@ -422,17 +290,6 @@
       "manifestSha256": "b28f27401a397e5adad20f2116b5e2fe9415a78c67f5efcaa6f2ed50fbe132f2",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
-    },
-    {
-      "id": "r013",
-      "type": "resolver",
-      "name": "R013",
-      "version": "1.0.4",
-      "description": "Package-scoped active media adapter",
-      "manifest": "packages/r013/1.0.4/manifest.json",
-      "manifestSha256": "1e3e4a1b452a64ccb388974f2497a050db4ed4ec7d81cdf1a25845c8e08e336e",
-      "minAppVersion": "2.0.2",
-      "minCoreVersion": "2.1.10"
     },
     {
       "id": "r014",
@@ -446,28 +303,6 @@
       "minCoreVersion": "2.1.8"
     },
     {
-      "id": "r015",
-      "type": "resolver",
-      "name": "R015",
-      "version": "1.0.1",
-      "description": "Film source menu, embed and media adapters",
-      "manifest": "packages/r015/1.0.1/manifest.json",
-      "manifestSha256": "44986e60b10e7511b86e9ef4c8727e3cb3db3db297d2167b02fec7c229a1cbdd",
-      "minAppVersion": "2.0.2",
-      "minCoreVersion": "2.1.10"
-    },
-    {
-      "id": "r016",
-      "type": "resolver",
-      "name": "R016",
-      "version": "1.0.1",
-      "description": "Film source menu, embed and media adapters",
-      "manifest": "packages/r016/1.0.1/manifest.json",
-      "manifestSha256": "964657127c02b599dc14d85c99e5b51e4cc7c7c35169c98456f9521f9175f7e0",
-      "minAppVersion": "2.0.2",
-      "minCoreVersion": "2.1.10"
-    },
-    {
       "id": "r018",
       "type": "resolver",
       "name": "R018",
@@ -476,28 +311,6 @@
       "manifest": "packages/r018/1.0.3/manifest.json",
       "manifestSha256": "8662e51feb1e1871fce572c50cbac9d7b71680960b43d13c3f39d28bbb19a1bd",
       "minAppVersion": "2.0.1",
-      "minCoreVersion": "2.1.23"
-    },
-    {
-      "id": "r020",
-      "type": "resolver",
-      "name": "R020",
-      "version": "1.0.2",
-      "description": "Playback source resolver",
-      "manifest": "packages/r020/1.0.2/manifest.json",
-      "manifestSha256": "f4642de8328e5f2b3d5c177b4758857f3bb5eaf10f1a428a9c49d3db0a194edf",
-      "minAppVersion": "2.0.1",
-      "minCoreVersion": "2.1.15"
-    },
-    {
-      "id": "r022",
-      "type": "resolver",
-      "name": "R022",
-      "version": "1.0.1",
-      "description": "Public video source resolver",
-      "manifest": "packages/r022/1.0.1/manifest.json",
-      "manifestSha256": "71e8c87077284fe732e34d3ed982f7103b013ee60e92564b885f64dac1dbec97",
-      "minAppVersion": "2.0.3",
       "minCoreVersion": "2.1.23"
     },
     {
@@ -510,6 +323,193 @@
       "manifestSha256": "b3f56fe6db5898606e7dad0de2d734d4ab0fc8506722600f5a37d3ac69fb7198",
       "minAppVersion": "2.0.3",
       "minCoreVersion": "2.1.23"
+    },
+    {
+      "id": "r002",
+      "type": "resolver",
+      "name": "R002",
+      "version": "1.0.8",
+      "description": "Public watch-asset resolver for P002",
+      "manifest": "packages/r002/1.0.8/manifest.json",
+      "manifestSha256": "d2d5ceebfb2207e5ddb471e44d309b673f922da8e75b80e955d2804ea2430254",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.15"
+    },
+    {
+      "id": "r004",
+      "type": "resolver",
+      "name": "R004",
+      "version": "1.0.3",
+      "description": "Hotstream media resolver for P004",
+      "manifest": "packages/r004/1.0.3/manifest.json",
+      "manifestSha256": "8c4cc8c7cbc0b7b086580af5cc542ff218820a473b5caa50f4b6d2c81a104845",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.15"
+    },
+    {
+      "id": "r005",
+      "type": "resolver",
+      "name": "R005",
+      "version": "1.0.2",
+      "description": "Public full-episode HLS resolver for P005",
+      "manifest": "packages/r005/1.0.2/manifest.json",
+      "manifestSha256": "8ae5ec26f65c4a2bed8a07311fa1f62d0d3fababc2a208257a05ef2c088a4792",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.0.0"
+    },
+    {
+      "id": "r006",
+      "type": "resolver",
+      "name": "R006",
+      "version": "1.0.5",
+      "description": "Multiple media sources and language alternatives for P006",
+      "manifest": "packages/r006/1.0.5/manifest.json",
+      "manifestSha256": "57c473aa5903aa35ddcfd2be0a6797398380ba5b9c3e0a1a2d751351c2f4552a",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.15"
+    },
+    {
+      "id": "r008",
+      "type": "resolver",
+      "name": "R008",
+      "version": "1.0.5",
+      "description": "Active player and HLS media adapter",
+      "manifest": "packages/r008/1.0.5/manifest.json",
+      "manifestSha256": "a87724eb471e23e3a654d5973d9638fed48306a6c9972a2d5ee5bcb094995b9a",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.10"
+    },
+    {
+      "id": "r009",
+      "type": "resolver",
+      "name": "R009",
+      "version": "1.0.3",
+      "description": "Active player data and HLS media adapter",
+      "manifest": "packages/r009/1.0.3/manifest.json",
+      "manifestSha256": "cbd6e794e906b8fef2fbca51ba3c3b70206c6f9c18aae94654f4af88b36a850c",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.15"
+    },
+    {
+      "id": "r012",
+      "type": "resolver",
+      "name": "R012",
+      "version": "1.0.4",
+      "description": "Active JW HLS and session-scoped fragmented MP4 adapter",
+      "manifest": "packages/r012/1.0.4/manifest.json",
+      "manifestSha256": "f130924153823ee6e750f94bc4bd4ef55ef160b60617ee092d1ea4c92fcea0ee",
+      "minAppVersion": "2.0.2",
+      "minCoreVersion": "2.1.10"
+    },
+    {
+      "id": "r013",
+      "type": "resolver",
+      "name": "R013",
+      "version": "1.0.5",
+      "description": "Package-scoped active media adapter",
+      "manifest": "packages/r013/1.0.5/manifest.json",
+      "manifestSha256": "3703dde1f03ba74c5882050843dbd1698e2e7cb60087661c37813b754c698e91",
+      "minAppVersion": "2.0.2",
+      "minCoreVersion": "2.1.10"
+    },
+    {
+      "id": "r015",
+      "type": "resolver",
+      "name": "R015",
+      "version": "1.0.2",
+      "description": "Film source menu, embed and media adapters",
+      "manifest": "packages/r015/1.0.2/manifest.json",
+      "manifestSha256": "6e6bf9cc5174d16861fdd9a34f54821cc2b49c55187837e724f62247ff3b06d4",
+      "minAppVersion": "2.0.2",
+      "minCoreVersion": "2.1.10"
+    },
+    {
+      "id": "r016",
+      "type": "resolver",
+      "name": "R016",
+      "version": "1.0.2",
+      "description": "Film source menu, embed and media adapters",
+      "manifest": "packages/r016/1.0.2/manifest.json",
+      "manifestSha256": "b7eecbf684f6138b2f4488776800b6166158eb8c9c3d5d4d64d57779bfe8f1ec",
+      "minAppVersion": "2.0.2",
+      "minCoreVersion": "2.1.10"
+    },
+    {
+      "id": "r019",
+      "type": "resolver",
+      "name": "R019",
+      "version": "1.0.2",
+      "description": "VIP and Moly media adapters",
+      "manifest": "packages/r019/1.0.2/manifest.json",
+      "manifestSha256": "5e0cd7ee51f8d1f14c61aab9d142778557482d1147644de525edbe3f9e1cf4c7",
+      "minAppVersion": "2.0.3",
+      "minCoreVersion": "2.1.10"
+    },
+    {
+      "id": "r020",
+      "type": "resolver",
+      "name": "R020",
+      "version": "1.0.3",
+      "description": "Playback source resolver",
+      "manifest": "packages/r020/1.0.3/manifest.json",
+      "manifestSha256": "dff4f7016e67b2ed10480f3813afb8b654e0d2535bee684afd12239ee7ef5fe9",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.15"
+    },
+    {
+      "id": "r021",
+      "type": "resolver",
+      "name": "R021",
+      "version": "1.0.1",
+      "description": "Playback source resolver",
+      "manifest": "packages/r021/1.0.1/manifest.json",
+      "manifestSha256": "a4e1dbd7f295952bb3d4d15d532521b60a82b151441c430827a96ff1e7652223",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.15"
+    },
+    {
+      "id": "r022",
+      "type": "resolver",
+      "name": "R022",
+      "version": "1.0.2",
+      "description": "Public video source resolver",
+      "manifest": "packages/r022/1.0.2/manifest.json",
+      "manifestSha256": "459da7fdb7e6c07820299c2abc4ef55f9aaf3193fd2b9a7ff913c5debfe1f2db",
+      "minAppVersion": "2.0.3",
+      "minCoreVersion": "2.1.23"
+    },
+    {
+      "id": "p003",
+      "type": "site",
+      "name": "P003",
+      "version": "1.0.2",
+      "description": "Series and full episode catalog adapter",
+      "manifest": "packages/p003/1.0.2/manifest.json",
+      "manifestSha256": "6090bb1c2034d10f8bb7a4b5988251a740196d0a0418803f4a63168052fd0944",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.0.2"
+    },
+    {
+      "id": "p009",
+      "type": "site",
+      "name": "P009",
+      "version": "1.0.2",
+      "description": "Film and series catalog with genuine seasons",
+      "manifest": "packages/p009/1.0.2/manifest.json",
+      "manifestSha256": "dbc31684c7d5c4a8c0e8d2195219b57a5d696672ff40cae73436e5f5ac6edd19",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.8"
+    },
+    {
+      "id": "p022",
+      "type": "site",
+      "name": "P022",
+      "version": "1.0.1",
+      "description": "Catalog, search, seasons and episodes",
+      "manifest": "packages/p022/1.0.1/manifest.json",
+      "manifestSha256": "2c174c185bf23d756e7a37058a0fb8a4d680f0b1511de1938257a36253d68881",
+      "minAppVersion": "2.0.3",
+      "minCoreVersion": "2.1.15"
     }
   ],
   "alternatives": [
@@ -1115,6 +1115,193 @@
       "description": "Broadcaster-selected Dailymotion source resolver",
       "manifest": "packages/r024/1.0.0/manifest.json",
       "manifestSha256": "68ff48e6ea25781f624fe472d121d5f9e9fc5dfcfbebdeac4e6faa4d449a51b2",
+      "minAppVersion": "2.0.3",
+      "minCoreVersion": "2.1.15"
+    },
+    {
+      "id": "r002",
+      "type": "resolver",
+      "name": "R002",
+      "version": "1.0.7",
+      "description": "Public watch-asset resolver for P002",
+      "manifest": "packages/r002/1.0.7/manifest.json",
+      "manifestSha256": "b0904f56386b1687b340f24da52a0a432e2b7f0f6e267560a8c2923a98cfd966",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.15"
+    },
+    {
+      "id": "r004",
+      "type": "resolver",
+      "name": "R004",
+      "version": "1.0.2",
+      "description": "Hotstream media resolver for P004",
+      "manifest": "packages/r004/1.0.2/manifest.json",
+      "manifestSha256": "f42a52bba5d66e2b509072812520ee37a706df3e5d7fff51b5b9cb40273531e2",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.15"
+    },
+    {
+      "id": "r005",
+      "type": "resolver",
+      "name": "R005",
+      "version": "1.0.1",
+      "description": "Public full-episode HLS resolver for P005",
+      "manifest": "packages/r005/1.0.1/manifest.json",
+      "manifestSha256": "a00bb43abd9d0bd2834c1f7addb07a2a6adfee1c3f74eb558dffbcbb86a82c6a",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.0.0"
+    },
+    {
+      "id": "r006",
+      "type": "resolver",
+      "name": "R006",
+      "version": "1.0.4",
+      "description": "Multiple media sources and language alternatives for P006",
+      "manifest": "packages/r006/1.0.4/manifest.json",
+      "manifestSha256": "5dcd116202ccb01fc37186e0cbb81ced0b95260b4695d8bd302f2a42856f835f",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.15"
+    },
+    {
+      "id": "r008",
+      "type": "resolver",
+      "name": "R008",
+      "version": "1.0.4",
+      "description": "Active player and HLS media adapter",
+      "manifest": "packages/r008/1.0.4/manifest.json",
+      "manifestSha256": "0b1c23da3719195046ab5a1632448d53689b05d544a9127563d8d30559aa96f0",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.10"
+    },
+    {
+      "id": "r009",
+      "type": "resolver",
+      "name": "R009",
+      "version": "1.0.2",
+      "description": "Active player data and HLS media adapter",
+      "manifest": "packages/r009/1.0.2/manifest.json",
+      "manifestSha256": "3440403e9f079266357ab570cc9956f2b1abc4b5899a07d782c461ff05915483",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.15"
+    },
+    {
+      "id": "r012",
+      "type": "resolver",
+      "name": "R012",
+      "version": "1.0.3",
+      "description": "Active JW HLS and session-scoped fragmented MP4 adapter",
+      "manifest": "packages/r012/1.0.3/manifest.json",
+      "manifestSha256": "16549293bd38069b376e6c71b8a610b9f8929f20b38e28171c83e5728a3910cb",
+      "minAppVersion": "2.0.2",
+      "minCoreVersion": "2.1.10"
+    },
+    {
+      "id": "r013",
+      "type": "resolver",
+      "name": "R013",
+      "version": "1.0.4",
+      "description": "Package-scoped active media adapter",
+      "manifest": "packages/r013/1.0.4/manifest.json",
+      "manifestSha256": "1e3e4a1b452a64ccb388974f2497a050db4ed4ec7d81cdf1a25845c8e08e336e",
+      "minAppVersion": "2.0.2",
+      "minCoreVersion": "2.1.10"
+    },
+    {
+      "id": "r015",
+      "type": "resolver",
+      "name": "R015",
+      "version": "1.0.1",
+      "description": "Film source menu, embed and media adapters",
+      "manifest": "packages/r015/1.0.1/manifest.json",
+      "manifestSha256": "44986e60b10e7511b86e9ef4c8727e3cb3db3db297d2167b02fec7c229a1cbdd",
+      "minAppVersion": "2.0.2",
+      "minCoreVersion": "2.1.10"
+    },
+    {
+      "id": "r016",
+      "type": "resolver",
+      "name": "R016",
+      "version": "1.0.1",
+      "description": "Film source menu, embed and media adapters",
+      "manifest": "packages/r016/1.0.1/manifest.json",
+      "manifestSha256": "964657127c02b599dc14d85c99e5b51e4cc7c7c35169c98456f9521f9175f7e0",
+      "minAppVersion": "2.0.2",
+      "minCoreVersion": "2.1.10"
+    },
+    {
+      "id": "r019",
+      "type": "resolver",
+      "name": "R019",
+      "version": "1.0.1",
+      "description": "VIP and Moly media adapters",
+      "manifest": "packages/r019/1.0.1/manifest.json",
+      "manifestSha256": "59d87453aa35287f943beffe4791bdbf471052a9b0eee03031a294e92e075038",
+      "minAppVersion": "2.0.3",
+      "minCoreVersion": "2.1.10"
+    },
+    {
+      "id": "r020",
+      "type": "resolver",
+      "name": "R020",
+      "version": "1.0.2",
+      "description": "Playback source resolver",
+      "manifest": "packages/r020/1.0.2/manifest.json",
+      "manifestSha256": "f4642de8328e5f2b3d5c177b4758857f3bb5eaf10f1a428a9c49d3db0a194edf",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.15"
+    },
+    {
+      "id": "r021",
+      "type": "resolver",
+      "name": "R021",
+      "version": "1.0.0",
+      "description": "Playback source resolver",
+      "manifest": "packages/r021/1.0.0/manifest.json",
+      "manifestSha256": "dd982f70dddc5fbb15356070e0f8dcc626039f153d637e7fc7e256d0a3763f7d",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.15"
+    },
+    {
+      "id": "r022",
+      "type": "resolver",
+      "name": "R022",
+      "version": "1.0.1",
+      "description": "Public video source resolver",
+      "manifest": "packages/r022/1.0.1/manifest.json",
+      "manifestSha256": "71e8c87077284fe732e34d3ed982f7103b013ee60e92564b885f64dac1dbec97",
+      "minAppVersion": "2.0.3",
+      "minCoreVersion": "2.1.23"
+    },
+    {
+      "id": "p003",
+      "type": "site",
+      "name": "P003",
+      "version": "1.0.1",
+      "description": "Series and full episode catalog adapter",
+      "manifest": "packages/p003/1.0.1/manifest.json",
+      "manifestSha256": "b9014e5f2905e7250e06fba36c2d6a9be3d24ece094eddaf88d8966c2df84444",
+      "minAppVersion": "2.0.0",
+      "minCoreVersion": "2.0.2"
+    },
+    {
+      "id": "p009",
+      "type": "site",
+      "name": "P009",
+      "version": "1.0.1",
+      "description": "Film and series catalog with genuine seasons",
+      "manifest": "packages/p009/1.0.1/manifest.json",
+      "manifestSha256": "ec526dd9a3959574ee5b70579d9d00255ca8d9a1a542c4ceb3e5ed97c498853f",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.8"
+    },
+    {
+      "id": "p022",
+      "type": "site",
+      "name": "P022",
+      "version": "1.0.0",
+      "description": "Catalog, search, seasons and episodes",
+      "manifest": "packages/p022/1.0.0/manifest.json",
+      "manifestSha256": "69b10dc46b556002ffc097d415b6839a7ad3bf1c8ba22341c5d52d07b78a26d4",
       "minAppVersion": "2.0.3",
       "minCoreVersion": "2.1.15"
     }

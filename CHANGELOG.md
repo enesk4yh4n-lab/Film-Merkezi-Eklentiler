@@ -1,3 +1,12 @@
+## Eklenti ve ağ uyumu · 7 Aralık 2026
+
+- **P009 1.0.2:** Değişen arama oturumu nedeniyle sonuçların gelmemesi düzeltildi.
+- **P022 1.0.1 / R022 1.0.2:** Yeni site adresine geçildi; eski kayıtlı içerik adresleri yeni adrese yönlendirilir.
+- **R004 1.0.3:** Tizen 8’de uygun alt HLS listesi doğrulandığında AVPlay önceliği eklendi. Tizen 9’un HTML5 yolu ve diğer profiller korundu.
+- **P003 1.0.2; R002 1.0.8, R005 1.0.2, R006 1.0.5, R008 1.0.5, R009 1.0.3, R012 1.0.4, R013 1.0.5, R015 1.0.2, R016 1.0.2, R019 1.0.2, R020 1.0.3, R021 1.0.1:** Doğrulanmış CDN ailelerinin izinleri uyumlu hâle getirildi; yinelenen adresler desteklenen kalıplarla sadeleştirildi.
+
+WGT, çekirdek ve SDK değişmedi. P022’nin yeni adresinde katalog/arama/detay HTTPS yanıtları doğrulandı; yeni adresle emülatör oynatma kabulü tamamlanamadı. R004 için Tizen 8 AVPlay ve Tizen 9 HTML5 görüntü onayı alındı. Yeni fiziksel TV sesi/senkronu kabulü yapılmadı.
+
 ## Kaynak ve Tizen uyumu · 6 Aralık 2026
 
 - **P014 1.0.3 / R014 1.0.4:** Tizen 5 katalog ve oynatma istekleri düzeltildi; Tizen 3/4 yolları korundu.
