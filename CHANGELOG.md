@@ -1,3 +1,13 @@
+## Kaynak ve Tizen uyumu · 6 Aralık 2026
+
+- **P014 1.0.3 / R014 1.0.4:** Tizen 5 katalog ve oynatma istekleri düzeltildi; Tizen 3/4 yolları korundu.
+- **R018 1.0.3:** Değişen bölüm oynatıcı biçimi ve gerekli istek başlıkları desteklendi.
+- **R022 1.0.1:** Tizen 7’de iki kaynak için uygun motor seçimi düzenlendi.
+- **R024 1.0.1:** Tizen 7’de doğrulanan CDN bağlantısından AVPlay ile oynatma sağlandı; diğer sürümlerin yolu korundu.
+- **R013 1.0.4, R015 1.0.1, R016 1.0.1, R020 1.0.2:** Doğrulanan yeni medya sunucusu izinleri eklendi. Bu dört paketin çözümleme kodları değişmedi.
+
+Önce **çekirdek 2.1.23**, ardından eklentileri güncelleyin. P paketleri P014 dışında değişmedi. WGT ve SDK değişmedi. İlgili Tizen 3–7 emülatör kontrolleri yapıldı; AVPlay sonuçları süre/durum ölçümüdür. Yeni fiziksel TV sesi/senkronu kabulü yapılmadı.
+
 ## Tizen 4 uyumu ve kaynak düzeltmeleri · 5 Aralık 2026
 
 - **P014 1.0.2 / R014 1.0.3:** Tizen 4’te katalogların gelmemesi ve oynatma isteğinin zaman aşımına uğraması giderildi. Tizen 3’ün mevcut ağ yolu korundu.

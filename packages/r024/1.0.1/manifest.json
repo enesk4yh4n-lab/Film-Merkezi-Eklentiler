@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "resolver",
+  "dependencies": [],
+  "minCoreVersion": "2.1.23",
+  "id": "r024",
+  "name": "R024",
+  "version": "1.0.1",
+  "minAppVersion": "2.0.3",
+  "modules": [
+    "media-loader.js",
+    "resolver.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "media-loader.js",
+      "size": 1499,
+      "sha256": "a111056935bc63abb0f6c16710f9a69ad3f6dedc927033aae95f33282d709bfc"
+    },
+    {
+      "path": "resolver.js",
+      "size": 5605,
+      "sha256": "776caec4a3d41fb730406fd8428799a44b4dce9c8291b18f6acbf2cae9dfdd29"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 129,
+      "sha256": "463115405832103c4789f16b4060cfe7157cb379c48f649931c8079063e21e1b"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 345,
+      "sha256": "21d319fb57805325d9e746f5c0b654f6b01b078e709fb404f67abe968351be0c"
+    }
+  ]
+}

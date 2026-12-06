@@ -1,7 +1,7 @@
 (function (root) {
   'use strict';
   var context=root.FilmPlugins.context(), I=root.InertPlayerData, U=root.CatalogUtils, param=root.CatalogSiteKit.param;
-  var usePlatformApi=!/\bTizen 4\.0(?:[; )]|$)/i.test(root.navigator&&root.navigator.userAgent||'');
+  var usePlatformApi=!/\bTizen (?:4|5)\.0(?:[; )]|$)/i.test(root.navigator&&root.navigator.userAgent||'');
   var base='https://liderfilmizle.vip', player='https://play.liderfilm.cc', embedded='https://x.ag2m5.cfd';
   var episodeMedia=/^https:\/\/[a-z0-9-]+\.uk-traffic-076\.com$/;
   var film=/^\/[a-z0-9-]+$/, episode=/^\/dizi\/[a-z0-9-]+\/sezon-[1-9]\d*\/bolum-[1-9]\d*$/;
@@ -55,6 +55,24 @@
     return {url:u,type:'hls',referer:frame,subtitles:subs};
   }
 
+  function episodeProxy(body,frame,id){
+    var match=/\bvar\s+CFG\s*=\s*\{\s*src\s*:\s*/.exec(body);
+    if(!match)return null;
+    var address=I.publicUrl(I.literal(body,match.index+match[0].length).value,frame);
+    var proxyUrl=address&&new root.URL(address);
+    if(!proxyUrl||!/^https:\/\/[a-z0-9-]+\.[a-z0-9-]+\.workers\.dev$/.test(proxyUrl.origin)||
+        proxyUrl.pathname!=='/'||proxyUrl.hash||proxyUrl.port)
+      throw fail('policy','Bölüm aktarım sunucusu doğrulanamadı.');
+    var target=I.publicUrl(param(address,'url')),media=target&&new root.URL(target);
+    if(!media||!episodeMedia.test(media.origin)||media.hash||media.port||
+        !new RegExp('^/hls2/[0-9]+/[0-9]+/'+id+'(?:_n)?/master\\.m3u8$').test(media.pathname))
+      throw fail('identity','Bölüm aktarımı seçilen video ile eşleşmedi.');
+    // The wrapper rotates its proxy host; use only the identity-checked media
+    // target on the existing signed CDN policy, never grant rotating proxies.
+    return {url:target,type:'hls',referer:embedded+'/',subtitles:[],
+      playbackRequirements:{requiredHeaders:['Referer']}};
+  }
+
   function Resolver(){this.client=context.createClient();this.media=context.createClient({media:true});this.api=context.createClient({platformText:usePlatformApi});this.generation=0;}
   Resolver.prototype.cancel=function(){this.generation++;this.client.cancel();this.media.cancel();this.api.cancel();};
   Resolver.prototype.resolve=function(content,deadline,notify){
@@ -70,13 +88,15 @@
     function get(client,u,ref,headers){
       check();
       headers = headers || {}; headers['User-Agent'] = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36';
-      return client.get(u,ref,headers, {deadline:deadline,timeoutMs:Math.min(7500,Math.max(1,deadline-Date.now())),byteLimit:2097152})
+      return client.get(u,ref,headers, {deadline:deadline,timeoutMs:Math.min(usePlatformApi?7500:12000,Math.max(1,deadline-Date.now())),byteLimit:2097152})
         .then(function(r){check();return r.body;});
     }
     function follow(entry){
       return get(self.client,entry.url,page).then(function(body){
         var m=embed.exec(new root.URL(entry.url).pathname);
         if(!m)return packedVod(body,entry.url);
+        var proxyMedia=episodeProxy(body,entry.url,m[1]);
+        if(proxyMedia)return proxyMedia;
         var n=I.doc(body).querySelector('iframe#embed-frame[src], iframe[data-frame-src]');
         var url=n&&getUrl(n.getAttribute('data-frame-src') || n.getAttribute('src'),entry.url,embedded,embed);
         if(!url||embed.exec(new root.URL(url).pathname)[1]!==m[1])throw fail('identity','Bölüm oynatıcı kimliği eşleşmedi.');
@@ -117,7 +137,8 @@
             if(!/^\s*#EXTM3U/.test(hls))throw fail('manifest','HLS listesi açılmadı.');
             if(/SAMPLE-AES|KEYFORMAT="[^"]*(?:widevine|playready)/i.test(hls))throw fail('unsupported','Kaynak DRM gerektiriyor.');
             out.push({id:e.id,label:e.label,url:media.url,type:media.type,referer:media.referer,
-              preferredEngine:'html5',packageKey:context.key,subtitles:media.subtitles});
+              preferredEngine:'html5',packageKey:context.key,subtitles:media.subtitles,
+              playbackRequirements:media.playbackRequirements});
             rows[index].status='ready';rows[index].stage='';
           });
         }).catch(function(error){

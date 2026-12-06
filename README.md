@@ -4,7 +4,7 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 
 ## Son güncelleme
 
-**5 Aralık 2026** · **P014/R014, R018 ve R019**: Tizen 4 katalog/oynatma uyumu ve değişen medya bağlantıları düzeltildi; Tizen 3 gerileme kontrolleri geçti. WGT/çekirdek değişmedi. [Sürüm notları](CHANGELOG.md).
+**6 Aralık 2026** · Tizen 7 oynatma motoru/ses uyumu, Tizen 5 katalog erişimi ve değişen CDN izinleri düzeltildi. Önce **çekirdek 2.1.23** sürümünü güncelleyin. [Sürüm notları](CHANGELOG.md).
 
 | Site | Sürüm | Çözümleyici | Sürüm |
 |---|---|---|---|
@@ -18,18 +18,18 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 | P009 | 1.0.1 | R009 | 1.0.2 |
 | P011 | 1.0.1 | R011 | 1.0.2 |
 | P012 | 1.0.1 | R012 | 1.0.3 |
-| P013 | 1.0.3 | R013 | 1.0.3 |
-| P014 | 1.0.2 | R014 | 1.0.3 |
-| P015 | 1.0.0 | R015 | 1.0.0 |
-| P016 | 1.0.1 | R016 | 1.0.0 |
+| P013 | 1.0.3 | R013 | 1.0.4 |
+| P014 | 1.0.3 | R014 | 1.0.4 |
+| P015 | 1.0.0 | R015 | 1.0.1 |
+| P016 | 1.0.1 | R016 | 1.0.1 |
 | P017 | 1.0.1 | R017 | 1.0.0 |
-| P018 | 1.0.1 | R018 | 1.0.2 |
+| P018 | 1.0.1 | R018 | 1.0.3 |
 | P019 | 1.0.2 | R019 | 1.0.1 |
-| P020 | 1.0.0 | R020 | 1.0.1 |
+| P020 | 1.0.0 | R020 | 1.0.2 |
 | P021 | 1.0.1 | R021 | 1.0.0 |
-| P022 | 1.0.0 | R022 | 1.0.0 |
+| P022 | 1.0.0 | R022 | 1.0.1 |
 | P023 | 1.0.0 | R023 | 1.0.0 |
-| P024 | 1.0.0 | R024 | 1.0.0 |
+| P024 | 1.0.0 | R024 | 1.0.1 |
 | P025 | 1.0.0 | R025 | 1.0.0 |
 
 Etkin paketlerin toplam ağ izin bütçesi mevcut WGT kapasitesiyle sınırlıdır; bütün paketleri aynı anda kurmak mümkün olmayabilir. İstediğiniz siteleri seçerek kurun.

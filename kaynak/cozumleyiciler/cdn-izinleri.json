@@ -7,8 +7,12 @@
     "https://s2.cdnimage4487.shop",
     "https://s27.cdnstatic5675.shop"
   ],
-  "ciner": ["https://vmcdn.ciner.com.tr"],
-  "close-balance": ["https://balancehls{n}.playmix.uno"],
+  "ciner": [
+    "https://vmcdn.ciner.com.tr"
+  ],
+  "close-balance": [
+    "https://balancehls{n}.playmix.uno"
+  ],
   "close-cdnimages": [
     "https://*.cdnimages{n}.cyou",
     "https://*.cdnimages{n}.shop",
@@ -17,8 +21,12 @@
     "https://srv10.cdnimages304.cyou",
     "https://srv10.cdnimages3124.cyou"
   ],
-  "close-hls": ["https://hls{n}.playmix.uno"],
-  "google-video": ["https://*.googlevideo.com"],
+  "close-hls": [
+    "https://hls{n}.playmix.uno"
+  ],
+  "google-video": [
+    "https://*.googlevideo.com"
+  ],
   "hotstream": [
     "https://hotstream.club",
     "https://seyret2.store",
@@ -51,7 +59,8 @@
   ],
   "ok-media": [
     "https://vd{n}.okcdn.ru",
-    "https://ok6-31.vkuser.net"
+    "https://ok6-31.vkuser.net",
+    "https://ok6-29.vkuser.net"
   ],
   "pilavyer-media": [
     "https://pilavyer1.top",
@@ -61,9 +70,15 @@
     "https://pilavyer5.top",
     "https://pilavyer6.top"
   ],
-  "pilavyer-play-numbered": ["https://play{n}.pilavyerplay.top"],
-  "pilavyer-play2": ["https://play2.pilavyerplay.top"],
-  "pilavyer-primary": ["https://pilavyerplay.top"],
+  "pilavyer-play-numbered": [
+    "https://play{n}.pilavyerplay.top"
+  ],
+  "pilavyer-play2": [
+    "https://play2.pilavyerplay.top"
+  ],
+  "pilavyer-primary": [
+    "https://pilavyerplay.top"
+  ],
   "playturka": [
     "https://p.playturka.space",
     "https://n.vidproxy-{n}.site",
@@ -78,16 +93,28 @@
     "https://n.1071.site",
     "https://n.1071media.sbs"
   ],
-  "puhu-numbered": ["https://puhu-p{n}.mncdn.com"],
-  "puhu-p3": ["https://puhu-p3.mncdn.com"],
-  "puhu-4k": ["https://puhu4k-p2.mncdn.com"],
-  "rapidrame": ["https://s{n}.rapidrame.com"],
-  "rtuk": ["https://rtuk-p.mncdn.com"],
+  "puhu-numbered": [
+    "https://puhu-p{n}.mncdn.com"
+  ],
+  "puhu-p3": [
+    "https://puhu-p3.mncdn.com"
+  ],
+  "puhu-4k": [
+    "https://puhu4k-p2.mncdn.com"
+  ],
+  "rapidrame": [
+    "https://s{n}.rapidrame.com"
+  ],
+  "rtuk": [
+    "https://rtuk-p.mncdn.com"
+  ],
   "star-mncdn": [
     "https://startv-p3.mncdn.com",
     "https://startv-p2.mncdn.com"
   ],
-  "streambox": ["https://streambox.xyz"],
+  "streambox": [
+    "https://streambox.xyz"
+  ],
   "streambox-numbered": [
     "https://streambox1.xyz",
     "https://streambox3.xyz",
@@ -109,16 +136,29 @@
     "https://streambox19.xyz",
     "https://streambox20.xyz"
   ],
-  "streambox-numbered-pattern": ["https://streambox{n}.xyz"],
-  "tabii-playlist": ["https://eu1.tabii.com"],
-  "tabii-video": ["https://cms-tabii-public-video.tabii.com"],
-  "twitter-video": ["https://video.twimg.com"],
+  "streambox-numbered-pattern": [
+    "https://streambox{n}.xyz"
+  ],
+  "tabii-playlist": [
+    "https://eu1.tabii.com"
+  ],
+  "tabii-video": [
+    "https://cms-tabii-public-video.tabii.com"
+  ],
+  "twitter-video": [
+    "https://video.twimg.com"
+  ],
   "vidara-s10": [
     "https://s10-s501740.97bf1.com",
     "https://s10-5042yyg.s1q2105.com"
   ],
-  "vidara-s11": ["https://s11-s1001604.97bf1.com"],
-  "vidmoly-media": ["https://*.vmpx.online"],
+  "vidara-s11": [
+    "https://s11-s1001604.97bf1.com"
+  ],
+  "vidmoly-media": [
+    "https://*.vmpx.online",
+    "https://*.vmget.online"
+  ],
   "vixolity-media": [
     "https://ha.vixolity.com",
     "https://hs1.nodedatastream.top",
@@ -126,10 +166,18 @@
     "https://hs1.storagegridlink.top",
     "https://speedtest.nodedatastream.top"
   ],
-  "yandex-download": ["https://downloader.disk.yandex.com.tr"],
-  "yandex-download-ru": ["https://downloader.disk.yandex.ru"],
-  "yandex-storage": ["https://mds.storage.yandex.net"],
-  "drakkar-media": ["https://cdn2.blueflix.top"],
+  "yandex-download": [
+    "https://downloader.disk.yandex.com.tr"
+  ],
+  "yandex-download-ru": [
+    "https://downloader.disk.yandex.ru"
+  ],
+  "yandex-storage": [
+    "https://mds.storage.yandex.net"
+  ],
+  "drakkar-media": [
+    "https://cdn2.blueflix.top"
+  ],
   "videoplays-storage": [
     "https://storage3.storagedomain.cfd",
     "https://storage3.storagedomain1.cfd",
@@ -144,8 +192,7 @@
   ],
   "streamcore-storage": [
     "https://storage1.stream-storage.com"
-  ]
-,
+  ],
   "uxplayer-media": [
     "https://delta.014d5623b8bbec.click",
     "https://delta.17da11026eb6a8.click",
@@ -169,5 +216,8 @@
     "https://one.makesomthingup.click",
     "https://*.centralodsseyproud.click"
   ],
-  "dailymotion-media": ["https://cdndirector.dailymotion.com", "https://*.dmcdn.net"]
+  "dailymotion-media": [
+    "https://cdndirector.dailymotion.com",
+    "https://*.dmcdn.net"
+  ]
 }

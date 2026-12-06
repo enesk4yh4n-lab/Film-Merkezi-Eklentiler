@@ -1,0 +1,5 @@
+FILM-MERKEZI-ORIGINS-1
+https://www.izle7.com
+https://geo.dailymotion.com
+https://cdndirector.dailymotion.com
+https://*.dmcdn.net

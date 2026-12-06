@@ -24,7 +24,20 @@
     var media=masterUrl(data.stream&&data.stream.url);if(!media)throw fail('unavailable','İzinli bölüm HLS adresi bulunamadı.');option.stage='manifest';publish();
     return get(self.media,media,geo+'/',true).then(function(master){if(!/^\s*#EXTM3U/.test(master))throw fail('manifest','Bölüm listesi HLS değil.');if(/METHOD=SAMPLE-AES|KEYFORMAT=/i.test(master))throw fail('unsupported','DRM korumalı video desteklenmiyor.');
      var lines=master.split(/\r?\n/),variants=0;lines.forEach(function(line){if(!line||line.charAt(0)==='#')return;var u=I.publicUrl(line,media),p=u&&new root.URL(u);if(!p||!/^https:\/\/(?:[a-z0-9-]+\.)+dmcdn\.net$/i.test(p.origin))throw fail('policy','Video listesinde tanınmayan CDN kökeni var.');variants++;});if(!variants)throw fail('manifest','Video kalitesi bulunamadı.');
-     out.push({id:option.sourceId,sourceId:option.sourceId,label:'Dailymotion',url:media,type:'hls',referer:geo+'/',userAgent:ua,packageKey:context.key,preferredEngine:'html5',loaderId:'dm-session',loaderConfig:{url:media,master:master,userAgent:ua},playbackRequirements:{customLoader:true,requiredHeaders:[]},subtitles:[]});option.status='ready';option.stage='';publish();return out;
+     var source={id:option.sourceId,sourceId:option.sourceId,label:'Dailymotion',url:media,type:'hls',referer:geo+'/',userAgent:ua,packageKey:context.key,preferredEngine:'html5',loaderId:'dm-session',loaderConfig:{url:media,master:master,userAgent:ua},playbackRequirements:{customLoader:true,requiredHeaders:[]},subtitles:[]};
+     if(root.FilmDeviceProfile&&root.FilmDeviceProfile.version==='7.0'){
+      // AVPlay accepts the signed CDN playlist, but not the director's Range
+      // handshake. The HTML5 session loader remains unchanged on other TVs.
+      var selected='',selectedHeight=0;
+      lines.forEach(function(line,index){
+       if(!/^#EXT-X-STREAM-INF:/.test(line))return;
+       var size=/\bRESOLUTION=\d+x(\d+)/.exec(line),height=size?Number(size[1]):0;
+       var next=lines[index+1],candidate=next&&next.charAt(0)!=='#'&&I.publicUrl(next.trim(),media);
+       if(candidate&&height>selectedHeight&&height<=1080){selected=candidate;selectedHeight=height;}
+      });
+      if(selected){source.url=selected;source.preferredEngine='avplay';delete source.loaderId;delete source.loaderConfig;source.playbackRequirements={requiredHeaders:['User-Agent']};}
+     }
+     out.push(source);option.status='ready';option.stage='';publish();return out;
     },function(error){check();if(!refreshed&&error.stage==='http'&&(error.code===401||error.code===403)&&end-Date.now()>1500){option.stage='refresh';publish();return load(true);}throw error;});
    });}
    return load(false);

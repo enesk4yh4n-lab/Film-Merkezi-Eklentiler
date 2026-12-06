@@ -1,5 +1,5 @@
 (function(shared){'use strict';var context=shared.FilmPlugins.context(),window={URL:shared.URL,CatalogUtils:shared.CatalogUtils,CatalogClient:shared.CatalogClient,CatalogSearchCursor:shared.CatalogSearchCursor,ContentIdentity:shared.ContentIdentity,PlayerCore:shared.PlayerCore,InertPlayerData:shared.InertPlayerData,SourceProgress:shared.SourceProgress,PackageMediaLoader:shared.PackageMediaLoader,atob:function(s){return shared.atob(s);}};
-var usePlatformText=!/\bTizen 4\.0(?:[; )]|$)/i.test(shared.navigator&&shared.navigator.userAgent||'');
+var usePlatformText=!/\bTizen (?:4|5)\.0(?:[; )]|$)/i.test(shared.navigator&&shared.navigator.userAgent||'');
 window.PackageSiteConfig={"id":"p014","platformText":true,"base":"https://filmizlehell.net","movie":"^/film/\\d+-[a-z0-9-]+/?$","numeric":true,"cards":"a.poster-card,div.group.relative","rating":".rating,.absolute.top-2.left-2","language":".language-badge,.absolute.top-2.right-2","movieList":"/filmler","animation":["/tur/18-animasyon-1m5"],"search":"/arama?q=","sort":"sort","genre":"category","newest":"latest","views":"views"};["movie","series","episode"].forEach(function(k){if(window.PackageSiteConfig[k])window.PackageSiteConfig[k]=new RegExp(window.PackageSiteConfig[k]);});
 /* Shared build input, privately scoped to one site package. */
 (function(root){

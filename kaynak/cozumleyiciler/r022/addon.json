@@ -3,7 +3,7 @@
   "name": "R022",
   "type": "resolver",
   "minAppVersion": "2.0.3",
-  "minCoreVersion": "2.1.15",
+  "minCoreVersion": "2.1.23",
   "description": "Public video source resolver",
   "dependencies": [],
   "modules": [
@@ -21,5 +21,5 @@
     "@cdn/streamcore-storage"
   ],
   "cdnRegistry": "../cdn-izinleri.json",
-  "version": "1.0.0"
+  "version": "1.0.1"
 }

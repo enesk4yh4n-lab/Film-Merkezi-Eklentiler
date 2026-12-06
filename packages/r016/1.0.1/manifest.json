@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "resolver",
+  "dependencies": [],
+  "minCoreVersion": "2.1.10",
+  "id": "r016",
+  "name": "R016",
+  "version": "1.0.1",
+  "minAppVersion": "2.0.2",
+  "modules": [
+    "okru-loader.js",
+    "resolver.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "okru-loader.js",
+      "size": 3705,
+      "sha256": "b34b4a85eb765908087d15e158f45b059399c128e342badabffa566ef0542c96"
+    },
+    {
+      "path": "resolver.js",
+      "size": 14159,
+      "sha256": "1b12fbdd8b626e2cc8de076806af64b9f195608cbb5db98b8d53bbc962ae570e"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 313,
+      "sha256": "4b273c0ecb387e08268aa5fac1261572b13cc6deb94d22907f1790934064d8df"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 345,
+      "sha256": "55916691881767f106866ef70becf44c58f93713e23cfb45aed4ade14a5f1e02"
+    }
+  ]
+}

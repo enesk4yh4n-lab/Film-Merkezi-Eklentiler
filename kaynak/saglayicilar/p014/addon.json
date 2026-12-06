@@ -2,7 +2,7 @@
   "id": "p014",
   "name": "P014",
   "type": "site",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "minAppVersion": "2.0.1",
   "minCoreVersion": "2.1.8",
   "description": "Catalog, search, genuine detail and episodes",
@@ -10,7 +10,7 @@
     {
       "publisher": "PUBLISHER_FINGERPRINT",
       "id": "r014",
-      "minVersion": "1.0.3",
+      "minVersion": "1.0.4",
       "maxVersion": "2.0.0"
     }
   ],
