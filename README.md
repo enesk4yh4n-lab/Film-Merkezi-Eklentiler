@@ -50,7 +50,7 @@ P002/R002 ana uygulama deposunda da aynı kimlikle sunulur; bir kez kurmanız ye
 
 [Geliştirme kılavuzu](SDK/README.md) · [SDK ZIP](Film-Merkezi-SDK-2.0.2.zip) · [SHA-256](SDK-SHA256SUMS.txt)
 
-Video CDN izinleri [tek dosyada](kaynak/cozumleyiciler/cdn-izinleri.json) tutulur. Çözümleyiciler gereken kaynak gruplarını seçebilir. Çekirdek güncellemeleri ana uygulama deposundadır.
+Video CDN izinleri [tek dosyada](arsiv/kaynak/cozumleyiciler/cdn-izinleri.json) tutulur. Çözümleyiciler gereken kaynak gruplarını seçebilir. Çekirdek güncellemeleri ana uygulama deposundadır.
 
 <!-- film-merkezi-discovery:start -->
 ## Film Merkezi repository

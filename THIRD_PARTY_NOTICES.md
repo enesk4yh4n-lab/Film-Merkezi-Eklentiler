@@ -5,7 +5,7 @@ R001 decoder arithmetic and legacy variants were adapted from the HDFilmCehennem
 - https://github.com/enXov/hdfilmcehennemi-stremio
 - https://github.com/Batuhan4/hdfilmcehennemi-stremio
 
-Canonical decoder sources: `kaynak/p001/decoder/`. Readable packaged sources: `kaynak/cozumleyiciler/r001/resolver.js`. Site and resolver package MIT notices remain alongside their sources. No downloaded site scripts are executed.
+Canonical decoder sources: `arsiv/kaynak/p001/decoder/`. Readable packaged sources: `arsiv/kaynak/cozumleyiciler/r001/resolver.js`. Site and resolver package MIT notices remain alongside their sources. No downloaded site scripts are executed.
 
 ```text
 MIT License
