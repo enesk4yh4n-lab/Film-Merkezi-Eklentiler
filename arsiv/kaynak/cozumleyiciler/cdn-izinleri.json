@@ -1,11 +1,11 @@
 {
   "atom-media": [
-    "https://tv.rapidvid.org",
     "https://s{n}.imgz.me",
-    "https://s41.imgcdn4936.shop",
-    "https://s2.images9202.shop",
     "https://s2.cdnimage4487.shop",
-    "https://s27.cdnstatic5675.shop"
+    "https://s2.images9202.shop",
+    "https://s27.cdnstatic5675.shop",
+    "https://s41.imgcdn4936.shop",
+    "https://tv.rapidvid.org"
   ],
   "ciner": [
     "https://vmcdn.ciner.com.tr"
@@ -15,42 +15,31 @@
   ],
   "close-cdnimages": [
     "https://*.cdnimages{n}.cyou",
-    "https://*.cdnimages{n}.shop",
-    "https://srv10.cdnimages1845.cyou",
-    "https://srv10.cdnimages2328.cyou",
-    "https://srv10.cdnimages304.cyou",
-    "https://srv10.cdnimages3124.cyou"
+    "https://*.cdnimages{n}.shop"
   ],
   "close-hls": [
     "https://hls{n}.playmix.uno"
+  ],
+  "dailymotion-media": [
+    "https://*.dmcdn.net",
+    "https://cdndirector.dailymotion.com"
+  ],
+  "drakkar-media": [
+    "https://cdn{n}.blueflix.top"
   ],
   "google-video": [
     "https://*.googlevideo.com"
   ],
   "hotstream": [
     "https://hotstream.club",
-    "https://seyret2.store",
-    "https://seyret8.top",
-    "https://seyret2.top",
-    "https://seyret3.top",
-    "https://seyret4.top",
-    "https://seyret5.top",
-    "https://seyret6.top",
-    "https://seyret7.top",
-    "https://seyret9.top",
-    "https://seyret10.top",
-    "https://seyret1.store",
-    "https://seyret4.store",
-    "https://seyret5.store",
-    "https://seyret3.store",
-    "https://seyret6.store",
-    "https://seyret7.store"
+    "https://seyret{n}.store",
+    "https://seyret{n}.top"
   ],
   "ksd": [
     "https://ksdpictures.site",
-    "https://yabancidizim.com",
+    "https://pictures.izmirgezisi.site",
     "https://pictures.spordunyasi.site",
-    "https://pictures.izmirgezisi.site"
+    "https://yabancidizim.com"
   ],
   "now-ercdn": [
     "https://tdywsbbzdx.erbvr.com",
@@ -58,49 +47,50 @@
     "https://tdywsbbzdx.fra.ercdn.net"
   ],
   "ok-media": [
-    "https://vd{n}.okcdn.ru",
-    "https://ok6-31.vkuser.net",
-    "https://ok6-29.vkuser.net"
+    "https://ok1-{n}.vkuser.net",
+    "https://ok2-{n}.vkuser.net",
+    "https://ok3-{n}.vkuser.net",
+    "https://ok4-{n}.vkuser.net",
+    "https://ok5-{n}.vkuser.net",
+    "https://ok6-{n}.vkuser.net",
+    "https://ok7-{n}.vkuser.net",
+    "https://ok8-{n}.vkuser.net",
+    "https://ok9-{n}.vkuser.net",
+    "https://ok10-{n}.vkuser.net",
+    "https://ok11-{n}.vkuser.net",
+    "https://ok12-{n}.vkuser.net",
+    "https://ok13-{n}.vkuser.net",
+    "https://ok14-{n}.vkuser.net",
+    "https://ok15-{n}.vkuser.net",
+    "https://ok16-{n}.vkuser.net",
+    "https://ok17-{n}.vkuser.net",
+    "https://ok18-{n}.vkuser.net",
+    "https://ok19-{n}.vkuser.net",
+    "https://ok20-{n}.vkuser.net",
+    "https://vd{n}.okcdn.ru"
   ],
-  "pilavyer-media": [
-    "https://pilavyer1.top",
-    "https://pilavyer2.top",
-    "https://pilavyer3.top",
-    "https://pilavyer4.top",
-    "https://pilavyer5.top",
-    "https://pilavyer6.top"
-  ],
-  "pilavyer-play-numbered": [
+  "pilavyer": [
+    "https://pilavyerplay.top",
+    "https://pilavyer{n}.top",
     "https://play{n}.pilavyerplay.top"
   ],
-  "pilavyer-play2": [
-    "https://play2.pilavyerplay.top"
-  ],
-  "pilavyer-primary": [
-    "https://pilavyerplay.top"
-  ],
   "playturka": [
-    "https://p.playturka.space",
-    "https://n.vidproxy-{n}.site",
-    "https://n.thorcdn.site",
-    "https://n.{n}turk.store",
     "https://n.{n}turk.space",
-    "https://n.sharemedia.space",
-    "https://n.sharemedia.site",
-    "https://n.mediaturka.sbs",
-    "https://n.1071play.sbs",
-    "https://n.meyascope.sbs",
+    "https://n.{n}turk.store",
     "https://n.1071.site",
-    "https://n.1071media.sbs"
+    "https://n.1071media.sbs",
+    "https://n.1071play.sbs",
+    "https://n.mediaturka.sbs",
+    "https://n.meyascope.sbs",
+    "https://n.sharemedia.site",
+    "https://n.sharemedia.space",
+    "https://n.thorcdn.site",
+    "https://n.vidproxy-{n}.site",
+    "https://p.playturka.space"
   ],
-  "puhu-numbered": [
-    "https://puhu-p{n}.mncdn.com"
-  ],
-  "puhu-p3": [
-    "https://puhu-p3.mncdn.com"
-  ],
-  "puhu-4k": [
-    "https://puhu4k-p2.mncdn.com"
+  "puhu": [
+    "https://puhu-p{n}.mncdn.com",
+    "https://puhu4k-p{n}.mncdn.com"
   ],
   "rapidrame": [
     "https://s{n}.rapidrame.com"
@@ -109,35 +99,14 @@
     "https://rtuk-p.mncdn.com"
   ],
   "star-mncdn": [
-    "https://startv-p3.mncdn.com",
-    "https://startv-p2.mncdn.com"
+    "https://startv-p{n}.mncdn.com"
   ],
   "streambox": [
-    "https://streambox.xyz"
-  ],
-  "streambox-numbered": [
-    "https://streambox1.xyz",
-    "https://streambox3.xyz",
-    "https://streambox4.xyz",
-    "https://streambox5.xyz",
-    "https://streambox6.xyz",
-    "https://streambox7.xyz",
-    "https://streambox8.xyz",
-    "https://streambox9.xyz",
-    "https://streambox10.xyz",
-    "https://streambox11.xyz",
-    "https://streambox12.xyz",
-    "https://streambox13.xyz",
-    "https://streambox14.xyz",
-    "https://streambox15.xyz",
-    "https://streambox16.xyz",
-    "https://streambox17.xyz",
-    "https://streambox18.xyz",
-    "https://streambox19.xyz",
-    "https://streambox20.xyz"
-  ],
-  "streambox-numbered-pattern": [
+    "https://streambox.xyz",
     "https://streambox{n}.xyz"
+  ],
+  "streamcore-storage": [
+    "https://storage{n}.stream-storage.com"
   ],
   "tabii-playlist": [
     "https://eu1.tabii.com"
@@ -148,23 +117,58 @@
   "twitter-video": [
     "https://video.twimg.com"
   ],
+  "uxplayer-media": [
+    "https://*.centralodsseyproud.click",
+    "https://delta.8e422ccca560b1.click",
+    "https://delta.014d5623b8bbec.click",
+    "https://delta.17da11026eb6a8.click",
+    "https://delta.8787a23d4867b8.click",
+    "https://delta.ae1c8cd9cf966a.click",
+    "https://delta.bb0a0b6732b82d.click",
+    "https://delta.e16c204baf3c27.click",
+    "https://epsilon.3d7f5e49f95bc7.click",
+    "https://epsilon.7c0ae83c031aba.click",
+    "https://epsilon.7158c1bfce9aa4.click",
+    "https://epsilon.ca9aa91f0cc74f.click",
+    "https://epsilon.f11d6b30ddd264.click",
+    "https://gamma.5d06cffcf9563c.click",
+    "https://gamma.8f8c2b3b95e357.click",
+    "https://gamma.29df5b3829eb83.click",
+    "https://gamma.aa2dd6c71409c3.click",
+    "https://gamma.b7dd5d6edb0626.click",
+    "https://gamma.bc1b4d4292dd2f.click",
+    "https://gamma.fa7a691f75a54f.click",
+    "https://one.makesomthingup.click"
+  ],
   "vidara-s10": [
-    "https://s10-s501740.97bf1.com",
-    "https://s10-5042yyg.s1q2105.com"
+    "https://s10-5042yyg.s1q2105.com",
+    "https://s10-s501740.97bf1.com"
   ],
   "vidara-s11": [
     "https://s11-s1001604.97bf1.com"
   ],
-  "vidmoly-media": [
+  "videoplays-storage": [
+    "https://storage3.storagedomain.cfd",
+    "https://storage3.storagedomain{n}.cfd",
+    "https://storagedomain.cfd",
+    "https://storagedomain{n}.cfd"
+  ],
+  "vidmoly": [
+    "https://*.upvm.online",
+    "https://*.vmget.online",
+    "https://*.vmnow.online",
     "https://*.vmpx.online",
-    "https://*.vmget.online"
+    "https://srt.vidmoly.me",
+    "https://vidmoly.biz",
+    "https://vidmoly.me",
+    "https://vidmoly.net",
+    "https://vidmoly.org",
+    "https://vidmoly.to"
   ],
   "vixolity-media": [
     "https://ha.vixolity.com",
-    "https://hs1.nodedatastream.top",
-    "https://speedtest.storagegridlink.top",
-    "https://hs1.storagegridlink.top",
-    "https://speedtest.nodedatastream.top"
+    "https://*.nodedatastream.top",
+    "https://*.storagegridlink.top"
   ],
   "yandex-download": [
     "https://downloader.disk.yandex.com.tr"
@@ -175,49 +179,220 @@
   "yandex-storage": [
     "https://mds.storage.yandex.net"
   ],
-  "drakkar-media": [
-    "https://cdn2.blueflix.top"
+  "p001-r001-direct": [
+    "https://hdfilmcehennemi.mobi",
+    "https://www.hdfilmcehennemi.nl"
   ],
-  "videoplays-storage": [
-    "https://storage3.storagedomain.cfd",
-    "https://storage3.storagedomain1.cfd",
-    "https://storage3.storagedomain2.cfd",
-    "https://storage3.storagedomain3.cfd",
-    "https://storage3.storagedomain4.cfd",
-    "https://storagedomain.cfd",
-    "https://storagedomain1.cfd",
-    "https://storagedomain2.cfd",
-    "https://storagedomain3.cfd",
-    "https://storagedomain4.cfd"
+  "p002-direct": [
+    "https://appservice.puhutv.com"
   ],
-  "streamcore-storage": [
-    "https://storage1.stream-storage.com"
+  "p002-r002-direct": [
+    "https://img-puhutv.mncdn.com",
+    "https://puhutv.com"
   ],
-  "uxplayer-media": [
-    "https://delta.014d5623b8bbec.click",
-    "https://delta.17da11026eb6a8.click",
-    "https://delta.8787a23d4867b8.click",
-    "https://delta.8e422ccca560b1.click",
-    "https://delta.ae1c8cd9cf966a.click",
-    "https://delta.bb0a0b6732b82d.click",
-    "https://delta.e16c204baf3c27.click",
-    "https://epsilon.3d7f5e49f95bc7.click",
-    "https://epsilon.7158c1bfce9aa4.click",
-    "https://epsilon.7c0ae83c031aba.click",
-    "https://epsilon.ca9aa91f0cc74f.click",
-    "https://epsilon.f11d6b30ddd264.click",
-    "https://gamma.29df5b3829eb83.click",
-    "https://gamma.5d06cffcf9563c.click",
-    "https://gamma.8f8c2b3b95e357.click",
-    "https://gamma.aa2dd6c71409c3.click",
-    "https://gamma.b7dd5d6edb0626.click",
-    "https://gamma.bc1b4d4292dd2f.click",
-    "https://gamma.fa7a691f75a54f.click",
-    "https://one.makesomthingup.click",
-    "https://*.centralodsseyproud.click"
+  "p003-direct": [
+    "https://*.merlincdn.net"
   ],
-  "dailymotion-media": [
-    "https://cdndirector.dailymotion.com",
-    "https://*.dmcdn.net"
+  "p003-r003-direct": [
+    "https://www.nowtv.com.tr"
+  ],
+  "p004-r004-direct": [
+    "https://filmizleme.click"
+  ],
+  "p005-direct": [
+    "https://media.startv.com.tr"
+  ],
+  "p005-r005-direct": [
+    "https://www.startv.com.tr"
+  ],
+  "p006-r006-direct": [
+    "https://www.ddizi.tel"
+  ],
+  "p007-r007-direct": [
+    "https://diziboxum.com"
+  ],
+  "p008-r008-direct": [
+    "https://dizigom2.biz"
+  ],
+  "p009-direct": [
+    "https://img.hdfilmdelisi1.com"
+  ],
+  "p009-r009-direct": [
+    "https://hdfilmdelisi1.com"
+  ],
+  "p010-r010-direct": [
+    "https://filmmakinesi.to"
+  ],
+  "p011-r011-direct": [
+    "https://www.fullhdfilmizlesene.now"
+  ],
+  "p012-r012-direct": [
+    "https://www.trdiziizle.tv"
+  ],
+  "p013-r013-direct": [
+    "https://filmizlebabam.click"
+  ],
+  "p014-r014-direct": [
+    "https://filmizlehell.net"
+  ],
+  "p015-r015-direct": [
+    "https://www.filmifullizle.news"
+  ],
+  "p016-p018-p019-p025-p026-p030-direct": [
+    "https://image.tmdb.org"
+  ],
+  "p016-p026-r016-direct": [
+    "https://www.nadirfilm.com"
+  ],
+  "p017-direct": [
+    "https://i.ytimg.com"
+  ],
+  "p017-r017-direct": [
+    "https://www.avsarfilm.com.tr"
+  ],
+  "p018-p030-r018-direct": [
+    "https://liderfilmizle.vip"
+  ],
+  "p019-r019-direct": [
+    "https://www.hdfilmcehennemi2.biz"
+  ],
+  "p020-r020-direct": [
+    "https://www.canlidizi14.org"
+  ],
+  "p021-r021-direct": [
+    "https://dizipalizm.one"
+  ],
+  "p022-r022-direct": [
+    "https://dizipalorjinal30.com"
+  ],
+  "p023-r023-direct": [
+    "https://dizi89.life"
+  ],
+  "p024-direct": [
+    "https://izle7com.haber7.net"
+  ],
+  "p024-r024-direct": [
+    "https://www.izle7.com"
+  ],
+  "p025-r025-direct": [
+    "https://sinetopya.com"
+  ],
+  "p026-direct": [
+    "https://stellarconductornexus.com",
+    "https://yapgrid.com"
+  ],
+  "p026-p027-direct": [
+    "https://*.okcdn.ru",
+    "https://*.vkuser.net"
+  ],
+  "p026-p027-r013-r015-r016-r020-direct": [
+    "https://ok.ru"
+  ],
+  "p026-r013-r016-r020-direct": [
+    "https://dzen.ru"
+  ],
+  "p026-r016-direct": [
+    "https://player.nadirfilm.com"
+  ],
+  "p027-direct": [
+    "https://mnfilmizle7.com"
+  ],
+  "p028-direct": [
+    "https://www.hdfilmizle.best"
+  ],
+  "p028-p029-direct": [
+    "https://srv.bahcelievler.cfd"
+  ],
+  "p029-direct": [
+    "https://fastplay.mom",
+    "https://setplay.sbs",
+    "https://srv.esenler.cfd",
+    "https://srv.esenyurt.cfd",
+    "https://www.hdfilmizle.ink"
+  ],
+  "p030-r018-direct": [
+    "https://play.liderfilm.cc"
+  ],
+  "p031-direct": [
+    "https://img.sinemaizle.org",
+    "https://sinemaizle.org"
+  ],
+  "p032-direct": [
+    "https://n.4turk.space",
+    "https://sinekfilmizle.net"
+  ],
+  "r002-r005-direct": [
+    "https://dygvideo.dygdigital.com"
+  ],
+  "r005-direct": [
+    "https://player-assets.dygdigital.com"
+  ],
+  "r006-direct": [
+    "https://www.ddizi.re"
+  ],
+  "r006-r012-r013-r017-r020-r025-direct": [
+    "https://www.youtube.com"
+  ],
+  "r009-direct": [
+    "https://pl.vixolity.com"
+  ],
+  "r010-direct": [
+    "https://closeload.filmmakinesi.to",
+    "https://rapid.filmmakinesi.to"
+  ],
+  "r011-direct": [
+    "https://rapidvid.net",
+    "https://rapidvid.org"
+  ],
+  "r013-direct": [
+    "https://mxzhxco8dft.com",
+    "https://vidara.to"
+  ],
+  "r015-direct": [
+    "https://*.my.mail.ru",
+    "https://my.mail.ru"
+  ],
+  "r018-direct": [
+    "https://*.uk-traffic-076.com",
+    "https://img.cdn77s.com",
+    "https://x.ag2m5.cfd"
+  ],
+  "r019-direct": [
+    "https://*.haccodavayup.shop",
+    "https://*.pictureupfans.site",
+    "https://*.zingurepicture.shop",
+    "https://vidload.top"
+  ],
+  "r020-direct": [
+    "https://bplayer{n}.site",
+    "https://canliplayer.com",
+    "https://hlszone.com",
+    "https://odnoklassniki.ru"
+  ],
+  "r021-direct": [
+    "https://japierdolevid.com"
+  ],
+  "r022-direct": [
+    "https://streamcorecdn.com",
+    "https://videoplays.cfd"
+  ],
+  "r023-direct": [
+    "https://dcdlc9f2bddfff97.xyz"
+  ],
+  "r024-direct": [
+    "https://geo.dailymotion.com"
+  ],
+  "now-live": [
+    "https://nowtv-live-ad.ercdn.net"
+  ],
+  "star-live": [
+    "https://player-live.dygdigital.com",
+    "https://dogus.daioncdn.net",
+    "https://dogus-live.daioncdn.net"
+  ],
+  "p026-live": [
+    "https://ds.s6e1tss9e06100.help",
+    "https://tayland.s6e1tss9e06100.help",
+    "https://tv-trt1.medya.trt.com.tr"
   ]
 }

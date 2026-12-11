@@ -1,0 +1,33 @@
+{
+  "id": "p026",
+  "name": "P026",
+  "description": "Live channel and sporting event catalog adapter",
+  "type": "site",
+  "version": "1.0.0",
+  "minAppVersion": "2.0.3",
+  "minCoreVersion": "2.1.24",
+  "dependencies": [
+    {
+      "publisher": "PUBLISHER_FINGERPRINT",
+      "id": "r026",
+      "minVersion": "1.0.0",
+      "maxVersion": "2.0.0"
+    }
+  ],
+  "site": {
+    "id": "p026",
+    "prefix": "p026:",
+    "name": "P026",
+    "base": "https://ardaspor43.top"
+  },
+  "modules": [
+    "site.js"
+  ],
+  "files": [
+    "site.js",
+    "LICENSE.txt"
+  ],
+  "origins": [
+    "https://ardaspor43.top"
+  ]
+}

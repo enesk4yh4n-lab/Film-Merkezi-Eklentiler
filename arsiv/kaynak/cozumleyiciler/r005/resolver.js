@@ -89,6 +89,22 @@ context.registerResolver({ create: function () {
       var token = generation, address = D.page(input.pageUrl), episode, media;
       function check() { if (token !== generation) { var e = D.fail('İptal edildi.'); e.cancelled = true; throw e; } if (Date.now() >= deadline) throw D.fail('Kaynak hazırlama süresi doldu.'); }
       function get(url, limit) { check(); return client.get(url, address, { 'User-Agent': 'Mozilla/5.0' }, { deadline: deadline, timeoutMs: Math.min(30000, Math.max(1, deadline - Date.now())), byteLimit: limit || 2097152 }).then(function (r) { check(); return r.body; }); }
+      if ((input.isLive === true || input.catalogSection === 'live') && address === BASE + '/canli-yayin') {
+        return get(address).then(function(body) {
+          if (body.indexOf('playerArea') < 0) throw D.fail('Canlı oynatıcı bulunamadı.');
+          return get('https://player-live.dygdigital.com/js/build.js');
+        }).then(function(body) {
+          var match = /Startv:\{development:"[^"]+",production:"([^"]+)"/.exec(body);
+          if (!match) throw D.fail('Canlı yayın yapılandırması bulunamadı.');
+          media = new root.URL(match[1]);
+          if (media.protocol !== 'https:' || media.username || media.password) throw D.fail('Güvenli canlı yayın adresi verilmedi.');
+          return get(media.href);
+        }).then(function(body) {
+          if (!/^\s*#EXTM3U/.test(body)) throw D.fail('Canlı yayın HLS yanıtı alınamadı.');
+          var result = [{id:'r005-live',label:'Star TV · CANLI',type:'hls',url:media.href,referer:address,packageKey:context.key,isLive:true,live:true,status:'ready',playlist:true,transport:'native',subtitles:[]}];
+          if (notify) notify(result); return result;
+        });
+      }
       if (!/^https:\/\/www\.startv\.com\.tr\/dizi\/[^/]+\/bolumler\/[^/]+$/.test(address)) return Promise.reject(D.fail('Yalnız tam bölüm bağlantısı oynatılabilir.'));
       return get(address).then(function (body) {
         var data = D.parse(body), item = data.selected('Episode', address), video = data.field(item, 'video'), ref = data.field(video, 'referenceId');

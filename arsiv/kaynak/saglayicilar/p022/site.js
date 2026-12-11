@@ -4,7 +4,7 @@
  var context=root.FilmPlugins.context(),base=context.site.base,U=root.CatalogUtils,pathPattern=/^\/(filmler|diziler|bolumler)\/([a-z0-9-]{1,180})\/?$/;
  var quick=[['new','Yeni eklenenler','newest'],['most-viewed','En Çok İzlenenler','popular'],['genre:action','Aksiyon','aksiyon'],['genre:science-fiction','Bilim Kurgu','bilim-kurgu'],['genre:comedy','Komedi','komedi'],['genre:romance','Romantik','romantik']];
  function fail(s){return Error('P022: '+s);}
- function safe(value){try{var u=new root.URL(value,base+'/');return u.origin===base&&!u.username&&!u.password&&!u.hash&&!u.port?u.href:'';}catch(ignore){return '';}}
+ function safe(value){try{var u=new root.URL(value,base+'/');if((u.origin==='https://dizipalorjinal26.com'||u.origin==='https://dizipalorjinal27.com'))u=new root.URL(base+u.pathname+u.search+u.hash);return u.origin===base&&!u.username&&!u.password&&!u.hash&&!u.port?u.href:'';}catch(ignore){return '';}}
  function slug(s){return typeof s==='string'&&/^[a-z0-9-]{1,180}$/.test(s);}
  function positive(n){return typeof n==='number'&&n>0&&n%1===0;}
  function address(type,s){return base+'/'+(type==='movie'?'filmler':type==='episode'?'bolumler':'diziler')+'/'+s;}

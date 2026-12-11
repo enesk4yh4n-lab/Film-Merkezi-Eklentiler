@@ -12,6 +12,7 @@
     var u = P.url(value, page || BASE + '/');
     try {
       var parsed = new root.URL(u);
+      if (parsed.origin === 'https://filmizle.ink' && !parsed.username && !parsed.password && !parsed.port) { parsed = new root.URL(BASE + parsed.pathname + parsed.search + parsed.hash); u = parsed.href; }
       return parsed.origin === BASE && !parsed.username && !parsed.password ? u : '';
     } catch (ignore) {
       return '';
@@ -347,7 +348,7 @@ var P=window.FilmizleParser,BASE=context.site.base;
 function Provider(){this.client=context.createClient();this.generation=0;this.pending=0;this.links={new:BASE+'/Kategori/en-populer-filmler/'};}
 Provider.prototype.cancel=function(){this.generation++;this.client.cancel();};
 Provider.prototype.isIdle=function(){return this.pending===0;};
-Provider.prototype.fetch=function(address,parse){var self=this,token=self.generation,end=Date.now()+30000;if(!P.safe(address))return Promise.reject(new Error('P004: geçersiz katalog adresi.'));self.pending++;return self.client.get(address,BASE+'/',{}, {deadline:end,timeoutMs:30000}).then(function(r){self.pending--;if(token!==self.generation){var e=new Error('P004: iptal edildi.');e.cancelled=true;throw e;}return shared.CatalogUtils.withEnvelope(r.body,function(){return parse(r.body);});},function(e){self.pending--;if(token!==self.generation)e.cancelled=true;throw e;});};
+Provider.prototype.fetch=function(address,parse){address=P.safe(address);var self=this,token=self.generation,end=Date.now()+30000;if(!P.safe(address))return Promise.reject(new Error('P004: geçersiz katalog adresi.'));self.pending++;return self.client.get(address,BASE+'/',{}, {deadline:end,timeoutMs:30000}).then(function(r){self.pending--;if(token!==self.generation){var e=new Error('P004: iptal edildi.');e.cancelled=true;throw e;}return shared.CatalogUtils.withEnvelope(r.body,function(){return parse(r.body);});},function(e){self.pending--;if(token!==self.generation)e.cancelled=true;throw e;});};
 Provider.prototype.home=function(){var self=this;return self.fetch(BASE+'/',P.home).then(function(data){self.links=data.links;self.filterOptions={genres:data.genres,order:[{value:'date',label:'Yeni eklenenler'},{value:'views',label:'En çok izlenenler'},{value:'imdb',label:'IMDb puanı'},{value:'comments',label:'En çok yorumlananlar'}]};return data;});};
 Provider.prototype.options=function(){var self=this;return self.filterOptions?Promise.resolve(self.filterOptions):self.home().then(function(){return self.filterOptions;});};
 Provider.prototype.list=function(query,next){query=query||{};if(query.section==='animation')return this.sectionList(query,next);var filters=query.filters||{},hint=query.type==='series'?'series':null;if(filters.year||filters.language||filters.imdb)return Promise.reject(new Error('P004: bu filtre site tarafından sunulmuyor.'));var address=next&&next.url||filters.genre||query.url||(hint?BASE+'/Kategori/dizi-izle/':this.links.new);if(hint&&filters.genre)return Promise.reject(new Error('P004: dizi ve tür birleşik filtresi bulunmuyor.'));if(!next&&/^(date|views|imdb|comments)$/.test(query.order||''))address=P.withSort(address,query.order);return this.fetch(address,function(body){var data=P.list(body,address,hint);data.cards=data.cards.filter(function(c){return hint?c.type==='series':c.type!=='series';});return data;});};
@@ -361,8 +362,8 @@ Provider.prototype.sectionList=function(query,next){
  return task.then(function(){var seen={};result.cards=result.cards.filter(function(c){if(seen[c.contentId])return false;seen[c.contentId]=true;return true;});result.next=pending.length?{kind:'animation',pages:pending}:null;return result;});
 };
 Provider.prototype.search=function(query,force,next){if(force&&typeof force==='object'&&!next)next=force;query=shared.CatalogUtils.clean(query);if(!query)return Promise.resolve({cards:[],next:null});if(query.length>100)return Promise.reject(new Error('P004: arama en fazla 100 karakter olabilir.'));var first=BASE+'/?s='+encodeURIComponent(query),address=next&&next.url||first;if(address.indexOf(BASE+'/')!==0)return Promise.reject(new Error('P004: geçersiz arama sayfası.'));return this.fetch(address,function(body){var r=P.list(body,address),fold=function(v){return shared.CatalogUtils.clean(v).replace(/\u0130/g,'i').toLowerCase().replace(/\u0131/g,'i').replace(/[^a-z0-9\u00e7\u011f\u00f6\u015f\u00fc]+/g,' ');},terms=fold(query).split(/\s+/).filter(function(t){return !!t;});r.cards=r.cards.filter(function(c){var name=fold([c.title].concat(c.titleAliases||[]).join(' '));return terms.every(function(t){return name.indexOf(t)>=0;});});return r;});};
-Provider.prototype.detail=function(card){return this.fetch(card.pageUrl,function(body){var d=P.detail(body,card);d.fetchedAt=Date.now();return d;});};
-Provider.prototype.identity=function(card){return this.fetch(card.pageUrl,function(body){return P.identity(body,card);});};
+Provider.prototype.detail=function(card){card=shared.PlayerCore.copy(card);card.pageUrl=P.safe(card.pageUrl);return this.fetch(card.pageUrl,function(body){var d=P.detail(body,card);d.fetchedAt=Date.now();return d;});};
+Provider.prototype.identity=function(card){card=shared.PlayerCore.copy(card);card.pageUrl=P.safe(card.pageUrl);return this.fetch(card.pageUrl,function(body){return P.identity(body,card);});};
 function Resolver(log,now){this.delegate=context.createResolver('r004',log,now);}
 Resolver.prototype.cancel=function(){this.delegate.cancel();};
 Resolver.prototype.resolve=function(c,d,n,h){return this.delegate.resolve(c,d,n,h);};

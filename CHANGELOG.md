@@ -1,3 +1,11 @@
+## Canlı yayın ve adres uyumu · 11 Aralık 2026
+
+- **P003 1.0.3 / R003 1.0.3; P005 1.0.2 / R005 1.0.3:** CANLI bölümüne yayın desteği eklendi; mevcut dizi/bölüm akışları korundu.
+- **P026 1.0.0 / R026 1.0.0:** Canlı kanal ve spor yayını eklentisi eklendi.
+- **P004 1.0.4 / R004 1.0.4; P022 1.0.2 / R022 1.0.3:** Yeni site adresleri ve izinleri uygulandı; eski içerik bağlantıları ve kimlikleri korundu.
+
+CANLI paketleri **çekirdek 2.1.24** gerektirir. WGT değişmedi. Canlı oynatma Tizen 3 emülatöründe seçili örneklerle sınandı; yeni fiziksel TV sesi/senkronu kabulü yapılmadı.
+
 ## Eklenti ve ağ uyumu · 7 Aralık 2026
 
 - **P009 1.0.2:** Değişen arama oturumu nedeniyle sonuçların gelmemesi düzeltildi.

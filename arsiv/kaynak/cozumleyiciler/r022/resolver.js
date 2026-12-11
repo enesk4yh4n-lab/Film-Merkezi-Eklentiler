@@ -1,8 +1,8 @@
 /* R022 public embed/API requests. No downloaded scripts are executed. ES5. */
 (function(root){
- 'use strict';var context=root.FilmPlugins.context(),base='https://dizipalorjinal26.com',I=root.InertPlayerData;
+ 'use strict';var context=root.FilmPlugins.context(),base='https://dizipalorjinal30.com',I=root.InertPlayerData;
  function fail(stage,message){var e=Error('R022: '+message);e.stage=stage;return e;}
- function url(value,from){return I.publicUrl(value,from);}
+ function url(value,from){var result=I.publicUrl(value,from),p=result&&new root.URL(result);return p&&(p.origin==='https://dizipalorjinal26.com'||p.origin==='https://dizipalorjinal27.com')&&!p.username&&!p.password?base+p.pathname+p.search+p.hash:result;}
  function media(value,from){var u=url(value,from),p=u&&new root.URL(u);return p&&/^(?:storage[1-9][0-9]{0,2}\.)?storagedomain[1-4]?\.cfd$/.test(p.hostname)&&!p.port?u:'';}
  function json(body){try{return JSON.parse(body);}catch(e){throw fail('decode','JSON yanıtı okunamadı.');}}
  function Resolver(){this.text=context.createClient();this.media=context.createClient({media:true});this.generation=0;}

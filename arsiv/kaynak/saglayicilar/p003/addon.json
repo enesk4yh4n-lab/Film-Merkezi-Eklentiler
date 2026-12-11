@@ -3,14 +3,14 @@
   "name": "P003",
   "description": "Series and full episode catalog adapter",
   "type": "site",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "minAppVersion": "2.0.0",
-  "minCoreVersion": "2.0.2",
+  "minCoreVersion": "2.1.24",
   "dependencies": [
     {
       "publisher": "PUBLISHER_FINGERPRINT",
       "id": "r003",
-      "minVersion": "1.0.0",
+      "minVersion": "1.0.3",
       "maxVersion": "2.0.0"
     }
   ],
@@ -29,8 +29,6 @@
   ],
   "origins": [
     "https://www.nowtv.com.tr",
-    "https://nqg6bkpsnhen.merlincdn.net",
-    "https://tpsbayxekmes.merlincdn.net",
-    "https://tejedd76pluu.merlincdn.net"
+    "https://*.merlincdn.net"
   ]
 }

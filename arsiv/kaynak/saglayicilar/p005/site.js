@@ -157,6 +157,12 @@ Provider.prototype.identity = function (card) {
 function Resolver(log, now) { this.delegate = context.createResolver('r005', log, now); }
 Resolver.prototype.cancel = function () { this.delegate.cancel(); };
 Resolver.prototype.resolve = function (c, d, n, h) { return this.delegate.resolve(c, d, n, h); };
-root.SiteRegistry.register({ id: 'p005', name: 'P005', base: BASE, prefix: 'p005:', storagePrefix: 'site.p005.', mark: 'P005', subtitle: 'P005', Provider: Provider, Resolver: Resolver, Parser: { catalog: catalog, data: D }, contentTypes: ['series'], ui: { seriesRail: 'Diziler', defaultOrder: 'site' }, filterFields: function () { return ['genres', 'order']; }, collectionQuery: function () { return { type: 'series', order: 'site' }; } });
+
+  var liveList = Provider.prototype.list, liveDetail = Provider.prototype.detail;
+  function liveCard() { return {contentId:'p005:live',providerId:'p005',type:'movie',catalogSection:'live',isLive:true,title:'Star TV',rawTitle:'Star TV',pageUrl:BASE+'/canli-yayin',poster:'',description:'Canlı yayın',sources:[]}; }
+  Provider.prototype.list = function(query,next,force) { if(query && query.section==='live') return Promise.resolve({cards:[liveCard()],next:null}); return liveList.apply(this,arguments); };
+  Provider.prototype.detail = function(card) { if(card && (card.isLive || card.contentId==='p005:live')) return Promise.resolve(liveCard()); return liveDetail.apply(this,arguments); };
+
+root.SiteRegistry.register({ id: 'p005', name: 'P005', base: BASE, prefix: 'p005:', storagePrefix: 'site.p005.', mark: 'P005', subtitle: 'P005', Provider: Provider, Resolver: Resolver, Parser: { catalog: catalog, data: D }, catalogSections: ['live'], contentTypes: ['series'], ui: { seriesRail: 'Diziler', defaultOrder: 'site' }, filterFields: function () { return ['genres', 'order']; }, collectionQuery: function () { return { type: 'series', order: 'site' }; } });
 
 })(window);

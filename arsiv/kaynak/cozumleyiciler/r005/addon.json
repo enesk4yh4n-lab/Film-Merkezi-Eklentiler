@@ -3,9 +3,9 @@
   "name": "R005",
   "description": "Public full-episode HLS resolver for P005",
   "type": "resolver",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "minAppVersion": "2.0.0",
-  "minCoreVersion": "2.0.0",
+  "minCoreVersion": "2.1.24",
   "dependencies": [],
   "modules": [
     "resolver.js"
@@ -19,7 +19,8 @@
     "https://player-assets.dygdigital.com",
     "https://dygvideo.dygdigital.com",
     "@cdn/star-mncdn",
-    "@cdn/rtuk"
+    "@cdn/rtuk",
+    "@cdn/star-live"
   ],
   "cdnRegistry": "../cdn-izinleri.json"
 }

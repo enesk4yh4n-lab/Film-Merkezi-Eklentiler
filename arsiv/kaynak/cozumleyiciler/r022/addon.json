@@ -14,12 +14,12 @@
     "LICENSE.txt"
   ],
   "origins": [
-    "https://dizipalorjinal26.com",
+    "https://dizipalorjinal30.com",
     "https://videoplays.cfd",
     "https://streamcorecdn.com",
     "@cdn/videoplays-storage",
     "@cdn/streamcore-storage"
   ],
   "cdnRegistry": "../cdn-izinleri.json",
-  "version": "1.0.1"
+  "version": "1.0.3"
 }

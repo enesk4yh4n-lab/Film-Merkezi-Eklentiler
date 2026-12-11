@@ -1,0 +1,9 @@
+FILM-MERKEZI-ORIGINS-1
+https://www.startv.com.tr
+https://player-assets.dygdigital.com
+https://dygvideo.dygdigital.com
+https://startv-p{n}.mncdn.com
+https://rtuk-p.mncdn.com
+https://player-live.dygdigital.com
+https://dogus.daioncdn.net
+https://dogus-live.daioncdn.net

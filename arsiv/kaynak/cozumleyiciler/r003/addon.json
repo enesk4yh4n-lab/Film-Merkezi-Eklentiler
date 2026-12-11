@@ -3,9 +3,9 @@
   "name": "R003",
   "description": "Full episode HLS resolver for P003",
   "type": "resolver",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "minAppVersion": "2.0.1",
-  "minCoreVersion": "2.1.10",
+  "minCoreVersion": "2.1.24",
   "dependencies": [],
   "modules": [
     "platform-playlist.js",
@@ -19,6 +19,7 @@
   "cdnRegistry": "../cdn-izinleri.json",
   "origins": [
     "https://www.nowtv.com.tr",
-    "@cdn/now-ercdn"
+    "@cdn/now-ercdn",
+    "@cdn/now-live"
   ]
 }

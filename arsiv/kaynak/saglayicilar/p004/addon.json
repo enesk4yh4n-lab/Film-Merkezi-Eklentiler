@@ -1,5 +1,5 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "minAppVersion": "2.0.1",
   "minCoreVersion": "2.1.8",
   "id": "p004",
@@ -18,7 +18,7 @@
     "id": "p004",
     "prefix": "p004:",
     "name": "P004",
-    "base": "https://filmizle.ink"
+    "base": "https://filmizleme.click"
   },
   "modules": [
     "site.js"
@@ -28,6 +28,6 @@
     "LICENSE.txt"
   ],
   "origins": [
-    "https://filmizle.ink"
+    "https://filmizleme.click"
   ]
 }

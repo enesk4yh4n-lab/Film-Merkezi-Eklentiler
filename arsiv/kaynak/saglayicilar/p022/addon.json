@@ -9,7 +9,7 @@
     {
       "publisher": "PUBLISHER_FINGERPRINT",
       "id": "r022",
-      "minVersion": "1.0.0",
+      "minVersion": "1.0.2",
       "maxVersion": "2.0.0"
     }
   ],
@@ -21,13 +21,13 @@
     "LICENSE.txt"
   ],
   "origins": [
-    "https://dizipalorjinal26.com"
+    "https://dizipalorjinal30.com"
   ],
   "site": {
     "id": "p022",
     "name": "P022",
     "prefix": "p022:",
-    "base": "https://dizipalorjinal26.com"
+    "base": "https://dizipalorjinal30.com"
   },
-  "version": "1.0.0"
+  "version": "1.0.2"
 }

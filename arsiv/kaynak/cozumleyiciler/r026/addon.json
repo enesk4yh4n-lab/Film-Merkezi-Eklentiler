@@ -1,0 +1,22 @@
+{
+  "id": "r026",
+  "name": "R026",
+  "description": "Public live HLS player data resolver for P026",
+  "type": "resolver",
+  "version": "1.0.0",
+  "minAppVersion": "2.0.3",
+  "minCoreVersion": "2.1.24",
+  "dependencies": [],
+  "modules": [
+    "resolver.js"
+  ],
+  "files": [
+    "resolver.js",
+    "LICENSE.txt"
+  ],
+  "cdnRegistry": "../cdn-izinleri.json",
+  "origins": [
+    "https://ardaspor43.top",
+    "@cdn/p026-live"
+  ]
+}

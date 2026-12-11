@@ -1,5 +1,5 @@
 /* R004: package-local Hotstream data decoder. ES5; no remote script execution. */
-(function(shared){'use strict';var context=shared.FilmPlugins.context(),window={URL:shared.URL,CatalogUtils:shared.CatalogUtils,CryptoJS:shared.CryptoJS,SourceProgress:shared.SourceProgress,ChainNetwork:{createClient:function(){return context.createClient({platformText:!!(shared.PackageFetchTransport&&shared.PackageFetchTransport.supported())});}}};window.FilmizleParser={base:'https://filmizle.ink',safe:function(value){try{var u=new shared.URL(value);return u.origin==='https://filmizle.ink'&&!u.username&&!u.password?u.href:'';}catch(e){return '';}}};
+(function(shared){'use strict';var context=shared.FilmPlugins.context(),window={URL:shared.URL,CatalogUtils:shared.CatalogUtils,CryptoJS:shared.CryptoJS,SourceProgress:shared.SourceProgress,ChainNetwork:{createClient:function(){return context.createClient({platformText:!!(shared.PackageFetchTransport&&shared.PackageFetchTransport.supported())});}}};window.FilmizleParser={base:'https://filmizleme.click',safe:function(value){try{var u=new shared.URL(value);if(u.origin==='https://filmizle.ink'&&!u.username&&!u.password&&!u.port)u=new shared.URL('https://filmizleme.click'+u.pathname+u.search+u.hash);return u.origin==='https://filmizleme.click'&&!u.username&&!u.password?u.href:'';}catch(e){return '';}}};
 (function(root){'use strict';function fail(stage,message){var e=new Error(message);e.stage=stage;return e;}
  function settings(body) {
   var m = /\bbePlayer\s*\(\s*'([^']{1,512})'\s*,\s*'([^']{1,1048576})'/.exec(body);
@@ -33,7 +33,7 @@
   if (root.SiteAddresses) page = root.SiteAddresses.resolve(page);
   var current = new root.URL(page), match = /^(\/[^/]+\/)(?:([1-9]\d*)\/)?$/.exec(current.pathname), number = match && Number(match[2]) || 1;
   var result = [{ url: page, number: number }], d = documentData(body), seen = {};
-  if (!match || current.origin !== (root.SiteAddresses ? root.SiteAddresses.base('filmizle', 'https://filmizle.ink') : 'https://filmizle.ink') || d.querySelector('.p-v12-meta-info a[href*="/dizi-izle/"]') || /\b[1-9]\d*\s*\.?\s*Sezon\b/i.test((d.querySelector('.p-v12-main-title') || {}).textContent || '')) return result;
+  if (!match || current.origin !== (root.SiteAddresses ? root.SiteAddresses.base('filmizle', 'https://filmizleme.click') : 'https://filmizleme.click') || d.querySelector('.p-v12-meta-info a[href*="/dizi-izle/"]') || /\b[1-9]\d*\s*\.?\s*Sezon\b/i.test((d.querySelector('.p-v12-main-title') || {}).textContent || '')) return result;
   seen[number] = true;
   Array.prototype.forEach.call(d.querySelectorAll('.p-v12-ep-list a.post-page-numbers'), function (a) {
    var value = root.CatalogUtils.url(a.getAttribute('href'), page), u, n = Number(root.CatalogUtils.clean(a.textContent));
@@ -64,13 +64,16 @@ root.Hotstream={settings:settings,frames:frames,moviePages:moviePages};})(window
   };
   Resolver.prototype.resolve = function (content, deadline, onProgress, hints) {
     this.cancel();
+    var originalContent = content; content = {};
+    Object.keys(originalContent).forEach(function (key) { content[key] = originalContent[key]; });
+    content.pageUrl = root.FilmizleParser.safe(originalContent.pageUrl);
     var self = this,
       token = this.generation,
       sources = [],
       options = [],
       lastError,
       modernTransport = !!(shared.PackageFetchTransport && shared.PackageFetchTransport.supported()),
-      preferDirect = !modernTransport && /\bTizen 7\.0(?:[; )]|$)/i.test(shared.navigator && shared.navigator.userAgent || ''),
+      preferDirect = /\bTizen 8\.0(?:[; )]|$)/i.test(shared.navigator && shared.navigator.userAgent || '') || !modernTransport && /\bTizen 7\.0(?:[; )]|$)/i.test(shared.navigator && shared.navigator.userAgent || ''),
       progress = root.SourceProgress && new root.SourceProgress(onProgress, hints),
       baseNetwork = self.filmizleNetwork || (self.filmizleNetwork = root.ChainNetwork.createClient()),
       network = baseNetwork;
@@ -169,8 +172,8 @@ root.Hotstream={settings:settings,frames:frames,moviePages:moviePages};})(window
                     check();
                     sources.push({
                       id: option.sourceId,
-                      loaderId: modernTransport ? 'platform-playlist' : '',
-                      playbackRequirements: { customLoader: modernTransport, requiredHeaders: [] },
+                      loaderId: modernTransport && !direct ? 'platform-playlist' : '',
+                      playbackRequirements: { customLoader: modernTransport && !direct, requiredHeaders: [] },
                       label: option.label,
                       sourcePageUrl: entry.pageUrl,
                       packageKey: context.key,

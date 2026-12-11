@@ -81,5 +81,11 @@
   Provider.prototype.options=function(){return Promise.resolve({genres:[],years:[],languages:[],order:[{value:'site',label:'Site sırası'}]});};
   function Resolver(log,now){this.delegate=ctx.createResolver('r003',log,now);}
   Resolver.prototype.cancel=function(){this.delegate.cancel();};Resolver.prototype.resolve=function(c,d,n,h){return this.delegate.resolve(c,d,n,h);};
-  root.SiteRegistry.register({id:'p003',name:'P003',base:BASE,prefix:'p003:',storagePrefix:'site.p003.',mark:'N',subtitle:'P003',Provider:Provider,Resolver:Resolver,Parser:{series:series,episodes:episodes},contentTypes:['series'],ui:{seriesRail:'Diziler',defaultOrder:'site'},filterFields:function(){return ['order'];},collectionQuery:function(){return {type:'series',order:'site'};}});
+  
+  var liveList = Provider.prototype.list, liveDetail = Provider.prototype.detail;
+  function liveCard() { return {contentId:'p003:live',providerId:'p003',type:'movie',catalogSection:'live',isLive:true,title:'NOW',rawTitle:'NOW',pageUrl:BASE+'/canli-yayin',poster:'',description:'Canlı yayın',sources:[]}; }
+  Provider.prototype.list = function(query,next,force) { if(query && query.section==='live') return Promise.resolve({cards:[liveCard()],next:null}); return liveList.apply(this,arguments); };
+  Provider.prototype.detail = function(card) { if(card && (card.isLive || card.contentId==='p003:live')) return Promise.resolve(liveCard()); return liveDetail.apply(this,arguments); };
+
+root.SiteRegistry.register({id:'p003',name:'P003',base:BASE,prefix:'p003:',storagePrefix:'site.p003.',mark:'N',subtitle:'P003',Provider:Provider,Resolver:Resolver,Parser:{series:series,episodes:episodes},catalogSections:['live'],contentTypes:['series'],ui:{seriesRail:'Diziler',defaultOrder:'site'},filterFields:function(){return ['order'];},collectionQuery:function(){return {type:'series',order:'site'};}});
 })(window);
