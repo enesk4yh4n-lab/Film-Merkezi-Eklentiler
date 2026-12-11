@@ -25,7 +25,7 @@
       rows.push({contentId:'p026:live:' + new root.URL(url).pathname.split('/').pop(), providerId:'p026',
         pageUrl:url, type:'movie', isLive:true, catalogSection:'live', title:title, rawTitle:title,
         poster:'', description:['CANLI', category, clean(time && time.textContent)].filter(Boolean).join(' · '),
-        liveCategory:category, sources:[], subtitles:[]});
+        liveCategory:category, liveKind:category==='TV'?'channel':'event', sources:[], subtitles:[]});
     });
     if (!rows.length) throw fail('Canlı yayın listesi okunamadı.');
     // Keep permanent channels ahead of dated sporting events; preserve order within each group.

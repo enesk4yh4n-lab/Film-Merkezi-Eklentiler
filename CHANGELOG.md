@@ -1,3 +1,10 @@
+## P026 / R026 1.0.1 · 11 Aralık 2026
+
+- **P026 1.0.1:** CANLI ekranında kanal ve maç ayrımının korunması sağlandı.
+- **R026 1.0.1:** Değişen video parçası adresi için eksik CDN izni eklendi; yayının hazırlanıp açılmaması düzeltildi.
+
+Tizen 3 emülatöründe üç kanal kısa oynatma ile doğrulandı. WGT değişmedi; yeni CANLI/IPTV ekranı için **çekirdek 2.1.25** önerilir. Fiziksel TV sesi/senkronu bu turda doğrulanmadı.
+
 ## Canlı yayın ve adres uyumu · 11 Aralık 2026
 
 - **P003 1.0.3 / R003 1.0.3; P005 1.0.2 / R005 1.0.3:** CANLI bölümüne yayın desteği eklendi; mevcut dizi/bölüm akışları korundu.

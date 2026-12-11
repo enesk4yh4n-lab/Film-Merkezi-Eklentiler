@@ -56,3 +56,7 @@ Video CDN izinleri, tek çözümleyicinin kullandığı gruplar dahil, ortak bir
 Eklentiler JavaScript sandbox'ı değildir; uygulama yetkileriyle çalışırlar. İmza içerik lisansı veya zararsızlık garantisi değildir. Platform metin taşımalarında yönlendirme görünürlüğü native TLS yolundan daha sınırlıdır. Ayrıntılı sözleşme kaynak dağıtımındaki `docs/MODULER_EKLENTI_2.0.0.md` belgesindedir.
 
 Grafik geliştirme aracı planlanmaktadır, henüz yayımlanmamıştır. `npm test` bağımsız yayıncı, anahtarın korunması, paketleme ve bozuk imza kontrollerini çalıştırır.
+
+## İsteğe bağlı canlı yayın alanları
+
+Canlı katalog kayıtları `isLive: true` ve `catalogSection: "live"` taşır. Site açıkça ayırıyorsa `liveKind: "channel"` veya `"event"`, `liveCategory` ve `liveSource` kullanılabilir. Kanal logosu `poster` alanına yazılır. Alanlar isteğe bağlıdır; yalnız başlıktan maç/kanal türü uydurulmaz. CANLI önizlemesi mevcut ortak player oturumunu kullanır.

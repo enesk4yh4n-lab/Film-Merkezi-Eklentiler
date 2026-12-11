@@ -3,7 +3,7 @@
   "name": "R026",
   "description": "Public live HLS player data resolver for P026",
   "type": "resolver",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minAppVersion": "2.0.3",
   "minCoreVersion": "2.1.24",
   "dependencies": [],

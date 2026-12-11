@@ -4,7 +4,7 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 
 ## Son güncelleme
 
-**11 Aralık 2026** · P003/P005 canlı desteği, yeni P026 ve P004/P022 adres düzeltmeleri yayımlandı. CANLI için önce çekirdek 2.1.24’e güncelleyin. [Sürüm notları](CHANGELOG.md).
+**11 Aralık 2026** · P026/R026 1.0.1: kanal/maç ayrımı ve yayın erişimi düzeltildi. Yeni CANLI/IPTV ekranı için çekirdek 2.1.25’e güncelleyin. [Sürüm notları](CHANGELOG.md).
 
 | Site | Sürüm | Çözümleyici | Sürüm |
 |---|---|---|---|
@@ -31,7 +31,7 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 | P023 | 1.0.0 | R023 | 1.0.0 |
 | P024 | 1.0.0 | R024 | 1.0.1 |
 | P025 | 1.0.0 | R025 | 1.0.0 |
-| P026 | 1.0.0 | R026 | 1.0.0 |
+| P026 | 1.0.1 | R026 | 1.0.1 |
 
 Etkin paketlerin toplam ağ izin bütçesi mevcut WGT kapasitesiyle sınırlıdır; bütün paketleri aynı anda kurmak mümkün olmayabilir. İstediğiniz siteleri seçerek kurun.
 

@@ -3,7 +3,7 @@
   "id": "film-merkezi-eklentiler",
   "name": "Film Merkezi Eklentiler",
   "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5asyOWYkiWXZNeUMmYocbH2+VxPU+BkA/Yk22PhuRpWMo/h1nw/LfWL7ZrPcxo8loJ2VPwbeo05KAtE1H1LUieNRHgMMBMwJaeuV2JvyS8+JNMqrGDhkywDMNNZT4H32uOpQlfZmkNf+tE5EKfFKBNuj5dwlPN0E5/y1B0230WlcIb6JsE40ZmZqzfSuGtprwrNSc0Mx4MQhD56NBmQZUyfrUCYuh27x0ozzUjNLx3JJKpXeS2xWuZv69gFjO+R/Pkl1su0B/cgF2vPqMPKqMWTDUU0SHkUk320Xdv7YbMbAyKkuOYPAi7wZzCVZggU6NBr9nMwhcjWZeUWyFyy/2wIDAQAB",
-  "revision": 222,
+  "revision": 224,
   "plugins": [
     {
       "id": "p006",
@@ -515,10 +515,10 @@
       "id": "r026",
       "type": "resolver",
       "name": "R026",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Public live HLS player data resolver for P026",
-      "manifest": "packages/r026/1.0.0/manifest.json",
-      "manifestSha256": "ce78d7ae91970868d5be423781664269fe603b4d6e5507ce5dbb30c8b9d041fd",
+      "manifest": "packages/r026/1.0.1/manifest.json",
+      "manifestSha256": "3b09f07a98271f8f44b6c54c3fe4debc5ea87bf8dba5842f3b93382c0a45d057",
       "minAppVersion": "2.0.3",
       "minCoreVersion": "2.1.24"
     },
@@ -526,10 +526,10 @@
       "id": "p026",
       "type": "site",
       "name": "P026",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Live channel and sporting event catalog adapter",
-      "manifest": "packages/p026/1.0.0/manifest.json",
-      "manifestSha256": "7f599ae4bab9b404b73a5b92092c0b5c388836c8107cc2b3b7295d1a75651880",
+      "manifest": "packages/p026/1.0.1/manifest.json",
+      "manifestSha256": "990b05a92ecb428f945fc0f5365b75e4cb8016f8bbdd9e0a4185b79e2e66c1e4",
       "minAppVersion": "2.0.3",
       "minCoreVersion": "2.1.24"
     }
@@ -1414,6 +1414,28 @@
       "manifestSha256": "2c174c185bf23d756e7a37058a0fb8a4d680f0b1511de1938257a36253d68881",
       "minAppVersion": "2.0.3",
       "minCoreVersion": "2.1.15"
+    },
+    {
+      "id": "r026",
+      "type": "resolver",
+      "name": "R026",
+      "version": "1.0.0",
+      "description": "Public live HLS player data resolver for P026",
+      "manifest": "packages/r026/1.0.0/manifest.json",
+      "manifestSha256": "ce78d7ae91970868d5be423781664269fe603b4d6e5507ce5dbb30c8b9d041fd",
+      "minAppVersion": "2.0.3",
+      "minCoreVersion": "2.1.24"
+    },
+    {
+      "id": "p026",
+      "type": "site",
+      "name": "P026",
+      "version": "1.0.0",
+      "description": "Live channel and sporting event catalog adapter",
+      "manifest": "packages/p026/1.0.0/manifest.json",
+      "manifestSha256": "7f599ae4bab9b404b73a5b92092c0b5c388836c8107cc2b3b7295d1a75651880",
+      "minAppVersion": "2.0.3",
+      "minCoreVersion": "2.1.24"
     }
   ]
 }

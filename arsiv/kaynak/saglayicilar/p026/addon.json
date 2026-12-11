@@ -3,7 +3,7 @@
   "name": "P026",
   "description": "Live channel and sporting event catalog adapter",
   "type": "site",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minAppVersion": "2.0.3",
   "minCoreVersion": "2.1.24",
   "dependencies": [
