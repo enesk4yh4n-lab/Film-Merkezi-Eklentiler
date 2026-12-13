@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "resolver",
+  "dependencies": [],
+  "minCoreVersion": "2.2.0",
+  "id": "r004",
+  "name": "R004",
+  "version": "3.0.0",
+  "minAppVersion": "3.0.0",
+  "requires": [
+    "dns-patterns-v2"
+  ],
+  "modules": [
+    "platform-playlist.js",
+    "resolver.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "platform-playlist.js",
+      "size": 1934,
+      "sha256": "ae235bd78414ee96b11636cafa0c911c307df69f2897b1ccf9c5f84cb1bde803"
+    },
+    {
+      "path": "resolver.js",
+      "size": 16121,
+      "sha256": "c42bc4c23d7ac2668894cd6277255c05bb2044c6982130a6b190a58f6ac73366"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 209,
+      "sha256": "89588fd67cb7ad021d3fd382d0e0cb5b82ab0c37da4fe6444ef2f8365e136897"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 345,
+      "sha256": "d8e1d39a0fbd37ceda4756ac588e6d839acfebe8069800d034ee75f38101a8fe"
+    }
+  ]
+}

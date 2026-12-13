@@ -1,0 +1,14 @@
+FILM-MERKEZI-ORIGINS-1
+https://www.canlidizi14.org
+https://canliplayer.com
+https://hlszone.com
+https://video.twimg.com
+https://bplayer{n}.site
+https://www.youtube.com
+https://*.googlevideo.com
+https://dzen.ru
+https://ok.ru
+https://odnoklassniki.ru
+https://ok{n}-{n}.vkuser.net
+https://vd{n}.okcdn.ru
+https://vmcdn.ciner.com.tr

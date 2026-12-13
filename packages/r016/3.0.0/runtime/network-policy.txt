@@ -1,0 +1,15 @@
+FILM-MERKEZI-ORIGINS-1
+https://www.nadirfilm.com
+https://player.nadirfilm.com
+https://ok.ru
+https://ok{n}-{n}.vkuser.net
+https://vd{n}.okcdn.ru
+https://dzen.ru
+https://*.upvm.online
+https://*.vmget.online
+https://*.vmnow.online
+https://*.vmpx.online
+https://srt.vidmoly.me
+https://vidmoly.{biz|me|net|org|to}
+https://*.vmptp.online
+https://*.vmcld.space

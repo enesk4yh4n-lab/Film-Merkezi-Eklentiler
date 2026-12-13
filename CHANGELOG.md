@@ -1,3 +1,13 @@
+## Tüm etkin P/R paketleri 3.0.0 · 13 Aralık 2026
+
+- **Uyumluluk:** WGT 3.0.0 / çekirdek 2.2.0. Site ve çözümleyici bağımlılıkları birlikte güncellenir.
+- **CDN erişimi:** yinelenen izinler yeni DNS desenleriyle sadeleştirildi; doğrulanan yeni medya adresleri eklendi.
+- **CANLI:** P002, P004, P008 ve P013 için canlı yayın listesi ve oynatma desteği eklendi. P003, P005 ve P026 mevcut desteklerini koruyor.
+- **Katalog ve arama:** P003, P009 ve P014 veri/erişim sorunları düzeltildi. P022/R022 güncel adrese taşındı.
+- **Oynatma:** R019 medya kontrolü, R020 yeni yerel oynatıcı ve çok kaliteli MP4 okuması, R022 çözümleme/medya istek tutarlılığı düzeltildi. R018, sitenin ilan ettiği bölüm yedeğine geçebiliyor; bölüm kaynağı için erişim sorunu sürüyor.
+
+24 site kataloğu kontrol edildi. Tizen 3 emülatöründe 53 kaynak örneği ve dört yeni canlı destek için temsilî yayınlar en az 8 saniye oynatıldı. Kaldırılmış/değişmiş örnekler başarı sayılmadı. Fiziksel TV sesi ve senkronu bu turda doğrulanmadı. WGT, çekirdek ve SDK bu eklenti yayınıyla değiştirilmedi.
+
 ## P026 / R026 1.0.1 · 11 Aralık 2026
 
 - **P026 1.0.1:** CANLI ekranında kanal ve maç ayrımının korunması sağlandı.

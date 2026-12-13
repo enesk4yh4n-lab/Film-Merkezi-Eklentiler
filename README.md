@@ -4,44 +4,44 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 
 ## Son güncelleme
 
-**11 Aralık 2026** · P026/R026 1.0.1: kanal/maç ayrımı ve yayın erişimi düzeltildi. Yeni CANLI/IPTV ekranı için çekirdek 2.1.25’e güncelleyin. [Sürüm notları](CHANGELOG.md).
+**13 Aralık 2026** · Tüm etkin P/R paketleri **3.0.0** oldu. WGT 3.0.0 / çekirdek 2.2.0 uyumu, canlı yayın desteği, arama ve kaynak düzeltmeleri. [Sürüm notları](CHANGELOG.md).
 
 | Site | Sürüm | Çözümleyici | Sürüm |
 |---|---|---|---|
-| P002 | 2.0.2 | R002 | 1.0.8 |
-| P003 | 1.0.3 | R003 | 1.0.3 |
-| P004 | 1.0.4 | R004 | 1.0.4 |
-| P005 | 1.0.2 | R005 | 1.0.3 |
-| P006 | 1.0.0 | R006 | 1.0.5 |
-| P007 | 1.0.2 | R007 | 1.0.6 |
-| P008 | 1.0.1 | R008 | 1.0.5 |
-| P009 | 1.0.2 | R009 | 1.0.3 |
-| P011 | 1.0.1 | R011 | 1.0.2 |
-| P012 | 1.0.1 | R012 | 1.0.4 |
-| P013 | 1.0.3 | R013 | 1.0.5 |
-| P014 | 1.0.3 | R014 | 1.0.4 |
-| P015 | 1.0.0 | R015 | 1.0.2 |
-| P016 | 1.0.1 | R016 | 1.0.2 |
-| P017 | 1.0.1 | R017 | 1.0.0 |
-| P018 | 1.0.1 | R018 | 1.0.3 |
-| P019 | 1.0.2 | R019 | 1.0.2 |
-| P020 | 1.0.0 | R020 | 1.0.3 |
-| P021 | 1.0.1 | R021 | 1.0.1 |
-| P022 | 1.0.2 | R022 | 1.0.3 |
-| P023 | 1.0.0 | R023 | 1.0.0 |
-| P024 | 1.0.0 | R024 | 1.0.1 |
-| P025 | 1.0.0 | R025 | 1.0.0 |
-| P026 | 1.0.1 | R026 | 1.0.1 |
+| P002 | 3.0.0 | R002 | 3.0.0 |
+| P003 | 3.0.0 | R003 | 3.0.0 |
+| P004 | 3.0.0 | R004 | 3.0.0 |
+| P005 | 3.0.0 | R005 | 3.0.0 |
+| P006 | 3.0.0 | R006 | 3.0.0 |
+| P007 | 3.0.0 | R007 | 3.0.0 |
+| P008 | 3.0.0 | R008 | 3.0.0 |
+| P009 | 3.0.0 | R009 | 3.0.0 |
+| P011 | 3.0.0 | R011 | 3.0.0 |
+| P012 | 3.0.0 | R012 | 3.0.0 |
+| P013 | 3.0.0 | R013 | 3.0.0 |
+| P014 | 3.0.0 | R014 | 3.0.0 |
+| P015 | 3.0.0 | R015 | 3.0.0 |
+| P016 | 3.0.0 | R016 | 3.0.0 |
+| P017 | 3.0.0 | R017 | 3.0.0 |
+| P018 | 3.0.0 | R018 | 3.0.0 |
+| P019 | 3.0.0 | R019 | 3.0.0 |
+| P020 | 3.0.0 | R020 | 3.0.0 |
+| P021 | 3.0.0 | R021 | 3.0.0 |
+| P022 | 3.0.0 | R022 | 3.0.0 |
+| P023 | 3.0.0 | R023 | 3.0.0 |
+| P024 | 3.0.0 | R024 | 3.0.0 |
+| P025 | 3.0.0 | R025 | 3.0.0 |
+| P026 | 3.0.0 | R026 | 3.0.0 |
 
-Etkin paketlerin toplam ağ izin bütçesi mevcut WGT kapasitesiyle sınırlıdır; bütün paketleri aynı anda kurmak mümkün olmayabilir. İstediğiniz siteleri seçerek kurun.
+Bu paketler **WGT 3.0.0 ve çekirdek 2.2.0 veya üzerini** gerektirir. Önce uygulamayı, ardından çekirdeği ve eklentileri güncelleyin. Eski WGT için uyumlu önceki paketler indekste korunur.
 
 ## Kurulum
 
 Film Merkezi'nde **Güncelleme Merkezi → Depo ekle → GitHub'da depo ara** yoluyla **Film-Merkezi-Eklentiler** aratın. Depoyu inceleyip ekleyin; istediğiniz siteyi seçtiğinizde gerekli çözümleyici kurulum planına alınır.
 
-Güncel indeks: [filmmerkezi-repository.json](filmmerkezi-repository.json). Güncel uygulamayı [v2.0.3 Release](https://github.com/enesk4yh4n-lab/TizenTV-Film-Merkezi/releases/tag/v2.0.3) sayfasından kurabilirsiniz.
+Güncel indeks: [filmmerkezi-repository.json](filmmerkezi-repository.json). Güncel uygulamayı [v3.0.0 Release](https://github.com/enesk4yh4n-lab/TizenTV-Film-Merkezi/releases/tag/v3.0.0) sayfasından kurabilirsiniz.
 
-P002/R002 ana uygulama deposunda da aynı kimlikle sunulur; bir kez kurmanız yeterlidir. Erişim koşulları değişebilir. Paketler sitelerle resmî ortaklık veya içerik/erişim hakkı iddia etmez.
+Erişim koşulları değişebilir. Paketler sitelerle resmî ortaklık veya içerik/erişim hakkı iddia etmez.
 
 [Ekran görüntülü kılavuz](https://github.com/enesk4yh4n-lab/TizenTV-Film-Merkezi/blob/main/docs/DEPO_EKLEME.md) · [Uygulama ve sürüm notları](https://github.com/enesk4yh4n-lab/TizenTV-Film-Merkezi) · [Lisanslar](THIRD_PARTY_NOTICES.md)
 
