@@ -47,11 +47,11 @@ Erişim koşulları değişebilir. Paketler sitelerle resmî ortaklık veya içe
 
 <!-- film-merkezi-repository: filmmerkezi-repository.json -->
 
-## SDK 2.0.2
+## SDK 3.0.0
 
-[Geliştirme kılavuzu](SDK/README.md) · [SDK ZIP](Film-Merkezi-SDK-2.0.2.zip) · [SHA-256](SDK-SHA256SUMS.txt)
+[Geliştirme kılavuzu](SDK/README.md) · [SDK ZIP](Film-Merkezi-SDK-3.0.0.zip) · [SHA-256](SDK-SHA256SUMS.txt)
 
-Video CDN izinleri [tek dosyada](arsiv/kaynak/cozumleyiciler/cdn-izinleri.json) tutulur. Çözümleyiciler gereken kaynak gruplarını seçebilir. Çekirdek güncellemeleri ana uygulama deposundadır.
+SDK; WGT 3.0.0 / çekirdek 2.2.0 gereksinimleri, güncel DNS desenleri ve P/R paket üretimiyle uyumludur. [SDK sürüm notları](SDK/CHANGELOG.md). Video CDN gruplarının kullanımı [SDK kılavuzunda](SDK/README.md) açıklanır. Çekirdek güncellemeleri ana uygulama deposundadır.
 
 <!-- film-merkezi-discovery:start -->
 ## Film Merkezi repository

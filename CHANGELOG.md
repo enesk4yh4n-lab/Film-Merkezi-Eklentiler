@@ -1,3 +1,7 @@
+## SDK 3.0.0 · 14 Aralık 2026
+
+Yeni örnekler WGT 3.0.0 / çekirdek 2.2.0 gerektirir. Doğrulama şeması, DNS desen kılavuzu ve eklenti kabul/yayın listesi güncellendi. P/R paket düzeni ve imza akışı korunur. Bu SDK yayını uygulama, çekirdek ve mevcut eklenti sürümlerini değiştirmez. [Ayrıntılar](SDK/CHANGELOG.md).
+
 ## Tüm etkin P/R paketleri 3.0.0 · 13 Aralık 2026
 
 - **Uyumluluk:** WGT 3.0.0 / çekirdek 2.2.0. Site ve çözümleyici bağımlılıkları birlikte güncellenir.
