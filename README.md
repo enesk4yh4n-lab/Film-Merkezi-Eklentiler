@@ -4,7 +4,7 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 
 ## Son güncelleme
 
-**14 Aralık 2026** · 10 site paketi **3.0.1**: Koleksiyonlar ve katalog bilgileri geliştirildi. Yeni paketler çekirdek **2.3.0** gerektirir. [Sürüm notları](CHANGELOG.md).
+**14 Aralık 2026** · **P026/R026 3.0.1**: güncel site adresi, kanal bağlantıları ve ağ izinleri yenilendi. Önceki kanal kayıtları korunur. [Sürüm notları](CHANGELOG.md).
 
 | Site | Sürüm | Çözümleyici | Sürüm |
 |---|---|---|---|
@@ -31,7 +31,7 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 | P023 | 3.0.1 | R023 | 3.0.0 |
 | P024 | 3.0.0 | R024 | 3.0.0 |
 | P025 | 3.0.1 | R025 | 3.0.0 |
-| P026 | 3.0.0 | R026 | 3.0.0 |
+| P026 | 3.0.1 | R026 | 3.0.1 |
 
 Bu paketler **WGT 3.0.0 ve çekirdek 2.2.0 veya üzerini** gerektirir. Önce uygulamayı, ardından çekirdeği ve eklentileri güncelleyin. Eski WGT için uyumlu önceki paketler indekste korunur.
 

@@ -1,3 +1,11 @@
+## P026/R026 3.0.1 · 14 Aralık 2026
+
+- Site adresi, oynatıcı bağlantıları ve paket ağ izinleri güncellendi.
+- Önceki kanal kayıtları aynı kimlikle yeni adrese taşınır.
+- Tizen 3 WSL emülatöründe katalog, detay ve 8 saniye 1080p oynatma doğrulandı; fiziksel TV ses/senkron kabulü değildir.
+
+WGT 3.0.0 / çekirdek 2.2.0 ve üzeriyle uyumludur. WGT ve çekirdek bu güncellemede değişmedi.
+
 ## Katalog güncellemesi · 14 Aralık 2026
 
 P004, P008, P013, P014, P016, P018, P019, P021, P023, P025 paketleri **3.0.1**: Koleksiyonlar desteği ve sunulan katalog/ülke bilgilerinin okunması geliştirildi. **WGT 3.0.0 / çekirdek 2.3.0** gerekir. Çözümleyiciler 3.0.0 olarak kaldı; oynatma kodu değiştirilmedi. Önceki uyumlu paketler korunur. Tizen 3 emülatöründe katalog kabulü yapıldı.

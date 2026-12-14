@@ -3,7 +3,7 @@
   "id": "film-merkezi-eklentiler",
   "name": "Film Merkezi Eklentiler",
   "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5asyOWYkiWXZNeUMmYocbH2+VxPU+BkA/Yk22PhuRpWMo/h1nw/LfWL7ZrPcxo8loJ2VPwbeo05KAtE1H1LUieNRHgMMBMwJaeuV2JvyS8+JNMqrGDhkywDMNNZT4H32uOpQlfZmkNf+tE5EKfFKBNuj5dwlPN0E5/y1B0230WlcIb6JsE40ZmZqzfSuGtprwrNSc0Mx4MQhD56NBmQZUyfrUCYuh27x0ozzUjNLx3JJKpXeS2xWuZv69gFjO+R/Pkl1su0B/cgF2vPqMPKqMWTDUU0SHkUk320Xdv7YbMbAyKkuOYPAi7wZzCVZggU6NBr9nMwhcjWZeUWyFyy/2wIDAQAB",
-  "revision": 282,
+  "revision": 284,
   "plugins": [
     {
       "id": "r002",
@@ -328,20 +328,6 @@
       ]
     },
     {
-      "id": "r026",
-      "type": "resolver",
-      "name": "R026",
-      "version": "3.0.0",
-      "description": "Public live HLS player data resolver for P026",
-      "manifest": "packages/r026/3.0.0/manifest.json",
-      "manifestSha256": "e6f988ca04eb9c70a7ea335ec450b6bdc22703663dded2c103177d33f028645d",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.2.0",
-      "requires": [
-        "dns-patterns-v2"
-      ]
-    },
-    {
       "id": "p002",
       "type": "site",
       "name": "P002",
@@ -524,20 +510,6 @@
       ]
     },
     {
-      "id": "p026",
-      "type": "site",
-      "name": "P026",
-      "version": "3.0.0",
-      "description": "Live channel and sporting event catalog adapter",
-      "manifest": "packages/p026/3.0.0/manifest.json",
-      "manifestSha256": "cfb189f22b2de3b56a3e7d4a45fb718526b51586a4f2061a6dd25deaf3cec859",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.2.0",
-      "requires": [
-        "dns-patterns-v2"
-      ]
-    },
-    {
       "id": "p004",
       "type": "site",
       "name": "P004",
@@ -673,6 +645,34 @@
       "manifestSha256": "76651de558a3300b70c3666ae5a22ce5f75eb2ad1f6eb5b2100fc66adccc889b",
       "minAppVersion": "3.0.0",
       "minCoreVersion": "2.3.0",
+      "requires": [
+        "dns-patterns-v2"
+      ]
+    },
+    {
+      "id": "r026",
+      "type": "resolver",
+      "name": "R026",
+      "version": "3.0.1",
+      "description": "Public live HLS player data resolver for P026",
+      "manifest": "packages/r026/3.0.1/manifest.json",
+      "manifestSha256": "96107902d2b2b70a7e6d1ed16aa9801fcb535217a94d5daf1d5a692b21654442",
+      "minAppVersion": "3.0.0",
+      "minCoreVersion": "2.2.0",
+      "requires": [
+        "dns-patterns-v2"
+      ]
+    },
+    {
+      "id": "p026",
+      "type": "site",
+      "name": "P026",
+      "version": "3.0.1",
+      "description": "Live channel and sporting event catalog adapter",
+      "manifest": "packages/p026/3.0.1/manifest.json",
+      "manifestSha256": "ca2b645afa094d98e418ed7dac4813eb0925379eec6afa8afef00ba270a55286",
+      "minAppVersion": "3.0.0",
+      "minCoreVersion": "2.2.0",
       "requires": [
         "dns-patterns-v2"
       ]
@@ -816,26 +816,6 @@
       "version": "1.0.1",
       "manifest": "packages/r004/1.0.1/manifest.json",
       "manifestSha256": "7556d25b664b8760a0833094620922b15cb764acaf2d36768445fe1564836f72",
-      "minAppVersion": "2.0.1",
-      "minCoreVersion": "2.1.10"
-    },
-    {
-      "id": "p013",
-      "type": "site",
-      "name": "P013",
-      "version": "1.0.1",
-      "manifest": "packages/p013/1.0.1/manifest.json",
-      "manifestSha256": "6fd40bcf4e9c49a19201e240776607c347d6e37f69372fecbac671e08a27b1a1",
-      "minAppVersion": "2.0.1",
-      "minCoreVersion": "2.1.8"
-    },
-    {
-      "id": "r008",
-      "type": "resolver",
-      "name": "R008",
-      "version": "1.0.3",
-      "manifest": "packages/r008/1.0.3/manifest.json",
-      "manifestSha256": "a6ee21d828654eaec8df2444bd6cfc4e2942b869cf975bb6f7ee017f00680f88",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.10"
     },
@@ -1864,7 +1844,6 @@
       "type": "site",
       "name": "P004",
       "version": "3.0.0",
-      "description": "Movie and series catalog adapter",
       "manifest": "packages/p004/3.0.0/manifest.json",
       "manifestSha256": "90780db2a1e9c7c82659f71f6c71ebf72305188a650b2ad779027427bc8ede35",
       "minAppVersion": "3.0.0",
@@ -1878,7 +1857,6 @@
       "type": "site",
       "name": "P008",
       "version": "3.0.0",
-      "description": "Catalog, search, seasons and anime lists",
       "manifest": "packages/p008/3.0.0/manifest.json",
       "manifestSha256": "4ea95041b7066417f81556fbdc39fae555272e9f8e476dcec8ad24643e32fead",
       "minAppVersion": "3.0.0",
@@ -1892,7 +1870,6 @@
       "type": "site",
       "name": "P013",
       "version": "3.0.0",
-      "description": "Catalog, search, genuine detail and episodes",
       "manifest": "packages/p013/3.0.0/manifest.json",
       "manifestSha256": "def3b376d5e0803fa9bbfbf8375d7930d251f180c682955b8c89a7c4c2cda623",
       "minAppVersion": "3.0.0",
@@ -1906,7 +1883,6 @@
       "type": "site",
       "name": "P014",
       "version": "3.0.0",
-      "description": "Catalog, search, genuine detail and episodes",
       "manifest": "packages/p014/3.0.0/manifest.json",
       "manifestSha256": "0659c6ef16b05e74346a074f483aaf9ec5c293527dab889bda3749972dd1f7c9",
       "minAppVersion": "3.0.0",
@@ -1920,7 +1896,6 @@
       "type": "site",
       "name": "P016",
       "version": "3.0.0",
-      "description": "Movie catalog, search, filters and details",
       "manifest": "packages/p016/3.0.0/manifest.json",
       "manifestSha256": "bbba7d92372357125c04a72b74d169ed788022b35e72cf6ab8d73a7db5cc051c",
       "minAppVersion": "3.0.0",
@@ -1934,7 +1909,6 @@
       "type": "site",
       "name": "P018",
       "version": "3.0.0",
-      "description": "Film and series catalog with source-backed seasons",
       "manifest": "packages/p018/3.0.0/manifest.json",
       "manifestSha256": "34024d7ccca03418615e4626932a98eb9dbeb9310379b34e15546a97c688956f",
       "minAppVersion": "3.0.0",
@@ -1948,7 +1922,6 @@
       "type": "site",
       "name": "P019",
       "version": "3.0.0",
-      "description": "Film and series catalog, search and episodes",
       "manifest": "packages/p019/3.0.0/manifest.json",
       "manifestSha256": "66d103069ba233208a7a8a12cec15afae50990b434ba41fa4c482519d8a68e02",
       "minAppVersion": "3.0.0",
@@ -1962,7 +1935,6 @@
       "type": "site",
       "name": "P021",
       "version": "3.0.0",
-      "description": "Catalog, search and episode lists",
       "manifest": "packages/p021/3.0.0/manifest.json",
       "manifestSha256": "2c685e6447d2acae4dae9011224b6e55ac070f2965494af353cee4d56165bc5b",
       "minAppVersion": "3.0.0",
@@ -1976,7 +1948,6 @@
       "type": "site",
       "name": "P023",
       "version": "3.0.0",
-      "description": "Catalog, search, seasons and episodes",
       "manifest": "packages/p023/3.0.0/manifest.json",
       "manifestSha256": "e15e7c8f81888c5fa7dca8ad1639f2d92f5d827604ad10caeb6219296c060427",
       "minAppVersion": "3.0.0",
@@ -1990,9 +1961,36 @@
       "type": "site",
       "name": "P025",
       "version": "3.0.0",
-      "description": "Public club film and series catalog",
       "manifest": "packages/p025/3.0.0/manifest.json",
       "manifestSha256": "aea00a2badb8f55f8199a14ab65d3cf68e74efe0fe6731e57a077f7c435d68e7",
+      "minAppVersion": "3.0.0",
+      "minCoreVersion": "2.2.0",
+      "requires": [
+        "dns-patterns-v2"
+      ]
+    },
+    {
+      "id": "r026",
+      "type": "resolver",
+      "name": "R026",
+      "version": "3.0.0",
+      "description": "Public live HLS player data resolver for P026",
+      "manifest": "packages/r026/3.0.0/manifest.json",
+      "manifestSha256": "e6f988ca04eb9c70a7ea335ec450b6bdc22703663dded2c103177d33f028645d",
+      "minAppVersion": "3.0.0",
+      "minCoreVersion": "2.2.0",
+      "requires": [
+        "dns-patterns-v2"
+      ]
+    },
+    {
+      "id": "p026",
+      "type": "site",
+      "name": "P026",
+      "version": "3.0.0",
+      "description": "Live channel and sporting event catalog adapter",
+      "manifest": "packages/p026/3.0.0/manifest.json",
+      "manifestSha256": "cfb189f22b2de3b56a3e7d4a45fb718526b51586a4f2061a6dd25deaf3cec859",
       "minAppVersion": "3.0.0",
       "minCoreVersion": "2.2.0",
       "requires": [
