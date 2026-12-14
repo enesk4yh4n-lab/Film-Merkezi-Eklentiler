@@ -1,3 +1,7 @@
+## Katalog güncellemesi · 14 Aralık 2026
+
+P004, P008, P013, P014, P016, P018, P019, P021, P023, P025 paketleri **3.0.1**: Koleksiyonlar desteği ve sunulan katalog/ülke bilgilerinin okunması geliştirildi. **WGT 3.0.0 / çekirdek 2.3.0** gerekir. Çözümleyiciler 3.0.0 olarak kaldı; oynatma kodu değiştirilmedi. Önceki uyumlu paketler korunur. Tizen 3 emülatöründe katalog kabulü yapıldı.
+
 ## SDK 3.0.0 · 14 Aralık 2026
 
 Yeni örnekler WGT 3.0.0 / çekirdek 2.2.0 gerektirir. Doğrulama şeması, DNS desen kılavuzu ve eklenti kabul/yayın listesi güncellendi. P/R paket düzeni ve imza akışı korunur. Bu SDK yayını uygulama, çekirdek ve mevcut eklenti sürümlerini değiştirmez. [Ayrıntılar](SDK/CHANGELOG.md).

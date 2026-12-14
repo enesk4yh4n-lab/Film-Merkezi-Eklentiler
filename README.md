@@ -4,33 +4,33 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 
 ## Son güncelleme
 
-**13 Aralık 2026** · Tüm etkin P/R paketleri **3.0.0** oldu. WGT 3.0.0 / çekirdek 2.2.0 uyumu, canlı yayın desteği, arama ve kaynak düzeltmeleri. [Sürüm notları](CHANGELOG.md).
+**14 Aralık 2026** · 10 site paketi **3.0.1**: Koleksiyonlar ve katalog bilgileri geliştirildi. Yeni paketler çekirdek **2.3.0** gerektirir. [Sürüm notları](CHANGELOG.md).
 
 | Site | Sürüm | Çözümleyici | Sürüm |
 |---|---|---|---|
 | P002 | 3.0.0 | R002 | 3.0.0 |
 | P003 | 3.0.0 | R003 | 3.0.0 |
-| P004 | 3.0.0 | R004 | 3.0.0 |
+| P004 | 3.0.1 | R004 | 3.0.0 |
 | P005 | 3.0.0 | R005 | 3.0.0 |
 | P006 | 3.0.0 | R006 | 3.0.0 |
 | P007 | 3.0.0 | R007 | 3.0.0 |
-| P008 | 3.0.0 | R008 | 3.0.0 |
+| P008 | 3.0.1 | R008 | 3.0.0 |
 | P009 | 3.0.0 | R009 | 3.0.0 |
 | P011 | 3.0.0 | R011 | 3.0.0 |
 | P012 | 3.0.0 | R012 | 3.0.0 |
-| P013 | 3.0.0 | R013 | 3.0.0 |
-| P014 | 3.0.0 | R014 | 3.0.0 |
+| P013 | 3.0.1 | R013 | 3.0.0 |
+| P014 | 3.0.1 | R014 | 3.0.0 |
 | P015 | 3.0.0 | R015 | 3.0.0 |
-| P016 | 3.0.0 | R016 | 3.0.0 |
+| P016 | 3.0.1 | R016 | 3.0.0 |
 | P017 | 3.0.0 | R017 | 3.0.0 |
-| P018 | 3.0.0 | R018 | 3.0.0 |
-| P019 | 3.0.0 | R019 | 3.0.0 |
+| P018 | 3.0.1 | R018 | 3.0.0 |
+| P019 | 3.0.1 | R019 | 3.0.0 |
 | P020 | 3.0.0 | R020 | 3.0.0 |
-| P021 | 3.0.0 | R021 | 3.0.0 |
+| P021 | 3.0.1 | R021 | 3.0.0 |
 | P022 | 3.0.0 | R022 | 3.0.0 |
-| P023 | 3.0.0 | R023 | 3.0.0 |
+| P023 | 3.0.1 | R023 | 3.0.0 |
 | P024 | 3.0.0 | R024 | 3.0.0 |
-| P025 | 3.0.0 | R025 | 3.0.0 |
+| P025 | 3.0.1 | R025 | 3.0.0 |
 | P026 | 3.0.0 | R026 | 3.0.0 |
 
 Bu paketler **WGT 3.0.0 ve çekirdek 2.2.0 veya üzerini** gerektirir. Önce uygulamayı, ardından çekirdeği ve eklentileri güncelleyin. Eski WGT için uyumlu önceki paketler indekste korunur.

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "site",
+  "dependencies": [
+    {
+      "publisher": "247fdf077b7d36c0d2ab3a909024308abda39adf9f5b34f1b66b5fe55cdf6ac4",
+      "id": "r004",
+      "minVersion": "3.0.0",
+      "maxVersion": "4.0.0"
+    }
+  ],
+  "minCoreVersion": "2.3.0",
+  "id": "p004",
+  "name": "P004",
+  "version": "3.0.1",
+  "minAppVersion": "3.0.0",
+  "requires": [
+    "dns-patterns-v2"
+  ],
+  "site": {
+    "id": "p004",
+    "prefix": "p004:",
+    "name": "P004",
+    "base": "https://filmizleme.click"
+  },
+  "modules": [
+    "site.js",
+    "catalog-extra.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "site.js",
+      "size": 20890,
+      "sha256": "863ffbb51e5e58c72928571fe5bc25826724a1fe5b8a7d8edb18bdc9c33b4eb9"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "catalog-extra.js",
+      "size": 6743,
+      "sha256": "65f7881703d0ecc3239c6d343f9eea370b9197be30d8f64c501bbdd31a797944"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 48,
+      "sha256": "bf8554422d59e4c993ed7104c7ef75b4e188c89d2d15a3fd7606465a6b5bd77b"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 345,
+      "sha256": "8a720558b0b165ebf9e6a36dc1ffe1e9394a30b9cce512d214cae67c79abb001"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "site",
+  "dependencies": [
+    {
+      "publisher": "247fdf077b7d36c0d2ab3a909024308abda39adf9f5b34f1b66b5fe55cdf6ac4",
+      "id": "r019",
+      "minVersion": "3.0.0",
+      "maxVersion": "4.0.0"
+    }
+  ],
+  "minCoreVersion": "2.3.0",
+  "id": "p019",
+  "name": "P019",
+  "version": "3.0.1",
+  "minAppVersion": "3.0.0",
+  "requires": [
+    "dns-patterns-v2"
+  ],
+  "site": {
+    "id": "p019",
+    "name": "P019",
+    "base": "https://www.hdfilmcehennemi2.biz",
+    "prefix": "p019:"
+  },
+  "modules": [
+    "site.js",
+    "catalog-extra.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "site.js",
+      "size": 10577,
+      "sha256": "f2ffed1ee52cbfe4300d657728a8c508b7ecba0b1b6c267620226ed80846c1b7"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "catalog-extra.js",
+      "size": 6714,
+      "sha256": "043b7f18bc13ca45d4ddd1b441e14e88315c4dc4480b2e293a56f0d215df73b4"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 79,
+      "sha256": "bb1815de293462625f4ebcc68ae1f926ae381ea546af82fa7f01cdc8ce871d72"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 345,
+      "sha256": "f712b424bf6c3f774b2f923255a74c95d75147f321f42c49efb44464260fe7e1"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "site",
+  "dependencies": [
+    {
+      "publisher": "247fdf077b7d36c0d2ab3a909024308abda39adf9f5b34f1b66b5fe55cdf6ac4",
+      "id": "r008",
+      "minVersion": "3.0.0",
+      "maxVersion": "4.0.0"
+    }
+  ],
+  "minCoreVersion": "2.3.0",
+  "id": "p008",
+  "name": "P008",
+  "version": "3.0.1",
+  "minAppVersion": "3.0.0",
+  "requires": [
+    "dns-patterns-v2"
+  ],
+  "site": {
+    "id": "p008",
+    "prefix": "p008:",
+    "name": "P008",
+    "base": "https://dizigom2.biz"
+  },
+  "modules": [
+    "site.js",
+    "catalog-extra.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "site.js",
+      "size": 12333,
+      "sha256": "39c5fd3e65f042492ff8e0153c9e46473239995512daa3465e20ed0a4d4fe6d0"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "catalog-extra.js",
+      "size": 6664,
+      "sha256": "2530e8cad5de6b634e77a87f6af5d5faec23a0e6192b0ccd142470eeae35e418"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 44,
+      "sha256": "cc7ad3a72dadf5157ce58530a92818842d1748ca0595c206763b0c243545904d"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 345,
+      "sha256": "54abe50020659cd711a648a984c6bd53046c3aad40c5771a14a82d226579fa50"
+    }
+  ]
+}
