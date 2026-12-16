@@ -1,3 +1,11 @@
+## Eklenti bakımı · 16.12.2026
+
+- P004 3.0.2: filtre bilgisi boş geldiğinde oluşan hata düzeltildi.
+- P014 3.0.2: yerli/yabancı katalog sınıflandırması düzeltildi.
+- P023 3.0.2 / R023 3.0.1: adres ve ilgili izinler güncellendi.
+- C001/L001 3.0.1: P026/R026 yerine canlı yayın paketi kimlikleri ve adresi güncellendi. Önce çekirdek 2.3.1 kurulmalıdır. Mevcut P026/R026 kurulumu otomatik yeniden adlandırılmaz; yeni paket C001 olarak eklenir.
+- P013, P016, P018, P022 ve P025 ile bağlı R paketleri tüm sürüm alternatifleriyle yayından kaldırıldı. Cihazdaki eski kurulumlar kendiliğinden silinmez.
+
 ## P026/R026 3.0.1 · 14 Aralık 2026
 
 - Site adresi, oynatıcı bağlantıları ve paket ağ izinleri güncellendi.

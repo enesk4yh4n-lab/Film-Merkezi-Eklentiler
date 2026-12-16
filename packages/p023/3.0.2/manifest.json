@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "site",
+  "dependencies": [
+    {
+      "publisher": "247fdf077b7d36c0d2ab3a909024308abda39adf9f5b34f1b66b5fe55cdf6ac4",
+      "id": "r023",
+      "minVersion": "3.0.0",
+      "maxVersion": "4.0.0"
+    }
+  ],
+  "minCoreVersion": "2.3.0",
+  "id": "p023",
+  "name": "P023",
+  "version": "3.0.2",
+  "minAppVersion": "3.0.0",
+  "requires": [
+    "dns-patterns-v2"
+  ],
+  "site": {
+    "id": "p023",
+    "name": "P023",
+    "prefix": "p023:",
+    "base": "https://dizi90.life"
+  },
+  "modules": [
+    "site.js",
+    "catalog-extra.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "site.js",
+      "size": 13000,
+      "sha256": "673aba72c52be6288c05deb92843aa396744a401a104804268b8cef82cddaa56"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "catalog-extra.js",
+      "size": 6627,
+      "sha256": "86f33ea3e67277601398dc5c7a0342c5d9992a1a7203f845a234d77eb2d4ab25"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 43,
+      "sha256": "b7f1d794e2d7a1d7fa0a7e6354103f59f76f5d7bad73860ea350605c7e74b3c5"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 345,
+      "sha256": "ce68ebea9f2185cfabfad3ff12fb6219c80533ffc56411d40df9a49797f6e23b"
+    }
+  ]
+}

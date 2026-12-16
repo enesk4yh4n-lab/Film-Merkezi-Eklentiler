@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "site",
+  "dependencies": [
+    {
+      "publisher": "247fdf077b7d36c0d2ab3a909024308abda39adf9f5b34f1b66b5fe55cdf6ac4",
+      "id": "l001",
+      "minVersion": "3.0.1",
+      "maxVersion": "4.0.0"
+    }
+  ],
+  "minCoreVersion": "2.3.1",
+  "id": "c001",
+  "name": "C001",
+  "version": "3.0.1",
+  "minAppVersion": "3.0.0",
+  "requires": [
+    "dns-patterns-v2"
+  ],
+  "site": {
+    "id": "c001",
+    "prefix": "c001:",
+    "name": "C001",
+    "base": "https://selcuksporizle4.online"
+  },
+  "modules": [
+    "site.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "site.js",
+      "size": 6217,
+      "sha256": "625b96a3c5e49d306793d9bf28672fb31ac9e09a07b043eb079cc92b85899a1d"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1082,
+      "sha256": "13c486e12375d27cc88337a2c70d75b037b1152f1615a5806f3f7656d2bc0251"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 54,
+      "sha256": "d1a25b90990f5130b4b00955addfde2ea158ec2a53aa11ef5c68eb515a30e2fe"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 345,
+      "sha256": "a78c2bd5e7860c516d7a3f02c977a7d4e1545d6d87bb548dde148081def05040"
+    }
+  ]
+}
