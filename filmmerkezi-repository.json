@@ -3,7 +3,7 @@
   "id": "film-merkezi-eklentiler",
   "name": "Film Merkezi Eklentiler",
   "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5asyOWYkiWXZNeUMmYocbH2+VxPU+BkA/Yk22PhuRpWMo/h1nw/LfWL7ZrPcxo8loJ2VPwbeo05KAtE1H1LUieNRHgMMBMwJaeuV2JvyS8+JNMqrGDhkywDMNNZT4H32uOpQlfZmkNf+tE5EKfFKBNuj5dwlPN0E5/y1B0230WlcIb6JsE40ZmZqzfSuGtprwrNSc0Mx4MQhD56NBmQZUyfrUCYuh27x0ozzUjNLx3JJKpXeS2xWuZv69gFjO+R/Pkl1su0B/cgF2vPqMPKqMWTDUU0SHkUk320Xdv7YbMbAyKkuOYPAi7wZzCVZggU6NBr9nMwhcjWZeUWyFyy/2wIDAQAB",
-  "revision": 292,
+  "revision": 293,
   "plugins": [
     {
       "id": "r002",
@@ -167,20 +167,6 @@
       "description": "Film source menu, embed and media adapters",
       "manifest": "packages/r015/3.0.0/manifest.json",
       "manifestSha256": "11551616a9f2e0eda401130fbce20a1814f168c57be4f2a6960c615c75962e88",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.2.0",
-      "requires": [
-        "dns-patterns-v2"
-      ]
-    },
-    {
-      "id": "r017",
-      "type": "resolver",
-      "name": "R017",
-      "version": "3.0.0",
-      "description": "Official film and episode player",
-      "manifest": "packages/r017/3.0.0/manifest.json",
-      "manifestSha256": "c7a5cf0058a1eae8b4d0b39470be5ca4251d12b8f3ae9a6cc2d9f3a10cb10787",
       "minAppVersion": "3.0.0",
       "minCoreVersion": "2.2.0",
       "requires": [
@@ -363,20 +349,6 @@
       "description": "Movie catalog, search, filters and details",
       "manifest": "packages/p015/3.0.0/manifest.json",
       "manifestSha256": "bebf885ce14d6b1d62ef6f6392aef7e88a8d348179a2581779776bf5098600e8",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.2.0",
-      "requires": [
-        "dns-patterns-v2"
-      ]
-    },
-    {
-      "id": "p017",
-      "type": "site",
-      "name": "P017",
-      "version": "3.0.0",
-      "description": "Official film and series catalog with seasons and episodes",
-      "manifest": "packages/p017/3.0.0/manifest.json",
-      "manifestSha256": "c99a80c87d6089c7f0c870f749ee2e7c56c2ab66923ea517df7400183c26f3d2",
       "minAppVersion": "3.0.0",
       "minCoreVersion": "2.2.0",
       "requires": [
@@ -688,16 +660,6 @@
       "manifestSha256": "de0b2c0c582e37c4997bf600182ff14c4c9bc5cb72b9b58c35ed71d302787049",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
-    },
-    {
-      "id": "p017",
-      "type": "site",
-      "name": "P017",
-      "version": "1.0.0",
-      "manifest": "packages/p017/1.0.0/manifest.json",
-      "manifestSha256": "a02dcd5d9d9718f8c44688741d586fdec89661e1e0b47f57c5d840a7286997cb",
-      "minAppVersion": "2.0.1",
-      "minCoreVersion": "2.1.15"
     },
     {
       "id": "p019",
@@ -1170,16 +1132,6 @@
       "minCoreVersion": "2.1.10"
     },
     {
-      "id": "r017",
-      "type": "resolver",
-      "name": "R017",
-      "version": "1.0.0",
-      "manifest": "packages/r017/1.0.0/manifest.json",
-      "manifestSha256": "435743709ec81eb169279de37fba7df0fcfab1e78acf17bfac95744d346ce6d8",
-      "minAppVersion": "2.0.1",
-      "minCoreVersion": "2.1.15"
-    },
-    {
       "id": "r019",
       "type": "resolver",
       "name": "R019",
@@ -1348,16 +1300,6 @@
       "manifestSha256": "402733950d7fa455e648abdbe6141b2d1624581ebc742e8b3f7ddeb31f970896",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.8"
-    },
-    {
-      "id": "p017",
-      "type": "site",
-      "name": "P017",
-      "version": "1.0.1",
-      "manifest": "packages/p017/1.0.1/manifest.json",
-      "manifestSha256": "4b589bdc72d58d510b761ffa69f3c279ceb4f6766651dfedecd9d3db781135c4",
-      "minAppVersion": "2.0.1",
-      "minCoreVersion": "2.1.15"
     },
     {
       "id": "p019",

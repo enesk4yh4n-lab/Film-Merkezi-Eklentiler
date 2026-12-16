@@ -1,3 +1,8 @@
+## P017/R017 dağıtımdan kaldırıldı · 17.12.2026
+
+- Tekrarlanan yanıt alınamaması nedeniyle P017 ve R017, eski sürüm alternatifleriyle birlikte yayından kaldırıldı.
+- Diğer paketlerin sürümleri değişmedi. Cihazdaki mevcut kurulumlar otomatik silinmez.
+
 ## Eklenti bakımı · 16.12.2026
 
 - P004 3.0.2: filtre bilgisi boş geldiğinde oluşan hata düzeltildi.

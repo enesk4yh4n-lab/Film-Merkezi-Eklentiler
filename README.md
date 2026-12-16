@@ -4,7 +4,7 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 
 ## Son güncelleme
 
-**16 Aralık 2026** · P004/P014/P023 güncellendi; C001/L001 canlı paketleri eklendi. P013/P016/P018/P022/P025 ve eski P026/R026 dağıtımdan kaldırıldı. **19 site paketi** sunulur. [Sürüm notları](CHANGELOG.md).
+**17 Aralık 2026** · P017/R017 yayından kaldırıldı. P004/P014/P023 güncellendi; C001/L001 canlı paketleri eklendi. P013/P016/P018/P022/P025 ve eski P026/R026 dağıtımdan kaldırıldı. **18 site paketi** sunulur. [Sürüm notları](CHANGELOG.md).
 
 | Site | Sürüm | Çözümleyici | Sürüm |
 |---|---|---|---|
@@ -21,7 +21,6 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 | P012 | 3.0.0 | R012 | 3.0.0 |
 | P014 | 3.0.2 | R014 | 3.0.0 |
 | P015 | 3.0.0 | R015 | 3.0.0 |
-| P017 | 3.0.0 | R017 | 3.0.0 |
 | P019 | 3.0.1 | R019 | 3.0.0 |
 | P020 | 3.0.0 | R020 | 3.0.0 |
 | P021 | 3.0.1 | R021 | 3.0.0 |
