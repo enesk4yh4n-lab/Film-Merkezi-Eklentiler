@@ -1,0 +1,6 @@
+WPNG format decoder from the public SelcukSports player.
+Source: https://main.uxsyplayer6859599e6c.click/dist/player.dda3be1b.js
+Captured decoder SHA-256: f98057587b6616cb5d228d147d77ba33c9a40b915b8a4a3b10ae586dcabb1d99
+The original decoder is retained here for reproducible conversion.
+The generated png-decoder.js translates the unchanged decoding functions to ES5 using Binaryen wasm2js version 132.0.0. Memory growth is capped at 64 MiB by the adapter.
+No remote JavaScript executes in Film Merkezi. The original decoder is a third-party component; the Film Merkezi MIT notice applies to the surrounding adapter only.

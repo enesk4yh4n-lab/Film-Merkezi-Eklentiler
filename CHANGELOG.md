@@ -1,3 +1,11 @@
+## C002/L002 3.0.0 · 17.12.2026
+
+- CANLI bölümüne yeni kanal listesi ve spor takvimi eklendi.
+- Güncel site ve oynatıcı adresleri otomatik bulunur; reklam bağlantıları kanal listesine alınmaz.
+- Farklı canlı video parçası biçimleri desteklenir; çözümleme arayüzü engellemeden yapılır.
+- WGT 3.0.0 ve **çekirdek 2.3.3 veya üzeri** gerekir. Diğer paketlerin sürümleri ve eski uyumlu alternatifler korunur.
+- Tizen 3 emülatöründe kısa görüntülü oynatma kabulü yapıldı. Bu tur fiziksel TV sesi/senkronu doğrulanmadı.
+
 ## P017/R017 dağıtımdan kaldırıldı · 17.12.2026
 
 - Tekrarlanan yanıt alınamaması nedeniyle P017 ve R017, eski sürüm alternatifleriyle birlikte yayından kaldırıldı.

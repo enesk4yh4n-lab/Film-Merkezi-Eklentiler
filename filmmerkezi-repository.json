@@ -3,7 +3,7 @@
   "id": "film-merkezi-eklentiler",
   "name": "Film Merkezi Eklentiler",
   "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5asyOWYkiWXZNeUMmYocbH2+VxPU+BkA/Yk22PhuRpWMo/h1nw/LfWL7ZrPcxo8loJ2VPwbeo05KAtE1H1LUieNRHgMMBMwJaeuV2JvyS8+JNMqrGDhkywDMNNZT4H32uOpQlfZmkNf+tE5EKfFKBNuj5dwlPN0E5/y1B0230WlcIb6JsE40ZmZqzfSuGtprwrNSc0Mx4MQhD56NBmQZUyfrUCYuh27x0ozzUjNLx3JJKpXeS2xWuZv69gFjO+R/Pkl1su0B/cgF2vPqMPKqMWTDUU0SHkUk320Xdv7YbMbAyKkuOYPAi7wZzCVZggU6NBr9nMwhcjWZeUWyFyy/2wIDAQAB",
-  "revision": 293,
+  "revision": 295,
   "plugins": [
     {
       "id": "r002",
@@ -507,6 +507,34 @@
       "minCoreVersion": "2.3.1",
       "requires": [
         "dns-patterns-v2"
+      ]
+    },
+    {
+      "id": "l002",
+      "type": "resolver",
+      "name": "L002",
+      "version": "3.0.0",
+      "description": "SelcukSports live stream resolver",
+      "manifest": "packages/l002/3.0.0/manifest.json",
+      "manifestSha256": "7b5358d6593305537b624f24c6b9720bd863d8ce98792d59cf3ee2bef70b033f",
+      "minAppVersion": "3.0.0",
+      "minCoreVersion": "2.3.3",
+      "requires": [
+        "core-managed-network-v1"
+      ]
+    },
+    {
+      "id": "c002",
+      "type": "site",
+      "name": "C002",
+      "version": "3.0.0",
+      "description": "Live channels and sports schedule with automatic gateway discovery",
+      "manifest": "packages/c002/3.0.0/manifest.json",
+      "manifestSha256": "da7982a17754f39a80371d9c87ef1fbb511bc3ac0dfcf9b43e096a81cb1c0556",
+      "minAppVersion": "3.0.0",
+      "minCoreVersion": "2.3.3",
+      "requires": [
+        "core-managed-network-v1"
       ]
     }
   ],

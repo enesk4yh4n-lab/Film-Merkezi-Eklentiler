@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "site",
+  "dependencies": [
+    {
+      "publisher": "247fdf077b7d36c0d2ab3a909024308abda39adf9f5b34f1b66b5fe55cdf6ac4",
+      "id": "l002",
+      "minVersion": "3.0.0",
+      "maxVersion": "4.0.0"
+    }
+  ],
+  "minCoreVersion": "2.3.3",
+  "id": "c002",
+  "name": "C002",
+  "version": "3.0.0",
+  "minAppVersion": "3.0.0",
+  "requires": [
+    "core-managed-network-v1"
+  ],
+  "site": {
+    "id": "c002",
+    "prefix": "c002:",
+    "name": "C002",
+    "base": "https://www.selcuksportshd.is"
+  },
+  "modules": [
+    "site.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "site.js",
+      "size": 2226,
+      "sha256": "8a430218b58aca32eaf717ead73260188cac01f54a1bd8be027720c74b34bcf3"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1082,
+      "sha256": "13c486e12375d27cc88337a2c70d75b037b1152f1615a5806f3f7656d2bc0251"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 95,
+      "sha256": "a6b0a0379bc53750fec4f7b3f96a613fc3637efb2a34d90f36f7b2b8c58e34ca"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 345,
+      "sha256": "0ccbb984aab5d628ff93af97f6f82f5f84adeeb86881a61b0569875df89cade9"
+    }
+  ]
+}

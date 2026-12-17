@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "resolver",
+  "dependencies": [],
+  "minCoreVersion": "2.3.3",
+  "id": "l002",
+  "name": "L002",
+  "version": "3.0.0",
+  "minAppVersion": "3.0.0",
+  "requires": [
+    "core-managed-network-v1"
+  ],
+  "modules": [
+    "protocol.js",
+    "live-data.js",
+    "segment-worker.js",
+    "media-loader.js",
+    "resolver.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "protocol.js",
+      "size": 3292,
+      "sha256": "a5535548ea9373b2b990c1f730bfb86d3df44bb3a0f5c711b48ba64d92f58383"
+    },
+    {
+      "path": "live-data.js",
+      "size": 4611,
+      "sha256": "96efaa8befed3556d5460ff0eeb11d43889809cb09f288a0af781b3b4ac7c9fa"
+    },
+    {
+      "path": "png-decoder.js",
+      "size": 304143,
+      "sha256": "88e074f298c2d58b3d4f8c15cc560ca1b9582e44298c4462b34cfa4bf532499c"
+    },
+    {
+      "path": "segment-worker.js",
+      "size": 2046,
+      "sha256": "f51e294a10b77586074c5ed603cf16a5b2a152e20ef0cb997ca1defb825bc06b"
+    },
+    {
+      "path": "media-loader.js",
+      "size": 2238,
+      "sha256": "673214797d62bedf21e07c46f96805ecaad718df2e1d7823bf487c84e1ed4eda"
+    },
+    {
+      "path": "resolver.js",
+      "size": 3525,
+      "sha256": "efa124c1d1fc5e95b2e36413fc93302a96c5b7e62a02143f80666b89b581b831"
+    },
+    {
+      "path": "protocol.json",
+      "size": 164,
+      "sha256": "acca0116048af6b074232a7d1eefe40dbef330c43375358fd358e158a0f4ee0f"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1082,
+      "sha256": "13c486e12375d27cc88337a2c70d75b037b1152f1615a5806f3f7656d2bc0251"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICE.txt",
+      "size": 622,
+      "sha256": "516c157ff5c6989fc76b8e7d6cb4eb26cb54eb260816ce627238be892d40e33d"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 95,
+      "sha256": "a6b0a0379bc53750fec4f7b3f96a613fc3637efb2a34d90f36f7b2b8c58e34ca"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 345,
+      "sha256": "0ccbb984aab5d628ff93af97f6f82f5f84adeeb86881a61b0569875df89cade9"
+    }
+  ]
+}

@@ -4,11 +4,12 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 
 ## Son güncelleme
 
-**17 Aralık 2026** · P017/R017 yayından kaldırıldı. P004/P014/P023 güncellendi; C001/L001 canlı paketleri eklendi. P013/P016/P018/P022/P025 ve eski P026/R026 dağıtımdan kaldırıldı. **18 site paketi** sunulur. [Sürüm notları](CHANGELOG.md).
+**17 Aralık 2026** · **C002/L002 3.0.0** canlı paketleri eklendi. Güncel yayın adresi otomatik bulunur; kanal listesi ve spor takvimi CANLI bölümünde sunulur. **19 site paketi** sunulur. [Sürüm notları](CHANGELOG.md).
 
 | Site | Sürüm | Çözümleyici | Sürüm |
 |---|---|---|---|
 | C001 | 3.0.1 | L001 | 3.0.1 |
+| C002 | 3.0.0 | L002 | 3.0.0 |
 | P002 | 3.0.0 | R002 | 3.0.0 |
 | P003 | 3.0.0 | R003 | 3.0.0 |
 | P004 | 3.0.2 | R004 | 3.0.0 |
@@ -28,6 +29,8 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 | P024 | 3.0.0 | R024 | 3.0.0 |
 
 Bu paketler **WGT 3.0.0 ve çekirdek 2.2.0 veya üzerini** gerektirir. Önce uygulamayı, ardından çekirdeği ve eklentileri güncelleyin. Eski WGT için uyumlu önceki paketler indekste korunur.
+
+**Yeni C002/L002 için çekirdek 2.3.3 veya üzeri gereklidir.** Önce uygulama içinden çekirdeği güncelleyin; diğer paketlerin gereksinimleri ve sürümleri değişmedi.
 
 ## Kurulum
 

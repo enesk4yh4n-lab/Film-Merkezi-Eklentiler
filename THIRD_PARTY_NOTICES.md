@@ -1,5 +1,11 @@
 # Third-party notices
 
+## L002 live media format adapter
+
+L002 includes an ES5 translation of the WPNG decoder embedded in the public player at `https://main.uxsyplayer6859599e6c.click/dist/player.dda3be1b.js`. The captured decoder SHA-256 is `f98057587b6616cb5d228d147d77ba33c9a40b915b8a4a3b10ae586dcabb1d99`. Binaryen wasm2js 132.0.0 was used for compatibility with older TVs. The package's `THIRD_PARTY_NOTICE.txt` records provenance. The Film Merkezi MIT license applies to its surrounding adapter; it does not claim ownership of the third-party decoder. No remote JavaScript is executed by this adapter.
+
+## Legacy R001 decoder
+
 R001 decoder arithmetic and legacy variants were adapted from the HDFilmCehennemi Stremio Addon by enXov and its maintained Batuhan4 fork:
 
 - https://github.com/enXov/hdfilmcehennemi-stremio
