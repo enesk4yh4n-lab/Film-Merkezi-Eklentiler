@@ -3,7 +3,7 @@
   "id": "film-merkezi-eklentiler",
   "name": "Film Merkezi Eklentiler",
   "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5asyOWYkiWXZNeUMmYocbH2+VxPU+BkA/Yk22PhuRpWMo/h1nw/LfWL7ZrPcxo8loJ2VPwbeo05KAtE1H1LUieNRHgMMBMwJaeuV2JvyS8+JNMqrGDhkywDMNNZT4H32uOpQlfZmkNf+tE5EKfFKBNuj5dwlPN0E5/y1B0230WlcIb6JsE40ZmZqzfSuGtprwrNSc0Mx4MQhD56NBmQZUyfrUCYuh27x0ozzUjNLx3JJKpXeS2xWuZv69gFjO+R/Pkl1su0B/cgF2vPqMPKqMWTDUU0SHkUk320Xdv7YbMbAyKkuOYPAi7wZzCVZggU6NBr9nMwhcjWZeUWyFyy/2wIDAQAB",
-  "revision": 295,
+  "revision": 297,
   "plugins": [
     {
       "id": "r002",
@@ -160,20 +160,6 @@
       ]
     },
     {
-      "id": "r015",
-      "type": "resolver",
-      "name": "R015",
-      "version": "3.0.0",
-      "description": "Film source menu, embed and media adapters",
-      "manifest": "packages/r015/3.0.0/manifest.json",
-      "manifestSha256": "11551616a9f2e0eda401130fbce20a1814f168c57be4f2a6960c615c75962e88",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.2.0",
-      "requires": [
-        "dns-patterns-v2"
-      ]
-    },
-    {
       "id": "r019",
       "type": "resolver",
       "name": "R019",
@@ -195,20 +181,6 @@
       "description": "Playback source resolver",
       "manifest": "packages/r020/3.0.0/manifest.json",
       "manifestSha256": "57338febb00ae082769c9acbc57718f7ca87b77cbf4ac4cf8b92f541effe3fe1",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.2.0",
-      "requires": [
-        "dns-patterns-v2"
-      ]
-    },
-    {
-      "id": "r021",
-      "type": "resolver",
-      "name": "R021",
-      "version": "3.0.0",
-      "description": "Playback source resolver",
-      "manifest": "packages/r021/3.0.0/manifest.json",
-      "manifestSha256": "c629055cc1f755feb586c82eda2e07152d5c559e91c534c70310cf590f9246d1",
       "minAppVersion": "3.0.0",
       "minCoreVersion": "2.2.0",
       "requires": [
@@ -535,6 +507,34 @@
       "minCoreVersion": "2.3.3",
       "requires": [
         "core-managed-network-v1"
+      ]
+    },
+    {
+      "id": "r015",
+      "type": "resolver",
+      "name": "R015",
+      "version": "3.0.1",
+      "description": "Film source menu, embed and media adapters",
+      "manifest": "packages/r015/3.0.1/manifest.json",
+      "manifestSha256": "f4485659cb60791f7a56be5e31202d7e4d7c688a6cd11b28b0e731385b4584fa",
+      "minAppVersion": "3.0.0",
+      "minCoreVersion": "2.2.0",
+      "requires": [
+        "dns-patterns-v2"
+      ]
+    },
+    {
+      "id": "r021",
+      "type": "resolver",
+      "name": "R021",
+      "version": "3.0.1",
+      "description": "Playback source resolver",
+      "manifest": "packages/r021/3.0.1/manifest.json",
+      "manifestSha256": "54d84f039e5b1d132bbe3c938a1b01e10ff21e25ef7377efb4f7feea6f8c58ac",
+      "minAppVersion": "3.0.0",
+      "minCoreVersion": "2.2.0",
+      "requires": [
+        "dns-patterns-v2"
       ]
     }
   ],
@@ -1507,6 +1507,34 @@
       "description": "UXPlayer HLS source resolver",
       "manifest": "packages/r023/3.0.0/manifest.json",
       "manifestSha256": "7057235b75a16a2349056e94eca9546acaafbbbe50736a893a260acfec4c61cc",
+      "minAppVersion": "3.0.0",
+      "minCoreVersion": "2.2.0",
+      "requires": [
+        "dns-patterns-v2"
+      ]
+    },
+    {
+      "id": "r015",
+      "type": "resolver",
+      "name": "R015",
+      "version": "3.0.0",
+      "description": "Film source menu, embed and media adapters",
+      "manifest": "packages/r015/3.0.0/manifest.json",
+      "manifestSha256": "11551616a9f2e0eda401130fbce20a1814f168c57be4f2a6960c615c75962e88",
+      "minAppVersion": "3.0.0",
+      "minCoreVersion": "2.2.0",
+      "requires": [
+        "dns-patterns-v2"
+      ]
+    },
+    {
+      "id": "r021",
+      "type": "resolver",
+      "name": "R021",
+      "version": "3.0.0",
+      "description": "Playback source resolver",
+      "manifest": "packages/r021/3.0.0/manifest.json",
+      "manifestSha256": "c629055cc1f755feb586c82eda2e07152d5c559e91c534c70310cf590f9246d1",
       "minAppVersion": "3.0.0",
       "minCoreVersion": "2.2.0",
       "requires": [

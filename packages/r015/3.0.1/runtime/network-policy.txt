@@ -1,0 +1,15 @@
+FILM-MERKEZI-ORIGINS-1
+https://www.filmifullizle.news
+https://ok.ru
+https://ok{n}-{n}.vkuser.net
+https://vd{n}.okcdn.ru
+https://*.upvm.online
+https://*.vmget.online
+https://*.vmnow.online
+https://*.vmpx.online
+https://srt.vidmoly.me
+https://vidmoly.{biz|me|net|org|to}
+https://*.vmptp.online
+https://*.vmcld.space
+https://my.mail.ru
+https://*.my.mail.ru

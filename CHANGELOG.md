@@ -1,3 +1,10 @@
+## R015/R021 3.0.1 · 17.12.2026
+
+- R015: oynatıcı bağlantısı yenilendiğinde kaynakların yanlış kimlik hatasıyla açılmaması düzeltildi.
+- R021: video farklı bir numaralı medya sunucusundan geldiğinde oluşan açılış hatası düzeltildi.
+- Tizen 3 emülatöründe iki düzeltme için kısa 1080p oynatma doğrulandı. Bu tur fiziksel TV sesi/senkronu doğrulanmadı.
+- Site paketleri, WGT, çekirdek ve SDK değişmedi. Eski uyumlu paketler korunur.
+
 ## C002/L002 3.0.0 · 17.12.2026
 
 - CANLI bölümüne yeni kanal listesi ve spor takvimi eklendi.

@@ -4,7 +4,7 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 
 ## Son güncelleme
 
-**17 Aralık 2026** · **C002/L002 3.0.0** canlı paketleri eklendi. Güncel yayın adresi otomatik bulunur; kanal listesi ve spor takvimi CANLI bölümünde sunulur. **19 site paketi** sunulur. [Sürüm notları](CHANGELOG.md).
+**17 Aralık 2026** · **R015/R021 3.0.1:** bazı kaynakların açılmasını engelleyen kimlik ve medya sunucusu kontrolleri düzeltildi. WGT ve çekirdek değişmedi. [Sürüm notları](CHANGELOG.md).
 
 | Site | Sürüm | Çözümleyici | Sürüm |
 |---|---|---|---|
@@ -21,10 +21,10 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 | P011 | 3.0.0 | R011 | 3.0.0 |
 | P012 | 3.0.0 | R012 | 3.0.0 |
 | P014 | 3.0.2 | R014 | 3.0.0 |
-| P015 | 3.0.0 | R015 | 3.0.0 |
+| P015 | 3.0.0 | R015 | 3.0.1 |
 | P019 | 3.0.1 | R019 | 3.0.0 |
 | P020 | 3.0.0 | R020 | 3.0.0 |
-| P021 | 3.0.1 | R021 | 3.0.0 |
+| P021 | 3.0.1 | R021 | 3.0.1 |
 | P023 | 3.0.2 | R023 | 3.0.1 |
 | P024 | 3.0.0 | R024 | 3.0.0 |
 
