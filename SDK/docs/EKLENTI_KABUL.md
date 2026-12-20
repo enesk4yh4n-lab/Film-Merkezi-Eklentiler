@@ -1,5 +1,7 @@
 # Eklenti geliştirme ve yayın kontrolü
 
+**Yeni eklenti ön kontrolü:** P/R kimliği ayırmadan önce adresin mevcut bir sitenin yeni/alternatif alan adı olup olmadığını indeks, takip listesi ve eski adres kayıtlarıyla karşılaştırın. Yönlendirme/canonical ve alternatif adres duyuruları ile içerik kimlikleri, katalog-sezon-bölüm ve gerektiğinde oynatıcı eşleşmelerini inceleyin. Aynı tema veya aynı içerik tek başına aynı site kanıtı değildir. Eşleşme varsa yeni paket üretmeden kullanıcıya mevcut P/R kodunu ve adresleri söyleyin; özellikle ayrı paket istenmedikçe mevcut kimliği koruyun. Belirsizliği açık belirtin. Daha önce üretilmiş iki paketi bu kontrol nedeniyle kendiliğinden kaldırmayın.
+
 1. Site ile çözümleyiciyi ayrı P/R paketleri olarak oluşturun. Mevcut kimliği adres değişikliğinde koruyun. Film Merkezi'nin kendi deposuna katkıda güncel imzalı indeks ve takip listesinden sıradaki boş kodu belirleyin; kaldırılmış kodları başka siteye vermeyin. Bağımsız depolar kendi kimliklerini yönetir.
 2. Ana sayfa, katalog, arama, detay, sezon/bölüm, afiş, filtre ve varsa canlı yayın alanlarını gerçek sayfalarla inceleyin. Sitede bulunmayan bilgiyle ayrıştırıcının alamadığı bilgiyi ayırın.
 3. Ham başlık, yıl, tür ve özgün başlığı koruyun; doğrulanmış kimlikleri ayrı aktarın. Ortak eser/bölüm birleştirmesini çekirdeğe bırakın. Farklı film ve dizileri karıştırmayın.
@@ -12,3 +14,16 @@
 10. Yayın onayıyla sürümü belirleyin; yayımlanmış aynı sürümü değiştirmeyin. İmzalı manifest, dosya özetleri ve indeksi doğrulayın. Özel anahtar, hesap, süreli medya URL'si veya ham tanı kaydını yayımlamayın. Depo yüklemesinden sonra gerçek indirilen dosyaları tekrar doğrulayın; proje takip kayıtlarını güncelleyin.
 
 SDK sürümü eklenti sürümünü zorlamaz. Bir çözümleyici düzeltmesi yalnız ilgili P/R paketinin sürümünü artırabilir. WGT ve çekirdek gereksinimleri eklentinin manifestinde ayrıca tutulur.
+
+## Her site için bilgi çıkarma kabulü
+
+**Bütün sitelerde aynı alanlar araştırılır; okuma yöntemi sitenin biçimine göre değişir.** Tür, yapım yılı, yapım ülkesi, özgün ad, IMDb kimliği, açıklama ve afişin sitede sunulanları alınmalıdır. Alanın değerinin dolu olması koşulludur; alanı araştırmak zorunludur. Yönetmen, oyuncular, süre, sezon/bölüm ve içerik güvenliği bilgileri de sitede varsa mevcut sözleşmeyle aktarılır.
+
+- Liste/arama kartı, başlık ve alt başlık, detay bilgi bloğu, esere bağlı kategori/etiket bağlantıları, HTML nitelikleri, meta etiketleri, JSON-LD ve sayfanın kullandığı gömülü veri/API yanıtlarını inceleyin. Yalnız bir bilgi tablosuna bağlı kalmayın; öneri/reklam verisini esere taşımayın.
+- Bilgi başlığın devamındaysa sitenin gerçek örnekleriyle doğrulanmış ayrıştırma kullanın; `rawTitle` metnini koruyun. Varsayımsal `Film Adı – Original Title (2024) | Aksiyon, Gerilim` örneği ad/özgün ad/yıl/türlere ayrılabilir; bütün sitelere uygulanacak evrensel bir başlık kalıbı değildir. Eser adındaki sayıyı, devam numarasını, alt başlığı ve SEO metnini karıştırmayın. Belirsiz yılı yapım yılı diye sunmayın.
+- Mevcut ortak alanları kullanın: `genres`, `year`/`yearHint`, `productionCountries`, açık katalog kanıtı varsa `productionOrigin`, `originalTitle`/`titleAliases`, `imdbId`, `description`, `poster`/`posterLarge`. Dublaj dili yapım ülkesi, IMDb puanı IMDb kimliği değildir. Çelişkili/belirsiz bilgiyi kesinleştirmeyin; açıklamadaki tek tür kelimesini sınıflandırma kanıtı saymayın.
+- Mevcut inceleme raporunda **alan / site sunumu-konumu / liste-arama çıktısı / detay çıktısı / ortak alan / durum / örnek URL-fixture-beklenen değer** envanteri tutun. Her alanın durumu `alındı`, `sitede yok`, `erişilemedi`, `sözleşmede eksik` veya `uygulama hatası` olmalıdır. Araştırılmamış alanı tamamlandı saymayın. Sitede olup okuyamadığınız bilgiye `sitede yok` demeyin; bu yokluk kararı incelenen örnek ve tarihle sınırlıdır.
+- Listede/aramada bulunan bilgiyi o çıktıda da döndürün. Yalnız detayda bulunanı detay açıldığında alın; bütün katalog kartları için otomatik detay isteği başlatmayın. Gerçek tür/ülke katalog ve sıralama sorgularını mevcut yetenek alanlarında bildirin; sitenin desteklemediği birleşik sorguyu destekleniyor göstermeyin.
+- Desteklenen farklı sayfa biçimlerini ve film/dizi örneklerini temsil eden temiz fixture'larla beklenen değerleri sınayın. Başlık ayrıştırma, eksik/çelişkili bilgi ve sayı/yıl içeren eser adı için ilgili regresyonları koruyun. Alan adının kodda bulunması yeterli değildir.
+- Site değeri → P çıktısı → çekirdeğin normalleştirdiği kart/detay zincirini kontrol edin; önbellek aktarımı doğrulanmadıysa tamamlandı demeyin. P doğru döndürürken çekirdek kaybediyorsa düzeltme çekirdeğe aittir. Değişmeyen sözleşmeyi sağlayan eklentiler yalnız arayüz değişti diye yeniden yayımlanmaz.
+- Yeni eklentide envanterin tamamını hazırlayın; bakımda değişen alan/biçim ve etkilenen yardımcıları sınayın. Değişmeyen başarılı canlı testleri gereksiz tekrarlamayın; açık kalan eksikleri teslimde belirtin.

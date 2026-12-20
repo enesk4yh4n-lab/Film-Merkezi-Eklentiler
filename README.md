@@ -4,7 +4,7 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 
 ## Son güncelleme
 
-**17 Aralık 2026** · **R015/R021 3.0.1:** bazı kaynakların açılmasını engelleyen kimlik ve medya sunucusu kontrolleri düzeltildi. WGT ve çekirdek değişmedi. [Sürüm notları](CHANGELOG.md).
+**21 Aralık 2026**: site adresleri, dublaj kategorileri ve R008 oynatıcı çözümlemesi güncellendi. Dublaj filtreleri için çekirdek **2.4.0** kullanın. [Sürüm notları](CHANGELOG.md).
 
 | Site | Sürüm | Çözümleyici | Sürüm |
 |---|---|---|---|
@@ -12,23 +12,23 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 | C002 | 3.0.0 | L002 | 3.0.0 |
 | P002 | 3.0.0 | R002 | 3.0.0 |
 | P003 | 3.0.0 | R003 | 3.0.0 |
-| P004 | 3.0.2 | R004 | 3.0.0 |
+| P004 | 3.0.3 | R004 | 3.0.1 |
 | P005 | 3.0.0 | R005 | 3.0.0 |
 | P006 | 3.0.0 | R006 | 3.0.0 |
-| P007 | 3.0.0 | R007 | 3.0.0 |
-| P008 | 3.0.1 | R008 | 3.0.0 |
+| P007 | 3.0.1 | R007 | 3.0.0 |
+| P008 | 3.0.1 | R008 | 3.0.1 |
 | P009 | 3.0.0 | R009 | 3.0.0 |
 | P011 | 3.0.0 | R011 | 3.0.0 |
 | P012 | 3.0.0 | R012 | 3.0.0 |
-| P014 | 3.0.2 | R014 | 3.0.0 |
-| P015 | 3.0.0 | R015 | 3.0.1 |
-| P019 | 3.0.1 | R019 | 3.0.0 |
+| P014 | 3.0.3 | R014 | 3.0.0 |
+| P015 | 3.0.1 | R015 | 3.0.1 |
+| P019 | 3.0.2 | R019 | 3.0.0 |
 | P020 | 3.0.0 | R020 | 3.0.0 |
 | P021 | 3.0.1 | R021 | 3.0.1 |
-| P023 | 3.0.2 | R023 | 3.0.1 |
+| P023 | 3.0.3 | R023 | 3.0.2 |
 | P024 | 3.0.0 | R024 | 3.0.0 |
 
-Bu paketler **WGT 3.0.0 ve çekirdek 2.2.0 veya üzerini** gerektirir. Önce uygulamayı, ardından çekirdeği ve eklentileri güncelleyin. Eski WGT için uyumlu önceki paketler indekste korunur.
+Güncel paketler **WGT 3.0.0** gerektirir. Yeni dublaj kategorileri için çekirdek **2.4.0** gerekir; diğer paketlerin en düşük çekirdek sürümü kendi manifestindedir. Önce çekirdeği, ardından eklentileri güncelleyin. Eski WGT ve çekirdekler için uyumlu önceki paketler indekste korunur.
 
 **Yeni C002/L002 için çekirdek 2.3.3 veya üzeri gereklidir.** Önce uygulama içinden çekirdeği güncelleyin; diğer paketlerin gereksinimleri ve sürümleri değişmedi.
 

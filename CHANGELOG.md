@@ -1,3 +1,10 @@
+## Eklenti güncellemesi · 21 Aralık 2026
+
+- P004/R004 ve P023/R023 site adresleri güncellendi; eski kayıtların içerik yolları korunur.
+- P007/P014/P015/P019 gerçek dublaj kategorileriyle Türkçe Dublaj filtresini destekler; çekirdek 2.4.0 gerekir.
+- R008 yeni oynatıcı iframe biçimini okuyarak kaynakların bulunamaması sorununu düzeltir.
+- Eski uyumlu paketler korunur. WGT ve SDK API sürümü değişmedi.
+
 ## R015/R021 3.0.1 · 17.12.2026
 
 - R015: oynatıcı bağlantısı yenilendiğinde kaynakların yanlış kimlik hatasıyla açılmaması düzeltildi.

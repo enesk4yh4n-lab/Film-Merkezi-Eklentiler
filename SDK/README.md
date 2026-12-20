@@ -21,6 +21,8 @@ RSA-2048 anahtarı ilk üretimde proje/depo dışında kullanıcı hesabının `
 
 Bu projeye site eklerken [veri, performans ve kabul kontrol listesini](docs/EKLENTI_KABUL.md) uygulayın. Ham başlık/yıl/tür ile doğrulanmış kimlikleri ayırın; sitede bulunmayan bilgiyi tahmin etmeyin. Ortak eşleştirme kararını site paketinde tekrar yazmayın. Listeye eklenmiş alanların doğru doldurulduğu, gerçek sayfa ve fixture çıktısı karşılaştırılarak doğrulanır.
 
+Tür, yıl, ülke, özgün ad, IMDb kimliği, açıklama ve afiş **her sitede araştırılır**. Bilginin başlıkta, kategori bağlantısında veya yapılandırılmış veride sunulması atlanma gerekçesi değildir. Siteye uygun ayrıştırmayla ortak alanlara aktarın; `sitede yok` ile `eklenti okuyamıyor` durumlarını ayırın. Alan envanteri ve kabul ayrıntıları [bilgi çıkarma kurallarındadır](docs/EKLENTI_KABUL.md#her-site-için-bilgi-çıkarma-kabulü).
+
 Manifest ve depo biçimi v2'dir. Site `home/list/search/detail`, `cards/next` ve gerçek bölüm verilerini sunar. Çözümleyici `resolve/cancel` sunar. Bağımlılık yayıncı parmak izi, kimlik, minimum dahil/maksimum hariç sürümle belirtilir. Çözümleyicinin tek etkin sürümü bulunur; uyumsuz bağımlılık kurulumu durdurur.
 
 `FilmPlugins.context()` modül yüklenirken alınır. Paket `context.createClient()` ile kendi istemcisini oluşturur. Site `context.createResolver('r101')` ile bildirilen bağımlılığı çağırır. Çözümleyici `context.registerResolver({create: function(context, log, now) { return {resolve: ..., cancel: ...}; }})` ile kaydolur. Medya kaynağının paket sahipliği korunur.

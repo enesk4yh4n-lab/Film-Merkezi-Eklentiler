@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "site",
+  "dependencies": [
+    {
+      "publisher": "247fdf077b7d36c0d2ab3a909024308abda39adf9f5b34f1b66b5fe55cdf6ac4",
+      "id": "r004",
+      "minVersion": "3.0.1",
+      "maxVersion": "4.0.0"
+    }
+  ],
+  "minCoreVersion": "2.3.0",
+  "id": "p004",
+  "name": "P004",
+  "version": "3.0.3",
+  "minAppVersion": "3.0.0",
+  "requires": [
+    "dns-patterns-v2"
+  ],
+  "site": {
+    "id": "p004",
+    "prefix": "p004:",
+    "name": "P004",
+    "base": "https://filmizlefull.click"
+  },
+  "modules": [
+    "site.js",
+    "catalog-extra.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "site.js",
+      "size": 20944,
+      "sha256": "3d00e8a8eb06b1a4b803a144282e966d31cb490b6daecb0f05ad60313d2c9caa"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "catalog-extra.js",
+      "size": 6958,
+      "sha256": "47f79eb08aa3bcbcaef118ca192bb330e544623c1614a5d7403075fbb8278222"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 50,
+      "sha256": "914629de93ea131d578214e161975906debc9989acfea558aa74b05ff8adfc83"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 345,
+      "sha256": "21f810fa237a6eaa8f8ae67b0bad2486b618413a88c8ba1d90f9998bb9b28830"
+    }
+  ]
+}
