@@ -1,3 +1,8 @@
+## P004/R004 ve P023/R023 dağıtımdan kaldırıldı · 26.12.2026
+
+- Kullanıcı kararıyla P004/R004 ve P023/R023, eski sürüm alternatifleriyle birlikte yayından kaldırıldı.
+- Diğer paketlerin sürümleri değişmedi. Cihazdaki mevcut kurulumlar otomatik silinmez.
+
 ## Eklenti güncellemesi · 21 Aralık 2026
 
 - P004/R004 ve P023/R023 site adresleri güncellendi; eski kayıtların içerik yolları korunur.

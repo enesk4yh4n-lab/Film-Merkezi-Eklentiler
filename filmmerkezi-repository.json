@@ -3,7 +3,7 @@
   "id": "film-merkezi-eklentiler",
   "name": "Film Merkezi Eklentiler",
   "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5asyOWYkiWXZNeUMmYocbH2+VxPU+BkA/Yk22PhuRpWMo/h1nw/LfWL7ZrPcxo8loJ2VPwbeo05KAtE1H1LUieNRHgMMBMwJaeuV2JvyS8+JNMqrGDhkywDMNNZT4H32uOpQlfZmkNf+tE5EKfFKBNuj5dwlPN0E5/y1B0230WlcIb6JsE40ZmZqzfSuGtprwrNSc0Mx4MQhD56NBmQZUyfrUCYuh27x0ozzUjNLx3JJKpXeS2xWuZv69gFjO+R/Pkl1su0B/cgF2vPqMPKqMWTDUU0SHkUk320Xdv7YbMbAyKkuOYPAi7wZzCVZggU6NBr9nMwhcjWZeUWyFyy/2wIDAQAB",
-  "revision": 306,
+  "revision": 307,
   "plugins": [
     {
       "id": "r002",
@@ -412,20 +412,6 @@
       ]
     },
     {
-      "id": "r004",
-      "type": "resolver",
-      "name": "R004",
-      "version": "3.0.1",
-      "description": "Hotstream media resolver for P004",
-      "manifest": "packages/r004/3.0.1/manifest.json",
-      "manifestSha256": "45ffa02b114bf4046c42e8b5d819d76e99305efd74d0a589f91099700a293776",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.2.0",
-      "requires": [
-        "dns-patterns-v2"
-      ]
-    },
-    {
       "id": "r008",
       "type": "resolver",
       "name": "R008",
@@ -435,34 +421,6 @@
       "manifestSha256": "716d019f52e2c52b6caa34ac1e247f79a8b46c6a7434c039457b0650b4f838a2",
       "minAppVersion": "3.0.0",
       "minCoreVersion": "2.2.0",
-      "requires": [
-        "dns-patterns-v2"
-      ]
-    },
-    {
-      "id": "r023",
-      "type": "resolver",
-      "name": "R023",
-      "version": "3.0.2",
-      "description": "UXPlayer HLS source resolver",
-      "manifest": "packages/r023/3.0.2/manifest.json",
-      "manifestSha256": "eb318f861fc618556e20e51e58647676b209e89f7aeb463ce1fc10af7c350232",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.2.0",
-      "requires": [
-        "dns-patterns-v2"
-      ]
-    },
-    {
-      "id": "p004",
-      "type": "site",
-      "name": "P004",
-      "version": "3.0.3",
-      "description": "Movie and series catalog adapter",
-      "manifest": "packages/p004/3.0.3/manifest.json",
-      "manifestSha256": "ac662671c929c7345412f72ab12585057b0c1a22b709e370f60bf4b105523fed",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.3.0",
       "requires": [
         "dns-patterns-v2"
       ]
@@ -522,20 +480,6 @@
       "requires": [
         "dns-patterns-v2"
       ]
-    },
-    {
-      "id": "p023",
-      "type": "site",
-      "name": "P023",
-      "version": "3.0.3",
-      "description": "Catalog, search, seasons and episodes",
-      "manifest": "packages/p023/3.0.3/manifest.json",
-      "manifestSha256": "0867d4e30a2aea3a73b201317fd3c7722e22578219bba52d02ed66a32817cf94",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.3.0",
-      "requires": [
-        "dns-patterns-v2"
-      ]
     }
   ],
   "alternatives": [
@@ -546,16 +490,6 @@
       "version": "1.0.0",
       "manifest": "packages/r003/1.0.0/manifest.json",
       "manifestSha256": "b6cea433652170149fdb4888a24d89c470c3512e7d5646cc97a0180c0b645b68",
-      "minAppVersion": "2.0.0",
-      "minCoreVersion": "2.0.0"
-    },
-    {
-      "id": "r004",
-      "type": "resolver",
-      "name": "R004",
-      "version": "1.0.0",
-      "manifest": "packages/r004/1.0.0/manifest.json",
-      "manifestSha256": "e07f4654f1ed8f652f87d211bf942c69c18e8a33d317add5168d01d8a781a7a5",
       "minAppVersion": "2.0.0",
       "minCoreVersion": "2.0.0"
     },
@@ -668,16 +602,6 @@
       "manifestSha256": "38c4d20c247d6811b5f79218f050514662301c614bcc9e8d02757340b86eb8b6",
       "minAppVersion": "2.0.0",
       "minCoreVersion": "2.0.0"
-    },
-    {
-      "id": "r004",
-      "type": "resolver",
-      "name": "R004",
-      "version": "1.0.1",
-      "manifest": "packages/r004/1.0.1/manifest.json",
-      "manifestSha256": "7556d25b664b8760a0833094620922b15cb764acaf2d36768445fe1564836f72",
-      "minAppVersion": "2.0.1",
-      "minCoreVersion": "2.1.10"
     },
     {
       "id": "p008",
@@ -860,16 +784,6 @@
       "minCoreVersion": "2.1.15"
     },
     {
-      "id": "r004",
-      "type": "resolver",
-      "name": "R004",
-      "version": "1.0.2",
-      "manifest": "packages/r004/1.0.2/manifest.json",
-      "manifestSha256": "f42a52bba5d66e2b509072812520ee37a706df3e5d7fff51b5b9cb40273531e2",
-      "minAppVersion": "2.0.1",
-      "minCoreVersion": "2.1.15"
-    },
-    {
       "id": "r005",
       "type": "resolver",
       "name": "R005",
@@ -1020,26 +934,6 @@
       "minCoreVersion": "2.0.2"
     },
     {
-      "id": "r004",
-      "type": "resolver",
-      "name": "R004",
-      "version": "1.0.3",
-      "manifest": "packages/r004/1.0.3/manifest.json",
-      "manifestSha256": "8c4cc8c7cbc0b7b086580af5cc542ff218820a473b5caa50f4b6d2c81a104845",
-      "minAppVersion": "2.0.1",
-      "minCoreVersion": "2.1.15"
-    },
-    {
-      "id": "p004",
-      "type": "site",
-      "name": "P004",
-      "version": "1.0.3",
-      "manifest": "packages/p004/1.0.3/manifest.json",
-      "manifestSha256": "869500ac8a4917541393d7f0f250373400c5d277ba786236bdba673f7f8d76e1",
-      "minAppVersion": "2.0.1",
-      "minCoreVersion": "2.1.8"
-    },
-    {
       "id": "r002",
       "type": "resolver",
       "name": "R002",
@@ -1058,16 +952,6 @@
       "manifestSha256": "8375944b98569aa78e0596fd1cd9f6fedee23f42fe6a31a9835f361f1a1b0fba",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.24"
-    },
-    {
-      "id": "r004",
-      "type": "resolver",
-      "name": "R004",
-      "version": "1.0.4",
-      "manifest": "packages/r004/1.0.4/manifest.json",
-      "manifestSha256": "642c851a7662b2f8961016f7eb774d926229e4e27b1d539f8e1ba8c1695a0213",
-      "minAppVersion": "2.0.1",
-      "minCoreVersion": "2.1.15"
     },
     {
       "id": "r005",
@@ -1190,16 +1074,6 @@
       "minCoreVersion": "2.1.15"
     },
     {
-      "id": "r023",
-      "type": "resolver",
-      "name": "R023",
-      "version": "1.0.0",
-      "manifest": "packages/r023/1.0.0/manifest.json",
-      "manifestSha256": "a33066cb6719001fd720c79bd1f29dd8053e012e36d70922ce1e8fae9b3576ce",
-      "minAppVersion": "2.0.3",
-      "minCoreVersion": "2.1.15"
-    },
-    {
       "id": "r024",
       "type": "resolver",
       "name": "R024",
@@ -1228,16 +1102,6 @@
       "manifestSha256": "b39e643b9d23d9cf919e598f1aa6f92b8a0315c5b1a9cb893659cdb7aa496e82",
       "minAppVersion": "2.0.1",
       "minCoreVersion": "2.1.24"
-    },
-    {
-      "id": "p004",
-      "type": "site",
-      "name": "P004",
-      "version": "1.0.4",
-      "manifest": "packages/p004/1.0.4/manifest.json",
-      "manifestSha256": "7ef473b3c7d259acf80b54d253f7a40b8e423c5beae7b9351faac62f46720420",
-      "minAppVersion": "2.0.1",
-      "minCoreVersion": "2.1.8"
     },
     {
       "id": "p005",
@@ -1360,16 +1224,6 @@
       "minCoreVersion": "2.1.15"
     },
     {
-      "id": "p023",
-      "type": "site",
-      "name": "P023",
-      "version": "1.0.0",
-      "manifest": "packages/p023/1.0.0/manifest.json",
-      "manifestSha256": "05cd99e9bf7edd09ebc46f6705acd25fa81fdd06f67d1f5bc696fc07091a1d89",
-      "minAppVersion": "2.0.3",
-      "minCoreVersion": "2.1.15"
-    },
-    {
       "id": "p024",
       "type": "site",
       "name": "P024",
@@ -1378,19 +1232,6 @@
       "manifestSha256": "116286fd857dc9ece73f40fb8be8f708d792b73da138dbe8c90fb7bdf31ad897",
       "minAppVersion": "2.0.3",
       "minCoreVersion": "2.1.15"
-    },
-    {
-      "id": "p004",
-      "type": "site",
-      "name": "P004",
-      "version": "3.0.0",
-      "manifest": "packages/p004/3.0.0/manifest.json",
-      "manifestSha256": "90780db2a1e9c7c82659f71f6c71ebf72305188a650b2ad779027427bc8ede35",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.2.0",
-      "requires": [
-        "dns-patterns-v2"
-      ]
     },
     {
       "id": "p008",
@@ -1445,33 +1286,6 @@
       ]
     },
     {
-      "id": "p023",
-      "type": "site",
-      "name": "P023",
-      "version": "3.0.0",
-      "manifest": "packages/p023/3.0.0/manifest.json",
-      "manifestSha256": "e15e7c8f81888c5fa7dca8ad1639f2d92f5d827604ad10caeb6219296c060427",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.2.0",
-      "requires": [
-        "dns-patterns-v2"
-      ]
-    },
-    {
-      "id": "p004",
-      "type": "site",
-      "name": "P004",
-      "version": "3.0.1",
-      "description": "Movie and series catalog adapter",
-      "manifest": "packages/p004/3.0.1/manifest.json",
-      "manifestSha256": "58af5d8713c202758dc120fef8008869d01dca5cf26926016d633e6fa98723c3",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.3.0",
-      "requires": [
-        "dns-patterns-v2"
-      ]
-    },
-    {
       "id": "p014",
       "type": "site",
       "name": "P014",
@@ -1481,34 +1295,6 @@
       "manifestSha256": "f31792a089124940ed99c2e99d1ec9e1af96502c0b1bdbe47e1726bc8c91206c",
       "minAppVersion": "3.0.0",
       "minCoreVersion": "2.3.0",
-      "requires": [
-        "dns-patterns-v2"
-      ]
-    },
-    {
-      "id": "p023",
-      "type": "site",
-      "name": "P023",
-      "version": "3.0.1",
-      "description": "Catalog, search, seasons and episodes",
-      "manifest": "packages/p023/3.0.1/manifest.json",
-      "manifestSha256": "dcca7b008090c2e40c50f6bf79c65bd8b8d9a14273698cf3c8b06352e10e00c7",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.3.0",
-      "requires": [
-        "dns-patterns-v2"
-      ]
-    },
-    {
-      "id": "r023",
-      "type": "resolver",
-      "name": "R023",
-      "version": "3.0.0",
-      "description": "UXPlayer HLS source resolver",
-      "manifest": "packages/r023/3.0.0/manifest.json",
-      "manifestSha256": "7057235b75a16a2349056e94eca9546acaafbbbe50736a893a260acfec4c61cc",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.2.0",
       "requires": [
         "dns-patterns-v2"
       ]
@@ -1542,20 +1328,6 @@
       ]
     },
     {
-      "id": "r004",
-      "type": "resolver",
-      "name": "R004",
-      "version": "3.0.0",
-      "description": "Hotstream media resolver for P004",
-      "manifest": "packages/r004/3.0.0/manifest.json",
-      "manifestSha256": "5eb917826f4526a505e8a5dfe0f22ad8dd27aefaace61e28bc8b329880632be1",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.2.0",
-      "requires": [
-        "dns-patterns-v2"
-      ]
-    },
-    {
       "id": "r008",
       "type": "resolver",
       "name": "R008",
@@ -1565,34 +1337,6 @@
       "manifestSha256": "1af9d5491acb8e4edadb2c39806c444f6bffad04944c8b32d805d5d2128c2e5f",
       "minAppVersion": "3.0.0",
       "minCoreVersion": "2.2.0",
-      "requires": [
-        "dns-patterns-v2"
-      ]
-    },
-    {
-      "id": "r023",
-      "type": "resolver",
-      "name": "R023",
-      "version": "3.0.1",
-      "description": "UXPlayer HLS source resolver",
-      "manifest": "packages/r023/3.0.1/manifest.json",
-      "manifestSha256": "adf11c303067cb28c81f283305f505bb382f7502514a71f6ca6fdbf490ca67a2",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.2.0",
-      "requires": [
-        "dns-patterns-v2"
-      ]
-    },
-    {
-      "id": "p004",
-      "type": "site",
-      "name": "P004",
-      "version": "3.0.2",
-      "description": "Movie and series catalog adapter",
-      "manifest": "packages/p004/3.0.2/manifest.json",
-      "manifestSha256": "f17b0869aff24b64439452f4f9b7dfbefc2898e2809034be4091550d3999f372",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.3.0",
       "requires": [
         "dns-patterns-v2"
       ]
@@ -1647,20 +1391,6 @@
       "description": "Film and series catalog, search and episodes",
       "manifest": "packages/p019/3.0.1/manifest.json",
       "manifestSha256": "5366e554b2e46b1e4413a787b4f18dcc1c8b4b3b96d166490d4ea4ff6d428582",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.3.0",
-      "requires": [
-        "dns-patterns-v2"
-      ]
-    },
-    {
-      "id": "p023",
-      "type": "site",
-      "name": "P023",
-      "version": "3.0.2",
-      "description": "Catalog, search, seasons and episodes",
-      "manifest": "packages/p023/3.0.2/manifest.json",
-      "manifestSha256": "9596a9a6299a864a6111c9bbb949f1f010b31a104c94420a4dfc02e7aec81535",
       "minAppVersion": "3.0.0",
       "minCoreVersion": "2.3.0",
       "requires": [
