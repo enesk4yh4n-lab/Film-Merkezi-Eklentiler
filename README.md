@@ -4,7 +4,7 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 
 ## Son güncelleme
 
-**26 Aralık 2026**: R008/R011/R020 kaynak düzeltmeleri yayımlandı. P004/P023 kaldırılmış olarak kalır. Çekirdek **2.4.1** kullanın. [Sürüm notları](CHANGELOG.md).
+**26 Aralık 2026**: İmzalı indeks **311**, daha önce yayından kaldırılan **22 paketin** otomatik pasifleştirme kaydını içerir. Bunun için çekirdek **2.4.2** veya üzeri gerekir. **17 etkin site** sunulmaya devam eder; eklenti sürümleri değişmedi. [Sürüm notları](CHANGELOG.md).
 
 | Site | Sürüm | Çözümleyici | Sürüm |
 |---|---|---|---|

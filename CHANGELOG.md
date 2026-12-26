@@ -1,3 +1,10 @@
+## Yayıncı paket durumları · 26 Aralık 2026
+
+- İmzalı indeks 311, daha önce kaldırılmış 11 P/R çiftinin 22 pasifleştirme kaydını taşır.
+- Çekirdek 2.4.2 ve üzeri, kurulu eski kopyaları dosyalarını silmeden pasifleştirir.
+- Yeniden yayımlama açık active kaydı ve uyumlu kurulu/hazır sürüm gerektirir; kullanıcının kapalı tercihi korunur.
+- Eklenti paketleri, sürümleri ve eski uyumlu alternatifler değiştirilmedi. Eski çekirdekler yeni durum alanını yok sayar.
+
 ## Kaynak düzeltmeleri / 26 Aralık 2026
 
 - R008 3.0.2: ertelenmiş template içindeki etkin oynatıcı bilgisi okunur.

@@ -3,7 +3,7 @@
   "id": "film-merkezi-eklentiler",
   "name": "Film Merkezi Eklentiler",
   "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5asyOWYkiWXZNeUMmYocbH2+VxPU+BkA/Yk22PhuRpWMo/h1nw/LfWL7ZrPcxo8loJ2VPwbeo05KAtE1H1LUieNRHgMMBMwJaeuV2JvyS8+JNMqrGDhkywDMNNZT4H32uOpQlfZmkNf+tE5EKfFKBNuj5dwlPN0E5/y1B0230WlcIb6JsE40ZmZqzfSuGtprwrNSc0Mx4MQhD56NBmQZUyfrUCYuh27x0ozzUjNLx3JJKpXeS2xWuZv69gFjO+R/Pkl1su0B/cgF2vPqMPKqMWTDUU0SHkUk320Xdv7YbMbAyKkuOYPAi7wZzCVZggU6NBr9nMwhcjWZeUWyFyy/2wIDAQAB",
-  "revision": 310,
+  "revision": 311,
   "plugins": [
     {
       "id": "r002",
@@ -1438,6 +1438,118 @@
       "requires": [
         "dns-patterns-v2"
       ]
+    }
+  ],
+  "packageStates": [
+    {
+      "id": "p001",
+      "status": "withdrawn",
+      "reason": "Yayıncı tarafından kullanımdan kaldırıldı."
+    },
+    {
+      "id": "r001",
+      "status": "withdrawn",
+      "reason": "İlgili siteyle birlikte kullanımdan kaldırıldı."
+    },
+    {
+      "id": "p004",
+      "status": "withdrawn",
+      "reason": "Yayıncı tarafından geçici olarak yayından kaldırıldı."
+    },
+    {
+      "id": "r004",
+      "status": "withdrawn",
+      "reason": "İlgili siteyle birlikte yayından kaldırıldı."
+    },
+    {
+      "id": "p010",
+      "status": "withdrawn",
+      "reason": "Yayıncı tarafından kullanımdan kaldırıldı."
+    },
+    {
+      "id": "r010",
+      "status": "withdrawn",
+      "reason": "İlgili siteyle birlikte kullanımdan kaldırıldı."
+    },
+    {
+      "id": "p013",
+      "status": "withdrawn",
+      "reason": "Yayıncı tarafından yayından kaldırıldı."
+    },
+    {
+      "id": "r013",
+      "status": "withdrawn",
+      "reason": "İlgili siteyle birlikte yayından kaldırıldı."
+    },
+    {
+      "id": "p016",
+      "status": "withdrawn",
+      "reason": "Yayıncı tarafından yayından kaldırıldı."
+    },
+    {
+      "id": "r016",
+      "status": "withdrawn",
+      "reason": "İlgili siteyle birlikte yayından kaldırıldı."
+    },
+    {
+      "id": "p017",
+      "status": "withdrawn",
+      "reason": "Yayıncı tarafından yayından kaldırıldı."
+    },
+    {
+      "id": "r017",
+      "status": "withdrawn",
+      "reason": "İlgili siteyle birlikte yayından kaldırıldı."
+    },
+    {
+      "id": "p018",
+      "status": "withdrawn",
+      "reason": "Yayıncı tarafından yayından kaldırıldı."
+    },
+    {
+      "id": "r018",
+      "status": "withdrawn",
+      "reason": "İlgili siteyle birlikte yayından kaldırıldı."
+    },
+    {
+      "id": "p022",
+      "status": "withdrawn",
+      "reason": "Yayıncı tarafından yayından kaldırıldı."
+    },
+    {
+      "id": "r022",
+      "status": "withdrawn",
+      "reason": "İlgili siteyle birlikte yayından kaldırıldı."
+    },
+    {
+      "id": "p023",
+      "status": "withdrawn",
+      "reason": "Yayıncı tarafından geçici olarak yayından kaldırıldı."
+    },
+    {
+      "id": "r023",
+      "status": "withdrawn",
+      "reason": "İlgili siteyle birlikte yayından kaldırıldı."
+    },
+    {
+      "id": "p025",
+      "status": "withdrawn",
+      "reason": "Yayıncı tarafından yayından kaldırıldı."
+    },
+    {
+      "id": "r025",
+      "status": "withdrawn",
+      "reason": "İlgili siteyle birlikte yayından kaldırıldı."
+    },
+    {
+      "id": "p026",
+      "status": "withdrawn",
+      "reason": "Bu canlı yayın eklentisinin yerini C001/L001 aldı."
+    },
+    {
+      "id": "r026",
+      "status": "withdrawn",
+      "reason": "Bu canlı yayın çözümleyicisinin yerini L001 aldı."
     }
   ]
 }
