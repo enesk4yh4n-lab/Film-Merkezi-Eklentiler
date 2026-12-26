@@ -3,7 +3,7 @@
   "id": "film-merkezi-eklentiler",
   "name": "Film Merkezi Eklentiler",
   "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5asyOWYkiWXZNeUMmYocbH2+VxPU+BkA/Yk22PhuRpWMo/h1nw/LfWL7ZrPcxo8loJ2VPwbeo05KAtE1H1LUieNRHgMMBMwJaeuV2JvyS8+JNMqrGDhkywDMNNZT4H32uOpQlfZmkNf+tE5EKfFKBNuj5dwlPN0E5/y1B0230WlcIb6JsE40ZmZqzfSuGtprwrNSc0Mx4MQhD56NBmQZUyfrUCYuh27x0ozzUjNLx3JJKpXeS2xWuZv69gFjO+R/Pkl1su0B/cgF2vPqMPKqMWTDUU0SHkUk320Xdv7YbMbAyKkuOYPAi7wZzCVZggU6NBr9nMwhcjWZeUWyFyy/2wIDAQAB",
-  "revision": 307,
+  "revision": 310,
   "plugins": [
     {
       "id": "r002",
@@ -90,20 +90,6 @@
       ]
     },
     {
-      "id": "r011",
-      "type": "resolver",
-      "name": "R011",
-      "version": "3.0.0",
-      "description": "Package-owned media and subtitle adapter",
-      "manifest": "packages/r011/3.0.0/manifest.json",
-      "manifestSha256": "94cde957191927c94b7c078fe61685c56e20e1992e9d0167b600205fff0ef485",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.2.0",
-      "requires": [
-        "dns-patterns-v2"
-      ]
-    },
-    {
       "id": "r012",
       "type": "resolver",
       "name": "R012",
@@ -139,20 +125,6 @@
       "description": "VIP and Moly media adapters",
       "manifest": "packages/r019/3.0.0/manifest.json",
       "manifestSha256": "af549656010bc1a73c7cc766bda617613df2bfcba88867d9a85532d1286afce6",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.2.0",
-      "requires": [
-        "dns-patterns-v2"
-      ]
-    },
-    {
-      "id": "r020",
-      "type": "resolver",
-      "name": "R020",
-      "version": "3.0.0",
-      "description": "Playback source resolver",
-      "manifest": "packages/r020/3.0.0/manifest.json",
-      "manifestSha256": "57338febb00ae082769c9acbc57718f7ca87b77cbf4ac4cf8b92f541effe3fe1",
       "minAppVersion": "3.0.0",
       "minCoreVersion": "2.2.0",
       "requires": [
@@ -412,20 +384,6 @@
       ]
     },
     {
-      "id": "r008",
-      "type": "resolver",
-      "name": "R008",
-      "version": "3.0.1",
-      "description": "Active player and HLS media adapter",
-      "manifest": "packages/r008/3.0.1/manifest.json",
-      "manifestSha256": "716d019f52e2c52b6caa34ac1e247f79a8b46c6a7434c039457b0650b4f838a2",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.2.0",
-      "requires": [
-        "dns-patterns-v2"
-      ]
-    },
-    {
       "id": "p007",
       "type": "site",
       "name": "P007",
@@ -477,6 +435,48 @@
       "manifestSha256": "a8456426b7b3c84fa307634738931d0d61f7b81386818a5ece855ca0c0b1a05b",
       "minAppVersion": "3.0.0",
       "minCoreVersion": "2.4.0",
+      "requires": [
+        "dns-patterns-v2"
+      ]
+    },
+    {
+      "id": "r008",
+      "type": "resolver",
+      "name": "R008",
+      "version": "3.0.2",
+      "description": "Active player and HLS media adapter",
+      "manifest": "packages/r008/3.0.2/manifest.json",
+      "manifestSha256": "5513f104d8d35e59fde5ea5b558f5c32cdac952ae9bb0507a88bb9e5b05bc452",
+      "minAppVersion": "3.0.0",
+      "minCoreVersion": "2.2.0",
+      "requires": [
+        "dns-patterns-v2"
+      ]
+    },
+    {
+      "id": "r011",
+      "type": "resolver",
+      "name": "R011",
+      "version": "3.0.1",
+      "description": "Package-owned media and subtitle adapter",
+      "manifest": "packages/r011/3.0.1/manifest.json",
+      "manifestSha256": "fae9f92a0172cfbac12ce0117b3b8118ec20cdd5949be85a04c1943d758b8d35",
+      "minAppVersion": "3.0.0",
+      "minCoreVersion": "2.2.0",
+      "requires": [
+        "dns-patterns-v2"
+      ]
+    },
+    {
+      "id": "r020",
+      "type": "resolver",
+      "name": "R020",
+      "version": "3.0.1",
+      "description": "Playback source resolver",
+      "manifest": "packages/r020/3.0.1/manifest.json",
+      "manifestSha256": "84d0eeea04d43dfd852ef9fa361dd97c986c9bc8d18303b654cdfa70693fbbcf",
+      "minAppVersion": "3.0.0",
+      "minCoreVersion": "2.4.1",
       "requires": [
         "dns-patterns-v2"
       ]
@@ -1393,6 +1393,48 @@
       "manifestSha256": "5366e554b2e46b1e4413a787b4f18dcc1c8b4b3b96d166490d4ea4ff6d428582",
       "minAppVersion": "3.0.0",
       "minCoreVersion": "2.3.0",
+      "requires": [
+        "dns-patterns-v2"
+      ]
+    },
+    {
+      "id": "r008",
+      "type": "resolver",
+      "name": "R008",
+      "version": "3.0.1",
+      "description": "Active player and HLS media adapter",
+      "manifest": "packages/r008/3.0.1/manifest.json",
+      "manifestSha256": "716d019f52e2c52b6caa34ac1e247f79a8b46c6a7434c039457b0650b4f838a2",
+      "minAppVersion": "3.0.0",
+      "minCoreVersion": "2.2.0",
+      "requires": [
+        "dns-patterns-v2"
+      ]
+    },
+    {
+      "id": "r011",
+      "type": "resolver",
+      "name": "R011",
+      "version": "3.0.0",
+      "description": "Package-owned media and subtitle adapter",
+      "manifest": "packages/r011/3.0.0/manifest.json",
+      "manifestSha256": "94cde957191927c94b7c078fe61685c56e20e1992e9d0167b600205fff0ef485",
+      "minAppVersion": "3.0.0",
+      "minCoreVersion": "2.2.0",
+      "requires": [
+        "dns-patterns-v2"
+      ]
+    },
+    {
+      "id": "r020",
+      "type": "resolver",
+      "name": "R020",
+      "version": "3.0.0",
+      "description": "Playback source resolver",
+      "manifest": "packages/r020/3.0.0/manifest.json",
+      "manifestSha256": "57338febb00ae082769c9acbc57718f7ca87b77cbf4ac4cf8b92f541effe3fe1",
+      "minAppVersion": "3.0.0",
+      "minCoreVersion": "2.2.0",
       "requires": [
         "dns-patterns-v2"
       ]

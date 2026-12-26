@@ -1,3 +1,11 @@
+## Kaynak düzeltmeleri / 26 Aralık 2026
+
+- R008 3.0.2: ertelenmiş template içindeki etkin oynatıcı bilgisi okunur.
+- R011 3.0.1: gözlenen numaralı CDN ailesi eklendi.
+- R020 3.0.1: yerel YouTube ara sayfası desteklenir; çekirdek 2.4.1 gerekir.
+- P004/R004 ve P023/R023 yayından kaldırılmış olarak kalır; kimlikler yeniden kullanılmaz.
+- Kısa oynatma kabulü Tizen 3 ve ilgili Tizen 10 örneklerinde tamamlandı; fiziksel TV sesi/senkronu bu turda test edilmedi.
+
 ## P004/R004 ve P023/R023 dağıtımdan kaldırıldı · 26.12.2026
 
 - Kullanıcı kararıyla P004/R004 ve P023/R023, eski sürüm alternatifleriyle birlikte yayından kaldırıldı.
