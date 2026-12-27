@@ -4,11 +4,11 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 
 ## Son güncelleme
 
-**26 Aralık 2026**: İmzalı indeks **311**, daha önce yayından kaldırılan **22 paketin** otomatik pasifleştirme kaydını içerir. Bunun için çekirdek **2.4.2** veya üzeri gerekir. **17 etkin site** sunulmaya devam eder; eklenti sürümleri değişmedi. [Sürüm notları](CHANGELOG.md).
+**27 Aralık 2026**: **P014 3.0.4** arama düzeltmesi ve **C001/L001 3.0.2** güncel canlı yayın girişi yayımlandı. İmzalı indeks **314**; 17 etkin site ve 22 kaldırma kaydı korunur. Çekirdek 2.4.2 ve WGT 3.0.0 değişmedi. [Sürüm notları](CHANGELOG.md).
 
 | Site | Sürüm | Çözümleyici | Sürüm |
 |---|---|---|---|
-| C001 | 3.0.1 | L001 | 3.0.1 |
+| C001 | 3.0.2 | L001 | 3.0.2 |
 | C002 | 3.0.0 | L002 | 3.0.0 |
 | P002 | 3.0.0 | R002 | 3.0.0 |
 | P003 | 3.0.0 | R003 | 3.0.0 |
@@ -19,7 +19,7 @@ Kullanıcının seçerek kurduğu site ve çözümleyici paketleri. Depo eklemek
 | P009 | 3.0.0 | R009 | 3.0.0 |
 | P011 | 3.0.0 | R011 | 3.0.1 |
 | P012 | 3.0.0 | R012 | 3.0.0 |
-| P014 | 3.0.3 | R014 | 3.0.0 |
+| P014 | 3.0.4 | R014 | 3.0.0 |
 | P015 | 3.0.1 | R015 | 3.0.1 |
 | P019 | 3.0.2 | R019 | 3.0.0 |
 | P020 | 3.0.0 | R020 | 3.0.1 |

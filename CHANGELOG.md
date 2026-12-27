@@ -1,3 +1,11 @@
+## P014 arama ve C001 sabit giriş / 27 Aralık 2026
+
+- P014 3.0.4: site araması, sitenin kendi katalog arama formunu kullanır.
+- C001 3.0.2: ardaspor.live üzerindeki Canlı Maç Girişi bağlantısından güncel yayın adresini okur; eski kanal kimlikleri korunur.
+- L001 3.0.2: her oynatmada güncel kökü keşfeder; yalnız Tizen 3 için AVPlay önceliklidir. Yeni C001 bu L001 sürümünü gerektirir.
+- Tizen 3: Matrix 5 / Yenilmezler 4 arama sonucu; C001 listesi/arama/detay ve AVPlay 8,136 sn süre/durum kabulü. Fiziksel TV ses/senkron onayı bu turda yapılmadı.
+- Çekirdek, WGT, diğer paketler ve 22 kaldırma kaydı değişmedi. Eski uyumlu paket alternatifleri korunur.
+
 ## Yayıncı paket durumları · 26 Aralık 2026
 
 - İmzalı indeks 311, daha önce kaldırılmış 11 P/R çiftinin 22 pasifleştirme kaydını taşır.
