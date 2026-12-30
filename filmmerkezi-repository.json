@@ -3,22 +3,8 @@
   "id": "film-merkezi-eklentiler",
   "name": "Film Merkezi Eklentiler",
   "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5asyOWYkiWXZNeUMmYocbH2+VxPU+BkA/Yk22PhuRpWMo/h1nw/LfWL7ZrPcxo8loJ2VPwbeo05KAtE1H1LUieNRHgMMBMwJaeuV2JvyS8+JNMqrGDhkywDMNNZT4H32uOpQlfZmkNf+tE5EKfFKBNuj5dwlPN0E5/y1B0230WlcIb6JsE40ZmZqzfSuGtprwrNSc0Mx4MQhD56NBmQZUyfrUCYuh27x0ozzUjNLx3JJKpXeS2xWuZv69gFjO+R/Pkl1su0B/cgF2vPqMPKqMWTDUU0SHkUk320Xdv7YbMbAyKkuOYPAi7wZzCVZggU6NBr9nMwhcjWZeUWyFyy/2wIDAQAB",
-  "revision": 314,
+  "revision": 318,
   "plugins": [
-    {
-      "id": "r002",
-      "type": "resolver",
-      "name": "R002",
-      "version": "3.0.0",
-      "description": "Public watch-asset resolver for P002",
-      "manifest": "packages/r002/3.0.0/manifest.json",
-      "manifestSha256": "215d9c77d7d6e6048f155777792e515edc3989a1cc69d5106faf676f3dcfc386",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.2.0",
-      "requires": [
-        "dns-patterns-v2"
-      ]
-    },
     {
       "id": "r003",
       "type": "resolver",
@@ -412,48 +398,6 @@
       ]
     },
     {
-      "id": "r011",
-      "type": "resolver",
-      "name": "R011",
-      "version": "3.0.1",
-      "description": "Package-owned media and subtitle adapter",
-      "manifest": "packages/r011/3.0.1/manifest.json",
-      "manifestSha256": "fae9f92a0172cfbac12ce0117b3b8118ec20cdd5949be85a04c1943d758b8d35",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.2.0",
-      "requires": [
-        "dns-patterns-v2"
-      ]
-    },
-    {
-      "id": "r020",
-      "type": "resolver",
-      "name": "R020",
-      "version": "3.0.1",
-      "description": "Playback source resolver",
-      "manifest": "packages/r020/3.0.1/manifest.json",
-      "manifestSha256": "84d0eeea04d43dfd852ef9fa361dd97c986c9bc8d18303b654cdfa70693fbbcf",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.4.1",
-      "requires": [
-        "dns-patterns-v2"
-      ]
-    },
-    {
-      "id": "l001",
-      "type": "resolver",
-      "name": "L001",
-      "version": "3.0.2",
-      "description": "Public live HLS player data resolver for C001",
-      "manifest": "packages/l001/3.0.2/manifest.json",
-      "manifestSha256": "5d4d9fe3757b8e36af5ef5968accb8631705e2da52bc5638eea6c343013c499a",
-      "minAppVersion": "3.0.0",
-      "minCoreVersion": "2.3.1",
-      "requires": [
-        "dns-patterns-v2"
-      ]
-    },
-    {
       "id": "c001",
       "type": "site",
       "name": "C001",
@@ -477,6 +421,62 @@
       "manifestSha256": "66aad23dc57e49b59794b7ba2e6d9290538a4bd50ecd34e20a846946e6bb8e3d",
       "minAppVersion": "3.0.0",
       "minCoreVersion": "2.4.0",
+      "requires": [
+        "dns-patterns-v2"
+      ]
+    },
+    {
+      "id": "r002",
+      "type": "resolver",
+      "name": "R002",
+      "version": "3.0.1",
+      "description": "Public watch-asset resolver for P002",
+      "manifest": "packages/r002/3.0.1/manifest.json",
+      "manifestSha256": "59a90bcab3213f62358b8f679bc364c2baeda82efbf891a770ba6185524ef414",
+      "minAppVersion": "3.0.0",
+      "minCoreVersion": "2.2.0",
+      "requires": [
+        "dns-patterns-v2"
+      ]
+    },
+    {
+      "id": "r011",
+      "type": "resolver",
+      "name": "R011",
+      "version": "3.0.2",
+      "description": "Package-owned media and subtitle adapter",
+      "manifest": "packages/r011/3.0.2/manifest.json",
+      "manifestSha256": "357e742f6f8b10b782dd23053565ac172c7ea48813bb66adea96eed2975984d1",
+      "minAppVersion": "3.0.0",
+      "minCoreVersion": "2.2.0",
+      "requires": [
+        "dns-patterns-v2"
+      ]
+    },
+    {
+      "id": "r020",
+      "type": "resolver",
+      "name": "R020",
+      "version": "3.0.2",
+      "description": "Playback source resolver",
+      "manifest": "packages/r020/3.0.2/manifest.json",
+      "manifestSha256": "e7c1ef67f5662b051044667ab7a00fd8a4b17880fd2a7f019f3c34af22c2af64",
+      "minAppVersion": "3.0.0",
+      "minCoreVersion": "2.4.1",
+      "requires": [
+        "dns-patterns-v2"
+      ]
+    },
+    {
+      "id": "l001",
+      "type": "resolver",
+      "name": "L001",
+      "version": "3.0.3",
+      "description": "Public live HLS player data resolver for C001",
+      "manifest": "packages/l001/3.0.3/manifest.json",
+      "manifestSha256": "d7407582bc595f28f512728a8344b35acf7ecfa084f0622e6365a2d1114ef522",
+      "minAppVersion": "3.0.0",
+      "minCoreVersion": "2.3.1",
       "requires": [
         "dns-patterns-v2"
       ]
@@ -1477,6 +1477,62 @@
       "manifestSha256": "74a865fed5beb1d482dc20f762e500d7b4f4e7cb35d07416e987a651308921c7",
       "minAppVersion": "3.0.0",
       "minCoreVersion": "2.4.0",
+      "requires": [
+        "dns-patterns-v2"
+      ]
+    },
+    {
+      "id": "r002",
+      "type": "resolver",
+      "name": "R002",
+      "version": "3.0.0",
+      "description": "Public watch-asset resolver for P002",
+      "manifest": "packages/r002/3.0.0/manifest.json",
+      "manifestSha256": "215d9c77d7d6e6048f155777792e515edc3989a1cc69d5106faf676f3dcfc386",
+      "minAppVersion": "3.0.0",
+      "minCoreVersion": "2.2.0",
+      "requires": [
+        "dns-patterns-v2"
+      ]
+    },
+    {
+      "id": "r011",
+      "type": "resolver",
+      "name": "R011",
+      "version": "3.0.1",
+      "description": "Package-owned media and subtitle adapter",
+      "manifest": "packages/r011/3.0.1/manifest.json",
+      "manifestSha256": "fae9f92a0172cfbac12ce0117b3b8118ec20cdd5949be85a04c1943d758b8d35",
+      "minAppVersion": "3.0.0",
+      "minCoreVersion": "2.2.0",
+      "requires": [
+        "dns-patterns-v2"
+      ]
+    },
+    {
+      "id": "r020",
+      "type": "resolver",
+      "name": "R020",
+      "version": "3.0.1",
+      "description": "Playback source resolver",
+      "manifest": "packages/r020/3.0.1/manifest.json",
+      "manifestSha256": "84d0eeea04d43dfd852ef9fa361dd97c986c9bc8d18303b654cdfa70693fbbcf",
+      "minAppVersion": "3.0.0",
+      "minCoreVersion": "2.4.1",
+      "requires": [
+        "dns-patterns-v2"
+      ]
+    },
+    {
+      "id": "l001",
+      "type": "resolver",
+      "name": "L001",
+      "version": "3.0.2",
+      "description": "Public live HLS player data resolver for C001",
+      "manifest": "packages/l001/3.0.2/manifest.json",
+      "manifestSha256": "5d4d9fe3757b8e36af5ef5968accb8631705e2da52bc5638eea6c343013c499a",
+      "minAppVersion": "3.0.0",
+      "minCoreVersion": "2.3.1",
       "requires": [
         "dns-patterns-v2"
       ]

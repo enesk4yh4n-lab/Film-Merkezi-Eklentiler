@@ -1,3 +1,13 @@
+## R002, R011, R020 ve L001 bakımı / 31 Aralık 2026
+
+- R002 3.0.1: canlı CDN yönlendirmesi ve son HLS adresi düzeltildi.
+- R011 3.0.2: yalnız fragman sunulan sayfalar açıkça belirtilir.
+- R020 3.0.2: sitenin telif nedeniyle kaldırılma uyarısı gerçek video sayılmaz; çalışan alternatifler korunur.
+- L001 3.0.3: gereken Referer başlığı bildirilir ve uygun HTML5 motoru seçilir.
+- Tizen 3: R002 ve L001 için sekiz saniyelik 1080p oynatma; 42 hedefli regresyon ve 14 C001/L001 test kaydı geçti. Fiziksel TV ses/senkron kabulü yapılmadı.
+- Bazı canlı yayınlardaki MP2 ses ve kaynak sunucusunun süresi dolmuş CDN bağlantıları bu güncellemeyle çözülmüş sayılmaz.
+- Çekirdek 2.4.3, WGT 3.0.0, SDK, site paketleri, 22 kaldırma kaydı ve eski uyumlu alternatifler değişmedi.
+
 ## P014 arama ve C001 sabit giriş / 27 Aralık 2026
 
 - P014 3.0.4: site araması, sitenin kendi katalog arama formunu kullanır.
